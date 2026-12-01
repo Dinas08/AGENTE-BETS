@@ -12,3 +12,5 @@
 ## Erros do modelo com esta equipa
 - 2026-10-31 vs Paderborn (0-0): falhámos os 7 mercados. O modelo deu 47% à vitória do último classificado e esperou 1.7 golos. **Erro de leitura**:
   a crise não foi ajustada. Enquanto estiver em zona de descida, aplicar −5 a −8 nos golos marcados e não aceitar favoritismo em casa sem odds que o justifiquem.
+
+- 01/12/2026 (Taça): perdeu 1-2 com Darmstadt (Gladbach 67%, desfecho a 12%), com Sander suspenso e Hack/Kleindienst fora. Erro de leitura: equipa da zona baixa sobrevalorizada em casa (4.º caso). Limitar a ≤50% em casa.

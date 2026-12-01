@@ -7,7 +7,7 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 ## Ativas
 
 - **2026-10-31 · Equipas em zona de descida sobrevalorizadas.** Evidência (18/11: Grémio, 18.º, 0-0 em casa com Bahia a 42%, 5 mercados falhados): Gladbach (último, 47% em casa, 0-0 e 7/7 falhados) e Sunderland
-  (último, 41% fora, perdeu 1-3). Confirmado a 06/11: Hamburg 3-1 Gladbach (Gladbach sem vitórias, vermelho). O que fazer: rever sempre a tabela. Se uma equipa dos 3 últimos aparecer como favorita, aplicar o ajuste de crise
+  (último, 41% fora, perdeu 1-3). Confirmado a 06/11: Hamburg 3-1 Gladbach (Gladbach sem vitórias, vermelho) e a 01/12: Gladbach 1-2 Darmstadt (67%, desfecho a 12%). O que fazer: rever sempre a tabela. Se uma equipa dos 3 últimos aparecer como favorita, aplicar o ajuste de crise
   (−3 a −8 nos golos marcados e +3 a +5 nos sofridos), salvo notícias que o contrariem.
 - **2026-10-31 · "Mais de 2.5" sobrestimado quando o favorito tem uma defesa sólida.** Evidência (reforçada a 05/11: quinta europeia 15/36; e a 07/11: Sporting 1-0 Moreirense a 64%, Stuttgart 1-0 Bremen a 69%): Benfica 1-0 Alverca (S45, 68% e falhou); 7 das 9 falhas de golos da S44 foram "Mais 2.5"
   que não aconteceu (e depois Como–Venezia, Frosinone–Torino e Arouca–Nacional). Quatro delas foram 2-0 do favorito (Casa Pia–Sporting, Schalke–Leipzig, Chelsea–Man United, Brentford–Forest) e as outras foram jogos táticos
@@ -39,9 +39,11 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - **2026-11-25 · Grandes europeus desfalcados (4+ titulares) fora de casa: 3.º caso.** Evidência: Bayern 1-1 Köln, Man City 2-2 Napoli, Lille 2-1 Bayern (53%, sem Kane/Olise/Neuer; xG 1.2-2.1). O que fazer: nestes casos limitar a ≤45-50% e −6 a −10 nos golos marcados; reforça as lições de baixas e de quebra de forma. 4.º caso a 28/11: Hamburg 0-0 Bayern (73%, sem Kane/Neuer/Davies/Gnabry; Kimmich expulso aos 44') — limitar a ≤50% também na Bundesliga.
 
 - 2026-11-27 · Eredivisie: vitórias da casa a 70%+ sobrestimadas (Groningen 76% 1-1 Willem II; antes Utrecht, Telstar, Feyenoord, também em observação): 2+ casos. Limitar casa a ≤62% e Mais 2.5 a ≤58%. Ativa.
-- 2026-11-27 · Favorito com 6-7 baixas titulares (Werder Bremen 63% 3-3 M'gladbach): descontar 15+ pts ao favorito, reforça a lição de 3+ baixas.
+- 2026-11-27 · Favorito com 6-7 baixas titulares (Werder Bremen 63% 3-3 M'gladbach; 01/12 Holstein Kiel 5-2 Köln a 61%, sem GR e 5 titulares): descontar 15+ pts ao favorito, reforça a lição de 3+ baixas.
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
+
+- 2026-12-01 · Rotação de favorito em taça/jogo seguido: o Mais 2.5 e o BTTS não foram descontados (Inter 1-0 Genoa a 69%, Coventry 2-0 Ipswich a 64%; antes Benfica 4-0 só falhou na combinada). 2 casos; se houver um 3.º, descontar Mais 2.5 em 8-10 pts quando há rotação.
 
 - 2026-11-29 · Defesa com 3 centrais fora (Hoffenheim 0-4 Augsburg, vermelho) e favorito belga visitante com central fora (Standard 3-1 Club Brugge, 59%): descontar +8 a +10 nos golos sofridos com 3 centrais fora. Liga Portugal: a casa ganhou 2/2 no domingo (Gil Vicente, Porto), a lição de 28/11 fica 2/6 neste fim de semana: sem ação. Dortmund em casa após Europa (1-2 Leverkusen): rotação pesa mais do que −3%.
 
