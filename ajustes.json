@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-01",
   "equipas": {
     "Paris SG": {
       "golos_marcados": -5,
@@ -231,163 +231,153 @@
     "Everton": {
       "golos_marcados": 0,
       "golos_sofridos": 5,
-      "motivo": "Tarkowski (central) suspenso (notícias 28/11/2026)",
+      "motivo": "Tarkowski suspenso (2.º de 3 jogos) (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Tarkowski",
-          "motivo": "castigo (vermelho)",
+          "jogador": "James Tarkowski",
+          "motivo": "castigo (3 jogos)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Liverpool": {
-      "golos_marcados": -3,
-      "golos_sofridos": 2,
-      "motivo": "Gakpo e Gravenberch fora/dúvida; Ekitiké, Bradley e Leoni longa duração (notícias 28/11/2026)",
+      "golos_marcados": -4,
+      "golos_sofridos": 0,
+      "motivo": "Ekitiké fora; Gakpo e Gravenberch dúvidas; Bradley e Leoni fora (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Gakpo",
-          "motivo": "lesão (dúvida)",
+          "jogador": "Hugo Ekitiké",
+          "motivo": "tendão de Aquiles",
           "importancia": "titular"
         },
         {
-          "jogador": "Gravenberch",
-          "motivo": "lesão (dúvida)",
+          "jogador": "Cody Gakpo",
+          "motivo": "gémeo (dúvida)",
           "importancia": "titular"
         },
         {
-          "jogador": "Ekitiké",
-          "motivo": "longa duração",
+          "jogador": "Ryan Gravenberch",
+          "motivo": "calcanhar (dúvida)",
           "importancia": "titular"
         },
         {
-          "jogador": "Bradley",
-          "motivo": "longa duração",
-          "importancia": "rotação"
+          "jogador": "Conor Bradley",
+          "motivo": "joelho",
+          "importancia": "titular"
         },
         {
-          "jogador": "Leoni",
-          "motivo": "longa duração",
+          "jogador": "Giovanni Leoni",
+          "motivo": "joelho",
           "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.liverpoolfc.com/news/everton-v-liverpool-merseyside-derby-team-news-112026"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Brighton": {
-      "golos_marcados": -3,
-      "golos_sofridos": 3,
-      "motivo": "Costinha suspenso, O'Riley dúvida, vários lesionados (notícias 28/11/2026)",
+      "golos_marcados": -5,
+      "golos_sofridos": 5,
+      "motivo": "Boscagli suspenso; Dunk e Vuskovic dúvidas; Mitoma, Tzimas e Ferguson fora (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Costinha",
-          "motivo": "castigo (vermelho)",
+          "jogador": "Olivier Boscagli",
+          "motivo": "castigo (5 amarelos)",
           "importancia": "titular"
         },
         {
-          "jogador": "O'Riley",
+          "jogador": "Lewis Dunk",
+          "motivo": "anca (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Luka Vuskovic",
+          "motivo": "dúvida",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Kaoru Mitoma",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Stefanos Tzimas",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Evan Ferguson",
+          "motivo": "tornozelo",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Newcastle": {
+      "golos_marcados": 0,
+      "golos_sofridos": 2,
+      "motivo": "Joelinton dúvida/fora (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Joelinton",
           "motivo": "dúvida",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://readnewcastle.com/2026/11/28/brighton-newcastle-how-to-watch-tv-kick-off-time/"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
-    },
-    "Newcastle": {
-      "golos_marcados": -3,
-      "golos_sofridos": 1,
-      "motivo": "Joelinton e Jaouen fora; Hall dúvida (notícias 28/11/2026)",
-      "ausentes": [
-        {
-          "jogador": "Joelinton",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Jaouen",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Lewis Hall",
-          "motivo": "coxa (dúvida)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://readnewcastle.com/2026/11/28/brighton-newcastle-how-to-watch-tv-kick-off-time/"
-      ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Crystal Palace": {
-      "golos_marcados": -8,
-      "golos_sofridos": 2,
-      "motivo": "Mateta e Pino suspensos, Sarr incerto; Riad fora; treinador novo (Frank, 1.º jogo em casa) (notícias 28/11/2026)",
+      "golos_marcados": -4,
+      "golos_sofridos": 3,
+      "motivo": "Sarr, Tomiyasu e Riad fora (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Mateta",
-          "motivo": "castigo (3.º jogo)",
+          "jogador": "Ismaïla Sarr",
+          "motivo": "lesão",
           "importancia": "titular"
         },
         {
-          "jogador": "Pino",
-          "motivo": "castigo",
+          "jogador": "Takehiro Tomiyasu",
+          "motivo": "lesão",
           "importancia": "titular"
         },
         {
-          "jogador": "Sarr",
-          "motivo": "virilha (dúvida)",
+          "jogador": "Chadi Riad",
+          "motivo": "lesão",
           "importancia": "titular"
-        },
-        {
-          "jogador": "Riad",
-          "motivo": "ligamento cruzado",
-          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.soccernet.ng/2026/11/crystal-palace-vs-hull-city-preview-team-news-h2h.html"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Hull": {
-      "golos_marcados": -2,
+      "golos_marcados": 0,
       "golos_sofridos": 0,
-      "motivo": "Iroegbunam (3 meses), Matazo, Targett e Ansah fora (notícias 28/11/2026)",
+      "motivo": "Iroegbunam fora (cirurgia); sem mais notícias (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Iroegbunam",
-          "motivo": "isquiotibial",
+          "jogador": "Tim Iroegbunam",
+          "motivo": "isquiotibiais (cirurgia)",
           "importancia": "titular"
-        },
-        {
-          "jogador": "Matazo",
-          "motivo": "até fevereiro",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Targett",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Ansah",
-          "motivo": "lesão",
-          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.soccernet.ng/2026/11/crystal-palace-vs-hull-city-preview-team-news-h2h.html"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Fulham": {
       "golos_marcados": -2,
@@ -416,17 +406,17 @@
       "valido_ate": "2026-12-01"
     },
     "Bournemouth": {
-      "golos_marcados": -2,
+      "golos_marcados": -4,
       "golos_sofridos": 0,
-      "motivo": "Tóth, Araujo, Juanlu fora; Kroupi dúvida (10 vitórias seguidas) (notícias 28/11/2026)",
+      "motivo": "Kluivert suspenso; Araujo, Juanlu e Tóth fora; Gannon-Doak dúvida (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Tóth",
-          "motivo": "isquiotibial",
+          "jogador": "Justin Kluivert",
+          "motivo": "castigo",
           "importancia": "titular"
         },
         {
-          "jogador": "Araujo",
+          "jogador": "Julián Araujo",
           "motivo": "lesão",
           "importancia": "titular"
         },
@@ -434,48 +424,53 @@
           "jogador": "Juanlu Sánchez",
           "motivo": "lesão",
           "importancia": "rotação"
-        },
-        {
-          "jogador": "Kroupi",
-          "motivo": "doença (dúvida)",
-          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.fulhamfc.com/news/2026/november/27/matchday-preview-bournemouth"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Sunderland": {
-      "golos_marcados": -5,
-      "golos_sofridos": 4,
-      "motivo": "Xhaka e Brobbey ausentes; vírus no plantel; Ballard (central) fora (notícias 28/11/2026)",
+      "golos_marcados": -8,
+      "golos_sofridos": 8,
+      "motivo": "Crise: Meunier suspenso (3 jogos), Le Fée, Xhaka, Brobbey, Diarra e Ballard fora; Alderete dúvida; 18.º (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Xhaka",
-          "motivo": "doença/ausente",
+          "jogador": "Thomas Meunier",
+          "motivo": "castigo (vermelho, 3 jogos)",
           "importancia": "titular"
         },
         {
-          "jogador": "Brobbey",
-          "motivo": "ausente",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Ballard",
+          "jogador": "Enzo Le Fée",
           "motivo": "lesão",
           "importancia": "titular"
         },
         {
-          "jogador": "Mundle",
+          "jogador": "Granit Xhaka",
+          "motivo": "gémeo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Brian Brobbey",
           "motivo": "lesão",
-          "importancia": "rotação"
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Habib Diarra",
+          "motivo": "coxa",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Daniel Ballard",
+          "motivo": "isquiotibiais",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://premierleaguenewsnow.com/2026/11/28/sunderland-tottenham-preview-team-news-prediction/"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Tottenham": {
       "golos_marcados": -2,
@@ -504,46 +499,46 @@
       "valido_ate": "2026-12-01"
     },
     "Arsenal": {
-      "golos_marcados": 0,
-      "golos_sofridos": 3,
-      "motivo": "Raya dúvida (ombro, Kepa seria o substituto); Zubimendi dúvida (notícias 28/11/2026)",
+      "golos_marcados": -5,
+      "golos_sofridos": 2,
+      "motivo": "Rice dúvida, Saka e Zubimendi fora; Arteta suspenso do banco (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Raya",
-          "motivo": "ombro (dúvida)",
+          "jogador": "Declan Rice",
+          "motivo": "dúvida",
           "importancia": "titular"
         },
         {
-          "jogador": "Zubimendi",
-          "motivo": "isquiotibial (dúvida)",
+          "jogador": "Bukayo Saka",
+          "motivo": "lesão (até ~20/12)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Martín Zubimendi",
+          "motivo": "isquiotibiais",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.livescore.com/en/news/football/team/arsenal/daily/saturday-arsenal-daily-news-20261128/"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Man City": {
-      "golos_marcados": -3,
-      "golos_sofridos": 1,
-      "motivo": "Semenyo fora; Khusanov dúvida (notícias 28/11/2026)",
+      "golos_marcados": -2,
+      "golos_sofridos": 0,
+      "motivo": "Semenyo dúvida (joelho); Cherki de volta (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Semenyo",
-          "motivo": "joelho",
+          "jogador": "Antoine Semenyo",
+          "motivo": "joelho (dúvida)",
           "importancia": "titular"
-        },
-        {
-          "jogador": "Khusanov",
-          "motivo": "pancada (dúvida)",
-          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.livescore.com/en/news/football/team/arsenal/daily/saturday-arsenal-daily-news-20261128/"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Den Haag": {
       "golos_marcados": 0,
@@ -1005,30 +1000,35 @@
       "valido_ate": "2026-12-01"
     },
     "Barcelona": {
-      "golos_marcados": -2,
+      "golos_marcados": -4,
       "golos_sofridos": 0,
-      "motivo": "Espart e Bardghji fora; Yamal e Rodri a regressar; rotação possível após a Champions (notícias 28/11/2026)",
+      "motivo": "De Jong (gémeo), Balde, Bernal fora; Fermín suspenso (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Bardghji",
-          "motivo": "ligamento cruzado",
+          "jogador": "Frenkie de Jong",
+          "motivo": "gémeo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Alejandro Balde",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Marc Bernal",
+          "motivo": "lesão",
           "importancia": "rotação"
         },
         {
-          "jogador": "Xavi Espart",
-          "motivo": "tornozelo",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Christensen",
-          "motivo": "a trabalhar à parte (dúvida)",
-          "importancia": "rotação"
+          "jogador": "Fermín López",
+          "motivo": "castigo",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.futbolfantasy.com/laliga/noticias/155632-rodri-vuelve-al-grupo-y-christensen-y-bernal-trabajan-al"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Celta": {
       "golos_marcados": -4,
@@ -1094,18 +1094,23 @@
     },
     "Sociedad": {
       "golos_marcados": -3,
-      "golos_sofridos": 0,
-      "motivo": "Barrenetxea, Odriozola e Yangel Herrera fora (notícias 28/11/2026)",
+      "golos_sofridos": 3,
+      "motivo": "Aramburu suspenso, Odriozola, Barrenetxea e Herrera fora; Zubeldia dúvida (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Barrenetxea",
+          "jogador": "Jon Aramburu",
+          "motivo": "castigo (5 amarelos)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Álvaro Odriozola",
           "motivo": "lesão",
           "importancia": "titular"
         },
         {
-          "jogador": "Odriozola",
+          "jogador": "Ander Barrenetxea",
           "motivo": "lesão",
-          "importancia": "rotação"
+          "importancia": "titular"
         },
         {
           "jogador": "Yangel Herrera",
@@ -1114,9 +1119,9 @@
         }
       ],
       "fontes": [
-        "https://www.eldesmarque.com/futbol/liga-1a-division/20261127/real-sociedad-sevilla-fc-posibles-onces-jornada-14_18_020825992.html"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Sevilla": {
       "golos_marcados": 0,
@@ -1384,56 +1389,62 @@
       "valido_ate": "2026-12-01"
     },
     "Como": {
-      "golos_marcados": 0,
+      "golos_marcados": -4,
       "golos_sofridos": 0,
-      "motivo": "Sem ausentes referidos (notícias 28/11/2026)",
-      "ausentes": [],
-      "fontes": [
-        "https://news.bet365.it/it-it/article/como-juventus-probabili-formazioni-ballottaggi-infortunati-indisponibili/2026112715255525715"
-      ],
-      "valido_ate": "2026-12-01"
-    },
-    "Freiburg": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "Muslija fora (notícias 28/11/2026)",
+      "motivo": "Kean, Jesús Rodríguez e Kambawala fora; fontes divergem sobre Caqueret (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Muslija",
-          "motivo": "joelho",
+          "jogador": "Moise Kean",
+          "motivo": "perna",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jesús Rodríguez",
+          "motivo": "lesão",
           "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.sportsmole.co.uk/football/freiburg/preview/freiburg-vs-rb-leipzig-prediction-team-news-lineups_610062.html"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
+    },
+    "Freiburg": {
+      "golos_marcados": -2,
+      "golos_sofridos": 0,
+      "motivo": "Muslija (cruzados) fora; Makengo dúvida (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Florent Muslija",
+          "motivo": "ligamentos cruzados",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jordy Makengo",
+          "motivo": "tornozelo (dúvida)",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
     },
     "RB Leipzig": {
       "golos_marcados": 0,
-      "golos_sofridos": 2,
-      "motivo": "Marc Guiu e Ouedraogo fora; Lukeba dúvida (notícias 28/11/2026)",
+      "golos_sofridos": 0,
+      "motivo": "Ouédraogo fora; Lukeba regressa (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Marc Guiu",
-          "motivo": "coxa",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Assan Ouedraogo",
+          "jogador": "Assan Ouédraogo",
           "motivo": "ombro",
           "importancia": "rotação"
-        },
-        {
-          "jogador": "Lukeba",
-          "motivo": "dúvida",
-          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://rblive.de/news/aufstellung-und-personal-von-rb-leipzig-nur-ein-ausfall-diese-startelf-fordert-freiburg-heraus-3727177"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Hoffenheim": {
       "golos_marcados": -1,
@@ -1488,51 +1499,56 @@
       "valido_ate": "2026-12-01"
     },
     "Dortmund": {
-      "golos_marcados": -3,
+      "golos_marcados": -4,
       "golos_sofridos": 0,
-      "motivo": "Emre Can fora; Guirassy talvez no banco; jogo com Arsenal 3 dias antes (notícias 28/11/2026)",
+      "motivo": "Konstantelias (cruzados), Inacio e Karetsas fora (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Emre Can",
-          "motivo": "ligamento cruzado",
+          "jogador": "Giannis Konstantelias",
+          "motivo": "ligamentos cruzados",
           "importancia": "titular"
         },
         {
-          "jogador": "Konstantelias",
-          "motivo": "ligamento cruzado",
+          "jogador": "Samuele Inácio",
+          "motivo": "joelho",
           "importancia": "rotação"
         },
         {
-          "jogador": "Inácio",
-          "motivo": "joelho",
+          "jogador": "Konstantinos Karetsas",
+          "motivo": "tornozelo",
           "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.fussballnationalmannschaft.net/aufstellung-bvb-leverkusen-bundesliga-123341615.html"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Leverkusen": {
       "golos_marcados": -3,
       "golos_sofridos": 0,
-      "motivo": "Terrier e Lucas Vázquez fora; Eichhorn dúvida (notícias 28/11/2026)",
+      "motivo": "Andrich e Terrier fora; Vázquez dúvida (notícias 01/12/2026)",
       "ausentes": [
         {
-          "jogador": "Terrier",
+          "jogador": "Robert Andrich",
+          "motivo": "gémeo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Martin Terrier",
           "motivo": "isquiotibiais",
           "importancia": "titular"
         },
         {
           "jogador": "Lucas Vázquez",
-          "motivo": "pancada",
+          "motivo": "dúvida",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.espn.com/soccer/story/_/id/50611065/borussia-dortmund-vs-bayer-leverkusen-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups"
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
       ],
-      "valido_ate": "2026-12-01"
+      "valido_ate": "2026-12-03"
     },
     "Le Mans": {
       "golos_marcados": 0,
@@ -2232,7 +2248,394 @@
         "https://diadejogo.pt/noticias/marco-silva-serao-mais-tres-pontos-em-disputa-2026-11-30"
       ],
       "valido_ate": "2026-12-01"
+    },
+    "Real Madrid": {
+      "golos_marcados": -5,
+      "golos_sofridos": 4,
+      "motivo": "Bellingham (vermelho) e Konaté (5 amarelos) suspensos; Rodrygo, Asencio, Endrick fora; Trent doente (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Jude Bellingham",
+          "motivo": "castigo (vermelho)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Ibrahima Konaté",
+          "motivo": "castigo (5 amarelos)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Rodrygo",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Raúl Asencio",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Endrick",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Alexander-Arnold",
+          "motivo": "doença (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Ath Madrid": {
+      "golos_marcados": -6,
+      "golos_sofridos": 3,
+      "motivo": "Lookman e Sørloth fora; Pubill suspenso; Romero dúvida (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Ademola Lookman",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Alexander Sørloth",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Marc Pubill",
+          "motivo": "castigo (amarelos)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Leeds": {
+      "golos_marcados": 0,
+      "golos_sofridos": 2,
+      "motivo": "Bogle suspenso, Mateo Joseph fora; Rodon de volta (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Jayden Bogle",
+          "motivo": "castigo (5 amarelos)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Mateo Joseph",
+          "motivo": "joelho",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Brentford": {
+      "golos_marcados": -8,
+      "golos_sofridos": 0,
+      "motivo": "Igor Thiago suspenso, Wilson dúvida; Collins, Henry, Hickey fora (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Igor Thiago",
+          "motivo": "castigo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Callum Wilson",
+          "motivo": "pé/tornozelo (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Nathan Collins",
+          "motivo": "lesão longa",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Rico Henry",
+          "motivo": "lesão longa",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Man United": {
+      "golos_marcados": -6,
+      "golos_sofridos": 4,
+      "motivo": "Maguire suspenso; Mazraoui doente; Ugarte, Šeško, Baleba fora; Rashford dúvida (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Harry Maguire",
+          "motivo": "castigo (5 amarelos)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Noussair Mazraoui",
+          "motivo": "doença (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Manuel Ugarte",
+          "motivo": "ligamentos (época)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Benjamin Šeško",
+          "motivo": "gémeo (até janeiro)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Carlos Baleba",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Marcus Rashford",
+          "motivo": "anca (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Chelsea": {
+      "golos_marcados": -4,
+      "golos_sofridos": 3,
+      "motivo": "João Pedro, Reece James, Lacroix, Hato e Gittens fora (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "João Pedro",
+          "motivo": "coxa",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Reece James",
+          "motivo": "joelho (cirurgia)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Maxence Lacroix",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jorrel Hato",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Jamie Gittens",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Nott'm Forest": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Domínguez e Savona fora (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Nicolás Domínguez",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Nicolò Savona",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Aston Villa": {
+      "golos_marcados": -2,
+      "golos_sofridos": 2,
+      "motivo": "Onana e Ruggeri fora; Wan-Bissaka dúvida (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Amadou Onana",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Matteo Ruggeri",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Aaron Wan-Bissaka",
+          "motivo": "dúvida",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Ein Frankfurt": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Ngankam fora; Uzun dúvida (doença) (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Jessic Ngankam",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Can Uzun",
+          "motivo": "doença (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Bochum": {
+      "golos_marcados": -4,
+      "golos_sofridos": 6,
+      "motivo": "5 fora: Gouweleeuw (capitão), Massengo, Matsima, Banks, Mounié (fonte única) (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Gouweleeuw",
+          "motivo": "muscular",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Massengo",
+          "motivo": "muscular",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Matsima",
+          "motivo": "fibras musculares",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Banks",
+          "motivo": "ligamento",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Mounié",
+          "motivo": "joelho",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "Cremonese": {
+      "golos_marcados": 0,
+      "golos_sofridos": 3,
+      "motivo": "Vogliacco fora; Elia e Gerli indisponíveis (fontes divergem) (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Alessandro Vogliacco",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-03"
+    },
+    "FC Koln": {
+      "golos_marcados": -4,
+      "golos_sofridos": 6,
+      "motivo": "GR Schwäbe fora (costas, joga Zieler); Hübers, Dallinga, Skhiri, van den Berg, Castro-Montes fora (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Marvin Schwäbe",
+          "motivo": "costas (GR)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Timo Hübers",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Thijs Dallinga",
+          "motivo": "ligamentos cruzados",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Ellyes Skhiri",
+          "motivo": "ligamento",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Rav van den Berg",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Alessio Castro-Montes",
+          "motivo": "gémeo",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-02"
+    },
+    "Holstein Kiel": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Roslyng, Muqaj, Abe fora; fontes dizem até 7 (Schonlau, Skrzybski) (notícias 01/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Frederik Roslyng",
+          "motivo": "menisco",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Hamza Muqaj",
+          "motivo": "joelho",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Taisei Abe",
+          "motivo": "costas",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "Sports Mole, Yahoo Sports, Sussex Express, Kicker/geissblog (previews 30/11-01/12/2026)"
+      ],
+      "valido_ate": "2026-12-02"
     }
   },
-  "jogos": {}
+  "jogos": {
+    "20261202-SP1-barcelona-athmadrid": {
+      "nota": "Jogo grande: ver ajustes por equipa"
+    }
+  }
 }
