@@ -6765,6 +6765,251 @@
     "5728356568": 1754
    },
    "admin_msg": 1753
+  },
+  {
+   "pid": "01123927127",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261201-DFB-bayernmunich-hertha|1",
+    "match_id": "20261201-DFB-bayernmunich-hertha",
+    "key": "1",
+    "texto": "Vitória Bayern Munich",
+    "jogo": "Bayern Munich x Hertha",
+    "prob": 0.7312,
+    "odd_casa": 1.32,
+    "data": "2026-12-01",
+    "resultado": null
+   },
+   "texto": "🏆 <b>DFB-POKAL – TERÇA 01/12</b>\nBayern Munich x Hertha | 19h45\n\n✅ <b>Dica: Vitória Bayern Munich</b>\n💰 Odd: <b>1.32</b>\n\n📊 Golos esperados: Bayern Munich 2.5 – Hertha 1.0\n📊 Bayern Munich: 3 vitórias nos últimos 6 jogos, xG 15.1 contra 5.7\n📊 Hertha: 5 vitórias nos últimos 6 jogos, xG 13.6 contra 4.5\n🚑 Bayern Munich sem Kane, Musiala, Neuer, Laimer\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T16:45:00"
+  },
+  {
+   "pid": "01123927128",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261201-DFB-mgladbach-darmstadt|1",
+    "match_id": "20261201-DFB-mgladbach-darmstadt",
+    "key": "1",
+    "texto": "Vitória M'gladbach",
+    "jogo": "M'gladbach x Darmstadt",
+    "prob": 0.6694,
+    "odd_casa": 1.48,
+    "data": "2026-12-01",
+    "resultado": null
+   },
+   "texto": "🏆 <b>DFB-POKAL – TERÇA 01/12</b>\nM&#x27;gladbach x Darmstadt | 19h45\n\n✅ <b>Dica: Vitória M&#x27;gladbach</b>\n💰 Odd: <b>1.48</b>\n\n📊 Golos esperados: M&#x27;gladbach 2.3 – Darmstadt 1.0\n📊 M&#x27;gladbach: 1 vitória nos últimos 6 jogos, xG 9.8 contra 9.7\n📊 Darmstadt: 1 vitória nos últimos 6 jogos, xG 5.8 contra 9.4\n🚑 M&#x27;gladbach sem Sander, Hack, Kleindienst\n🚑 Darmstadt sem castigados)\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T16:45:00"
+  },
+  {
+   "pid": "01123927129",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261201-CI-inter-genoa|1",
+    "match_id": "20261201-CI-inter-genoa",
+    "key": "1",
+    "texto": "Vitória Inter",
+    "jogo": "Inter x Genoa",
+    "prob": 0.7983,
+    "odd_casa": 1.21,
+    "data": "2026-12-01",
+    "resultado": null
+   },
+   "texto": "🏆 <b>COPPA ITALIA – TERÇA 01/12</b>\nInter x Genoa | 20h00\n\n✅ <b>Dica: Vitória Inter</b>\n💰 Odd: <b>1.21</b>\n\n📊 Golos esperados: Inter 2.5 – Genoa 0.7\n📊 Inter: 4 vitórias nos últimos 6 jogos, xG 14.7 contra 6.5\n📊 Genoa: 4 vitórias nos últimos 6 jogos, xG 6.9 contra 9.1\n🚑 Inter sem Bastoni, Calhanoglu\n🚑 Genoa sem Colombo, Østigård, Baldanzi\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T17:00:00"
+  },
+  {
+   "pid": "01123927130",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261201-E0-coventry-ipswich|btts_sim",
+    "match_id": "20261201-E0-coventry-ipswich",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Coventry x Ipswich",
+    "prob": 0.6456,
+    "odd_casa": null,
+    "data": "2026-12-01",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – TERÇA 01/12</b>\nCoventry x Ipswich | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Coventry 1.7 – Ipswich 1.5\n📊 Coventry: 2 vitórias nos últimos 6 jogos, xG 5.9 contra 9.2\n📊 Ipswich: 0 vitórias nos últimos 6 jogos, xG 5.7 contra 13.7\n🚑 Coventry sem Awoniyi, Woolfenden, Amenda, Eccles\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T17:00:00"
+  },
+  {
+   "pid": "01123927131",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261201-DFB-holsteinkiel-fckoln|2",
+    "match_id": "20261201-DFB-holsteinkiel-fckoln",
+    "key": "2",
+    "texto": "Vitória FC Koln",
+    "jogo": "Holstein Kiel x FC Koln",
+    "prob": 0.6051,
+    "odd_casa": 1.83,
+    "data": "2026-12-01",
+    "resultado": null,
+    "tipo": "odd_alta"
+   },
+   "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🏆 <b>DFB-POKAL – TERÇA 01/12</b>\nHolstein Kiel x FC Koln | 17h00\n\n✅ <b>Dica: Vitória FC Koln</b>\n💰 Odd: <b>1.83</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Holstein Kiel 1.0 – FC Koln 1.9\n📊 Holstein Kiel: 2 vitórias nos últimos 6 jogos, xG 9.3 contra 9.5\n📊 FC Koln: 1 vitória nos últimos 6 jogos, xG 9.7 contra 8.2\n🚑 Holstein Kiel sem Roslyng\n🚑 FC Koln sem Schwäbe, Hübers, Dallinga, Skhiri\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T17:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T14:00:00"
+  },
+  {
+   "pid": "01123927132",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-01",
+    "tipo": "segura",
+    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+    "partes": [
+     "20261201-CI-inter-genoa|1",
+     "20261201-DFB-bayernmunich-hertha|1",
+     "20261201-DFB-mgladbach-darmstadt|1"
+    ],
+    "pernas": [
+     {
+      "id": "20261201-CI-inter-genoa|1",
+      "match_id": "20261201-CI-inter-genoa",
+      "key": "1",
+      "prob": 0.7983,
+      "odd_casa": 1.21,
+      "jogo": "Inter x Genoa",
+      "texto": "Vitória Inter"
+     },
+     {
+      "id": "20261201-DFB-bayernmunich-hertha|1",
+      "match_id": "20261201-DFB-bayernmunich-hertha",
+      "key": "1",
+      "prob": 0.7312,
+      "odd_casa": 1.32,
+      "jogo": "Bayern Munich x Hertha",
+      "texto": "Vitória Bayern Munich"
+     },
+     {
+      "id": "20261201-DFB-mgladbach-darmstadt|1",
+      "match_id": "20261201-DFB-mgladbach-darmstadt",
+      "key": "1",
+      "prob": 0.6694,
+      "odd_casa": 1.48,
+      "jogo": "M'gladbach x Darmstadt",
+      "texto": "Vitória M'gladbach"
+     }
+    ],
+    "prob": 0.3907,
+    "resultado": null
+   },
+   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Inter x Genoa: Vitória Inter (@1.21)\n• Bayern Munich x Hertha: Vitória Bayern Munich (@1.32)\n• M&#x27;gladbach x Darmstadt: Vitória M&#x27;gladbach (@1.48)\n\n💰 Odd total: <b>2.36</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T16:45:00"
+  },
+  {
+   "pid": "01123927133",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-01",
+    "tipo": "turbo",
+    "titulo": "🚀 <b>MÚLTIPLA TURBO</b>",
+    "partes": [
+     "20261201-E0-coventry-ipswich|over_2.5",
+     "20261201-DFB-bayernmunich-hertha|over_2.5",
+     "20261201-DFB-mgladbach-darmstadt|over_2.5",
+     "20261201-CI-inter-genoa|over_2.5"
+    ],
+    "pernas": [
+     {
+      "id": "20261201-E0-coventry-ipswich|over_2.5",
+      "match_id": "20261201-E0-coventry-ipswich",
+      "key": "over_2.5",
+      "prob": 0.6359,
+      "odd_casa": 1.68,
+      "jogo": "Coventry x Ipswich",
+      "texto": "Mais de 2.5 golos",
+      "porque": "golos esperados 1.7 – 1.5"
+     },
+     {
+      "id": "20261201-DFB-bayernmunich-hertha|over_2.5",
+      "match_id": "20261201-DFB-bayernmunich-hertha",
+      "key": "over_2.5",
+      "prob": 0.6737,
+      "odd_casa": null,
+      "jogo": "Bayern Munich x Hertha",
+      "texto": "Mais de 2.5 golos",
+      "porque": "golos esperados 2.5 – 1.0"
+     },
+     {
+      "id": "20261201-DFB-mgladbach-darmstadt|over_2.5",
+      "match_id": "20261201-DFB-mgladbach-darmstadt",
+      "key": "over_2.5",
+      "prob": 0.6404,
+      "odd_casa": null,
+      "jogo": "M'gladbach x Darmstadt",
+      "texto": "Mais de 2.5 golos",
+      "porque": "golos esperados 2.3 – 1.0"
+     },
+     {
+      "id": "20261201-CI-inter-genoa|over_2.5",
+      "match_id": "20261201-CI-inter-genoa",
+      "key": "over_2.5",
+      "prob": 0.6241,
+      "odd_casa": 1.56,
+      "jogo": "Inter x Genoa",
+      "texto": "Mais de 2.5 golos",
+      "porque": "golos esperados 2.5 – 0.7"
+     }
+    ],
+    "prob": 0.1712,
+    "resultado": null
+   },
+   "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Coventry x Ipswich: Mais de 2.5 golos (@1.68)\n   <i>↳ golos esperados 1.7 – 1.5</i>\n• Bayern Munich x Hertha: Mais de 2.5 golos (@1.40)\n   <i>↳ golos esperados 2.5 – 1.0</i>\n• M&#x27;gladbach x Darmstadt: Mais de 2.5 golos (@1.47)\n   <i>↳ golos esperados 2.3 – 1.0</i>\n• Inter x Genoa: Mais de 2.5 golos (@1.56)\n   <i>↳ golos esperados 2.5 – 0.7</i>\n\n💰 Odd total: <b>5.39</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T16:45:00"
+  },
+  {
+   "pid": "01123927134",
+   "origem": "dicas",
+   "data": "2026-12-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261201-DFB-stuttgart-dynamodresden|cantos_over_9.5",
+    "match_id": "20261201-DFB-stuttgart-dynamodresden",
+    "key": "cantos_over_9.5",
+    "texto": "Mais de 9.5 cantos",
+    "jogo": "Stuttgart x Dynamo Dresden",
+    "prob": 0.765,
+    "odd_casa": null,
+    "data": "2026-12-01",
+    "resultado": null,
+    "extra": true
+   },
+   "texto": "🏆 <b>DFB-POKAL – TERÇA 01/12</b>\nStuttgart x Dynamo Dresden | 17h00\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.20</b> (estimativa nas casas)\n\n📊 Golos esperados: Stuttgart 2.7 – Dynamo Dresden 1.0\n📊 Stuttgart: 2 vitórias nos últimos 6 jogos, xG 11.8 contra 10.2\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-01T17:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-01T14:00:00",
+   "extra": true
   }
  ],
  "ultimo_resumo": 434,
