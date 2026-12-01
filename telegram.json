@@ -7129,7 +7129,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Ambas marcam\nBayern Munich 6-1 Hertha",
    "expira": "2026-12-02T21:40:51.657949",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 1785,
     "5728356568": 1786
@@ -7148,7 +7148,7 @@
    },
    "texto": "❌ RED na múltipla (1/3 pernas certas até agora)",
    "expira": "2026-12-02T21:40:52.417110",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 1787,
     "5728356568": 1788
@@ -7167,7 +7167,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Vitória Inter\nInter 1-0 Genoa",
    "expira": "2026-12-02T22:01:24.380975",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 1789,
     "5728356568": 1790
@@ -7176,6 +7176,6 @@
   }
  ],
  "ultimo_resumo": 434,
- "offset_admin": 820373935,
+ "offset_admin": 820373938,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBjGsLoRQebegHck2IP3qpG1_IDm0YAALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
