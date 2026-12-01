@@ -1,11 +1,11 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 01/12/2026 19:01. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 01/12/2026 21:48. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 28 Green · 25 Red → **53%** de acerto (o modelo esperava 64%).
-- **Últimos 30 dias:** 113 Green · 60 Red → **65%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 113 Green · 60 Red → **65%** de acerto (o modelo esperava 64%).
-- **Múltiplas:** 12 Green em 27.
+- **Últimos 7 dias:** 29 Green · 25 Red → **54%** de acerto (o modelo esperava 64%).
+- **Últimos 30 dias:** 114 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 114 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Múltiplas:** 12 Green em 28.
 
 ## Alertas
 - ⚠️ **Liga Europa** (liga): acerto 38% em 13 dicas, o modelo esperava 64%.
@@ -18,7 +18,7 @@ _Atualizado automaticamente a 01/12/2026 19:01. Só dicas publicadas e já decid
 |---|---|---|---|---|
 | Resultado 1X2 | 59 | 66% | 65% | ✅ bem |
 | Golos +/- | 56 | 71% | 67% | ✅ bem |
-| Ambas marcam | 39 | 59% | 60% | ✅ bem |
+| Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
 | Dupla hipótese | 4 | 75% | 70% | ⏳ poucos dados |
@@ -28,8 +28,8 @@ _Atualizado automaticamente a 01/12/2026 19:01. Só dicas publicadas e já decid
 | Liga | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Liga das Nações | 38 | 71% | 64% | ✅ bem |
-| Liga dos Campeões | 18 | 72% | 69% | ✅ bem |
 | Premier League | 18 | 61% | 61% | ✅ bem |
+| Liga dos Campeões | 18 | 72% | 69% | ✅ bem |
 | Serie A | 17 | 76% | 65% | ⬆️ confiança a menos |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
 | Liga Europa | 13 | 38% | 64% | ⬇️ confiança a mais |
@@ -39,15 +39,16 @@ _Atualizado automaticamente a 01/12/2026 19:01. Só dicas publicadas e já decid
 | Eredivisie | 7 | 86% | 68% | ⏳ poucos dados |
 | MLS | 6 | 50% | 62% | ⏳ poucos dados |
 | Liga Belga | 5 | 80% | 66% | ⏳ poucos dados |
-| Liga Conferência | 4 | 50% | 55% | ⏳ poucos dados |
 | Liga Argentina | 4 | 50% | 60% | ⏳ poucos dados |
+| Liga Conferência | 4 | 50% | 55% | ⏳ poucos dados |
 | Ligue 1 | 3 | 0% | 60% | ⏳ poucos dados |
+| DFB-Pokal | 1 | 100% | 58% | ⏳ poucos dados |
 | Taça de Portugal | 1 | 100% | 72% | ⏳ poucos dados |
 
 ## Por probabilidade
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| 55-65% | 72 | 61% | 60% | ✅ bem |
+| 55-65% | 73 | 62% | 60% | ✅ bem |
 | 65-75% | 62 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 17 | 94% | 77% | ⬆️ confiança a menos |
@@ -55,13 +56,13 @@ _Atualizado automaticamente a 01/12/2026 19:01. Só dicas publicadas e já decid
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 130 | 66% | 65% | ✅ bem |
+| ☀️ Manhã | 131 | 66% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
 | 🌙 Tardia | 12 | 83% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 12 | 42% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 47 apostas extra que ficaram por publicar, 31 teriam dado Green (**66%**), contra 65% das publicadas.
+Das 47 apostas extra que ficaram por publicar, 31 teriam dado Green (**66%**), contra 66% das publicadas.
 
 ## Últimos Reds
 - 29/11 · Porto x Sp Lisbon **2-0** · xG 1.9-0.6 · Ambas marcam (49%, Ambas marcam)
