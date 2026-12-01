@@ -1,0 +1,157 @@
+{
+ "videos": {
+  "20261124_taca_grandes": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-24T03:52",
+   "tipo": "recap",
+   "tema": "Os 3 grandes na Taça de Portugal (4.ª eliminatória): Porto nos penáltis, Sporting 4-0, Benfica no Jamor",
+   "match_id": "20261120-TP-porto-paredes",
+   "duracao": 60.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261125_feyenoord_porto": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-24T23:31",
+   "tipo": "jogo",
+   "tema": "Feyenoord 0-1 Porto: marcou aos 2 minutos e passou o resto a sofrer",
+   "match_id": "20261124-UCL-feyenoord-porto",
+   "hora": "12:30",
+   "duracao": 56.0,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261125_sporting_manutd_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-25T10:22",
+   "tipo": "antevisao",
+   "tema": "Sporting x Man United: o United chega com 4 baixas e a vir de um 0-4",
+   "match_id": "20261125-UCL-splisbon-manunited",
+   "hora": "17:30",
+   "duracao": 60.6,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261126_sporting_united": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-26T10:23",
+   "tipo": "jogo",
+   "tema": "Sporting 2-2 Man United: 3 penalidades, 2 golos anulados e uma bola solta",
+   "match_id": "20261125-UCL-splisbon-manunited",
+   "hora": "12:30",
+   "duracao": 69.2,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261126_sporting_united_memes": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-26T15:00",
+   "tipo": "memes",
+   "tema": "Memes do Sporting 2-2 Man United: Lammens herói e vilão, o torrão do Bruno",
+   "match_id": "20261125-UCL-splisbon-manunited",
+   "hora": "",
+   "duracao": null,
+   "voz": "",
+   "erro": ""
+  },
+  "20261126_plzen_benfica": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-26T23:22",
+   "tipo": "jogo",
+   "tema": "Plzen 4-0 Benfica: 69% de bola e 3 golos em 4 minutos",
+   "match_id": "20261126-UEL-viktoriaplzen-benfica",
+   "hora": "12:30",
+   "duracao": 54.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261127_porto_sporting_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-27T10:23",
+   "tipo": "antevisao",
+   "tema": "Porto x Sporting: o Dragão com 3 baixas de um lado e 0 do outro",
+   "match_id": "20261129-P1-porto-splisbon",
+   "hora": "17:30",
+   "duracao": 57.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261128_benfica_famalicao_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-27T23:30",
+   "tipo": "antevisao",
+   "tema": "Benfica x Famalicão: levou 4 em Plzen e ainda tem 72%",
+   "match_id": "20261130-P1-benfica-famalicao",
+   "hora": "12:30",
+   "duracao": 47.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261128_forest_chelsea": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-28T10:37",
+   "tipo": "jogo",
+   "tema": "Forest 3-2 Chelsea: 65% da bola e 3.ª derrota seguida",
+   "match_id": "20261127-E0-nottmforest-chelsea",
+   "hora": "12:30",
+   "duracao": 63.3,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261128_realmadrid_alaves": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-28T23:37",
+   "tipo": "jogo",
+   "tema": "Real Madrid 1-2 Alavés: 10 vitórias seguidas e 74% da bola",
+   "match_id": "20261128-SP1-realmadrid-alaves",
+   "hora": "12:30",
+   "duracao": 72.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261129_manunited_brentford": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-29T10:35",
+   "tipo": "jogo",
+   "tema": "Man United 0-4 Brentford: 8 remates à baliza e 0 golos",
+   "match_id": "20261128-E0-manunited-brentford",
+   "hora": "12:30",
+   "duracao": 64.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261129_porto_sporting": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-29T23:23",
+   "tipo": "jogo",
+   "tema": "Porto 2-0 Sporting: decidido em 4 minutos, com o Sporting a ter mais bola",
+   "match_id": "20261129-P1-porto-splisbon",
+   "hora": "23:30",
+   "duracao": 60.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261130_dortmund_leverkusen": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-30T10:22",
+   "tipo": "jogo",
+   "tema": "Dortmund 1-2 Leverkusen: invicto até ao golo número 100",
+   "match_id": "20261129-D1-dortmund-leverkusen",
+   "hora": "12:30",
+   "duracao": 63.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261130_benfica_famalicao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-30T23:35",
+   "tipo": "jogo",
+   "tema": "Benfica 4-0 Famalicão: levou 4 em Plzen e devolveu 4, com 3 golos em 7 minutos",
+   "match_id": "20261130-P1-benfica-famalicao",
+   "hora": "12:30",
+   "duracao": 55.6,
+   "voz": "ElevenLabs",
+   "erro": ""
+  }
+ }
+}
