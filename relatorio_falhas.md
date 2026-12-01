@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 01/12/2026 21:48. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 01/12/2026 22:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 29 Green · 25 Red → **54%** de acerto (o modelo esperava 64%).
-- **Últimos 30 dias:** 114 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 114 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 30 Green · 25 Red → **55%** de acerto (o modelo esperava 64%).
+- **Últimos 30 dias:** 115 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 115 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
@@ -16,7 +16,7 @@ _Atualizado automaticamente a 01/12/2026 21:48. Só dicas publicadas e já decid
 ## Por mercado
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| Resultado 1X2 | 59 | 66% | 65% | ✅ bem |
+| Resultado 1X2 | 60 | 67% | 66% | ✅ bem |
 | Golos +/- | 56 | 71% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
@@ -28,20 +28,21 @@ _Atualizado automaticamente a 01/12/2026 21:48. Só dicas publicadas e já decid
 | Liga | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Liga das Nações | 38 | 71% | 64% | ✅ bem |
-| Premier League | 18 | 61% | 61% | ✅ bem |
 | Liga dos Campeões | 18 | 72% | 69% | ✅ bem |
+| Premier League | 18 | 61% | 61% | ✅ bem |
 | Serie A | 17 | 76% | 65% | ⬆️ confiança a menos |
-| Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
 | Liga Europa | 13 | 38% | 64% | ⬇️ confiança a mais |
-| LaLiga | 9 | 78% | 66% | ⬆️ confiança a menos |
+| Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
 | Liga Portugal | 9 | 44% | 62% | ⬇️ confiança a mais |
+| LaLiga | 9 | 78% | 66% | ⬆️ confiança a menos |
 | Bundesliga | 8 | 62% | 63% | ✅ bem |
 | Eredivisie | 7 | 86% | 68% | ⏳ poucos dados |
 | MLS | 6 | 50% | 62% | ⏳ poucos dados |
 | Liga Belga | 5 | 80% | 66% | ⏳ poucos dados |
-| Liga Argentina | 4 | 50% | 60% | ⏳ poucos dados |
 | Liga Conferência | 4 | 50% | 55% | ⏳ poucos dados |
+| Liga Argentina | 4 | 50% | 60% | ⏳ poucos dados |
 | Ligue 1 | 3 | 0% | 60% | ⏳ poucos dados |
+| Coppa Italia | 1 | 100% | 80% | ⏳ poucos dados |
 | DFB-Pokal | 1 | 100% | 58% | ⏳ poucos dados |
 | Taça de Portugal | 1 | 100% | 72% | ⏳ poucos dados |
 
@@ -51,12 +52,12 @@ _Atualizado automaticamente a 01/12/2026 21:48. Só dicas publicadas e já decid
 | 55-65% | 73 | 62% | 60% | ✅ bem |
 | 65-75% | 62 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
-| ≥ 75% | 17 | 94% | 77% | ⬆️ confiança a menos |
+| ≥ 75% | 18 | 94% | 78% | ⬆️ confiança a menos |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 131 | 66% | 65% | ✅ bem |
+| ☀️ Manhã | 132 | 67% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
 | 🌙 Tardia | 12 | 83% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 12 | 42% | 58% | ⬇️ confiança a mais |

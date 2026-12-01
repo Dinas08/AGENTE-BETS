@@ -2273,7 +2273,7 @@
    "prob": 0.7983,
    "odd_casa": 1.21,
    "data": "2026-12-01",
-   "resultado": null,
+   "resultado": true,
    "message_id": 438
   }
  ],
@@ -7154,6 +7154,25 @@
     "5728356568": 1788
    },
    "admin_msg": 1787
+  },
+  {
+   "pid": "01220124137",
+   "origem": "resultado",
+   "data": "2026-12-01",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 438,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Vitória Inter\nInter 1-0 Genoa",
+   "expira": "2026-12-02T22:01:24.380975",
+   "estado": "pendente",
+   "admin_msgs": {
+    "5575304800": 1789,
+    "5728356568": 1790
+   },
+   "admin_msg": 1789
   }
  ],
  "ultimo_resumo": 434,
