@@ -5779,6 +5779,64 @@
     "5728356568": 1844
    },
    "admin_msg": 1843
+  },
+  {
+   "pid": "0219210387",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-DFB-einfrankfurt-dortmund|btts_sim",
+    "match_id": "20261202-DFB-einfrankfurt-dortmund",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Ein Frankfurt x Dortmund",
+    "prob": 0.6306,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏆 <b>DFB-POKAL – QUARTA 02/12</b>\nEin Frankfurt x Dortmund | 19h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.48</b> (estimativa nas casas)\n\n📊 Golos esperados: Ein Frankfurt 1.4 – Dortmund 1.7\n📊 Ein Frankfurt: 3 vitórias nos últimos 6 jogos, xG 9.8 contra 10.0\n📊 Dortmund: 3 vitórias nos últimos 6 jogos, xG 7.5 contra 10.7\n🚑 Ein Frankfurt sem Ngankam, Uzun\n🚑 Dortmund sem Konstantelias\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1847,
+    "5728356568": 1848
+   },
+   "admin_msg": 1847
+  },
+  {
+   "pid": "0219210388",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-DFB-bochum-augsburg|over_2.5",
+    "match_id": "20261202-DFB-bochum-augsburg",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Bochum x Augsburg",
+    "prob": 0.6195,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏆 <b>DFB-POKAL – QUARTA 02/12</b>\nBochum x Augsburg | 19h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.52</b> (estimativa nas casas)\n\n📊 Golos esperados: Bochum 1.1 – Augsburg 2.0\n📊 Bochum: 3 vitórias nos últimos 6 jogos, xG 9.2 contra 9.2\n📊 Augsburg: 2 vitórias nos últimos 6 jogos, xG 15.1 contra 10.8\n🚑 Bochum sem Gouweleeuw, Massengo, Matsima, Banks\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1849,
+    "5728356568": 1850
+   },
+   "admin_msg": 1849
   }
  ],
  "ultimo_resumo": 442,
