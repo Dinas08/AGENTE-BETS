@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 02/12/2026 22:28. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 02/12/2026 22:39. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 27 Green · 22 Red → **55%** de acerto (o modelo esperava 64%).
 - **Últimos 30 dias:** 113 Green · 59 Red → **66%** de acerto (o modelo esperava 64%).
@@ -63,7 +63,7 @@ _Atualizado automaticamente a 02/12/2026 22:28. Só dicas publicadas e já decid
 | 💎 Odd alta | 12 | 42% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 27 apostas extra que ficaram por publicar, 18 teriam dado Green (**67%**), contra 66% das publicadas.
+Das 28 apostas extra que ficaram por publicar, 19 teriam dado Green (**68%**), contra 66% das publicadas.
 
 ## Últimos Reds
 - 29/11 · Porto x Sp Lisbon **2-0** · xG 1.9-0.6 · Ambas marcam (49%, Ambas marcam)
