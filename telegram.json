@@ -5800,7 +5800,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🏆 <b>DFB-POKAL – QUARTA 02/12</b>\nEin Frankfurt x Dortmund | 19h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.48</b> (estimativa nas casas)\n\n📊 Golos esperados: Ein Frankfurt 1.4 – Dortmund 1.7\n📊 Ein Frankfurt: 3 vitórias nos últimos 6 jogos, xG 9.8 contra 10.0\n📊 Dortmund: 3 vitórias nos últimos 6 jogos, xG 7.5 contra 10.7\n🚑 Ein Frankfurt sem Ngankam, Uzun\n🚑 Dortmund sem Konstantelias\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-02T19:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-02T16:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5829,7 +5829,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🏆 <b>DFB-POKAL – QUARTA 02/12</b>\nBochum x Augsburg | 19h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.52</b> (estimativa nas casas)\n\n📊 Golos esperados: Bochum 1.1 – Augsburg 2.0\n📊 Bochum: 3 vitórias nos últimos 6 jogos, xG 9.2 contra 9.2\n📊 Augsburg: 2 vitórias nos últimos 6 jogos, xG 15.1 contra 10.8\n🚑 Bochum sem Gouweleeuw, Massengo, Matsima, Banks\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-02T19:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-02T16:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5866,6 +5866,122 @@
     "5728356568": 1854
    },
    "admin_msg": 1853
+  },
+  {
+   "pid": "0219405090",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-newcastle-manunited|over_2.5",
+    "match_id": "20261202-E0-newcastle-manunited",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Newcastle x Man United",
+    "prob": 0.6786,
+    "odd_casa": 1.45,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nNewcastle x Man United | 20h15\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.45</b>\n\n📊 Golos esperados: Newcastle 2.1 – Man United 1.4\n📊 Newcastle: 2 vitórias nos últimos 6 jogos, xG 7.3 contra 9.2\n📊 Man United: 0 vitórias nos últimos 6 jogos, xG 9.9 contra 16.2\n🚑 Newcastle sem Joelinton\n🚑 Man United sem Maguire, Mazraoui, Ugarte, Šeško\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T17:15:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1855,
+    "5728356568": 1856
+   },
+   "admin_msg": 1855
+  },
+  {
+   "pid": "0219405091",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-astonvilla-everton|btts_sim",
+    "match_id": "20261202-E0-astonvilla-everton",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Aston Villa x Everton",
+    "prob": 0.5645,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nAston Villa x Everton | 20h15\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.66</b> (estimativa nas casas)\n\n📊 Golos esperados: Aston Villa 1.6 – Everton 1.2\n📊 Aston Villa: 2 vitórias nos últimos 6 jogos, xG 10.1 contra 9.4\n📊 Everton: 2 vitórias nos últimos 6 jogos, xG 5.6 contra 10.5\n🚑 Aston Villa sem Onana, Ruggeri, Wan-Bissaka\n🚑 Everton sem Tarkowski\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T17:15:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1857,
+    "5728356568": 1858
+   },
+   "admin_msg": 1857
+  },
+  {
+   "pid": "0219405092",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-bournemouth-brighton|btts_sim",
+    "match_id": "20261202-E0-bournemouth-brighton",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Bournemouth x Brighton",
+    "prob": 0.5514,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nBournemouth x Brighton | 20h15\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Bournemouth 1.5 – Brighton 1.1\n📊 Bournemouth: 6 vitórias nos últimos 6 jogos, xG 14.6 contra 6.8\n📊 Brighton: 3 vitórias nos últimos 6 jogos, xG 10.4 contra 7.0\n🚑 Bournemouth sem Kluivert, Araujo\n🚑 Brighton sem Boscagli, Dunk, Vuskovic, Mitoma\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T17:15:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1859,
+    "5728356568": 1860
+   },
+   "admin_msg": 1859
+  },
+  {
+   "pid": "0219405093",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-brentford-arsenal|btts_sim",
+    "match_id": "20261202-E0-brentford-arsenal",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Brentford x Arsenal",
+    "prob": 0.5363,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nBrentford x Arsenal | 20h15\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.74</b> (estimativa nas casas)\n\n📊 Golos esperados: Brentford 1.2 – Arsenal 1.3\n📊 Brentford: 3 vitórias nos últimos 6 jogos, xG 8.9 contra 8.8\n📊 Arsenal: 4 vitórias nos últimos 6 jogos, xG 8.7 contra 5.8\n🚑 Brentford sem Thiago, Wilson, Collins, Henry\n🚑 Arsenal sem Rice, Saka, Zubimendi\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T17:15:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1861,
+    "5728356568": 1862
+   },
+   "admin_msg": 1861
   }
  ],
  "ultimo_resumo": 442,
