@@ -5663,6 +5663,122 @@
     "5728356568": 1836
    },
    "admin_msg": 1835
+  },
+  {
+   "pid": "0219012283",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-liverpool-sunderland|1",
+    "match_id": "20261202-E0-liverpool-sunderland",
+    "key": "1",
+    "texto": "Vitória Liverpool",
+    "jogo": "Liverpool x Sunderland",
+    "prob": 0.7918,
+    "odd_casa": 1.3,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nLiverpool x Sunderland | 19h30\n\n✅ <b>Dica: Vitória Liverpool</b>\n💰 Odd: <b>1.30</b>\n\n📊 Golos esperados: Liverpool 2.4 – Sunderland 0.6\n📊 Liverpool: 4 vitórias nos últimos 6 jogos, xG 12.5 contra 7.1\n📊 Sunderland: 1 vitória nos últimos 6 jogos, xG 6.1 contra 8.8\n🚑 Liverpool sem Ekitiké, Gakpo, Gravenberch, Bradley\n🚑 Sunderland sem Meunier, Fée, Xhaka, Brobbey\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1837,
+    "5728356568": 1838
+   },
+   "admin_msg": 1837
+  },
+  {
+   "pid": "0219012284",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-chelsea-crystalpalace|over_2.5",
+    "match_id": "20261202-E0-chelsea-crystalpalace",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Chelsea x Crystal Palace",
+    "prob": 0.6676,
+    "odd_casa": 1.47,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nChelsea x Crystal Palace | 19h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.47</b>\n\n📊 Golos esperados: Chelsea 2.2 – Crystal Palace 1.3\n📊 Chelsea: 2 vitórias nos últimos 6 jogos, xG 7.4 contra 8.9\n📊 Crystal Palace: 0 vitórias nos últimos 6 jogos, xG 8.0 contra 12.4\n🚑 Chelsea sem Pedro, James, Lacroix\n🚑 Crystal Palace sem Sarr, Tomiyasu, Riad\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1839,
+    "5728356568": 1840
+   },
+   "admin_msg": 1839
+  },
+  {
+   "pid": "0219012285",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-mancity-leeds|btts_sim",
+    "match_id": "20261202-E0-mancity-leeds",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Man City x Leeds",
+    "prob": 0.5985,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nMan City x Leeds | 19h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.56</b> (estimativa nas casas)\n\n📊 Golos esperados: Man City 1.6 – Leeds 1.3\n📊 Man City: 1 vitória nos últimos 6 jogos, xG 11.5 contra 7.0\n📊 Leeds: 3 vitórias nos últimos 6 jogos, xG 10.4 contra 5.0\n🚑 Man City sem Semenyo\n🚑 Leeds sem Bogle\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1841,
+    "5728356568": 1842
+   },
+   "admin_msg": 1841
+  },
+  {
+   "pid": "0219012286",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-E0-hull-nottmforest|btts_sim",
+    "match_id": "20261202-E0-hull-nottmforest",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Hull x Nott'm Forest",
+    "prob": 0.5534,
+    "odd_casa": null,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 02/12</b>\nHull x Nott&#x27;m Forest | 19h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Hull 1.3 – Nott&#x27;m Forest 1.4\n📊 Hull: 2 vitórias nos últimos 6 jogos, xG 6.0 contra 8.8\n📊 Nott&#x27;m Forest: 2 vitórias nos últimos 6 jogos, xG 8.5 contra 7.9\n🚑 Hull sem Iroegbunam\n🚑 Nott&#x27;m Forest sem Domínguez\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1843,
+    "5728356568": 1844
+   },
+   "admin_msg": 1843
   }
  ],
  "ultimo_resumo": 442,
