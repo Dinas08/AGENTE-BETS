@@ -41,9 +41,10 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - 2026-11-27 · Eredivisie: vitórias da casa a 70%+ sobrestimadas (Groningen 76% 1-1 Willem II; antes Utrecht, Telstar, Feyenoord, também em observação): 2+ casos. Limitar casa a ≤62% e Mais 2.5 a ≤58%. Ativa.
 - 2026-11-27 · Favorito com 6-7 baixas titulares (Werder Bremen 63% 3-3 M'gladbach; 01/12 Holstein Kiel 5-2 Köln a 61%, sem GR e 5 titulares): descontar 15+ pts ao favorito, reforça a lição de 3+ baixas.
 
-## Em observação (1 ocorrência — confirmar antes de agir)
+- **2026-12-02 · Rotação total em taça contra equipa inferior: favorito sobrestimado (3 casos).** Evidência: Como 0-2 Cremonese (87%, 11 alterações; desfecho a 4%, xG 1.94-1.0 a favor), Inter 1-0 Genoa (78%, Mais 2.5 a 69% falhou), Coventry 2-0 Ipswich (Mais 2.5 64% falhou). O que fazer: com 8+ alterações previsíveis, favorito ≤75%, dupla "1X" ≤88%, −10 a −15% nos golos marcados e descontar 8-10 pts ao Mais 2.5.
+- 2026-12-02 · Arsenal 4 empates seguidos (1-1 Brentford, xG 1.40-0.64, golo sofrido aos 88') e Dortmund 2 derrotas (1-2 Leverkusen, 2-5 Frankfurt): aplica a lição de quebra de forma (≤45-50%).
 
-- 2026-12-01 · Rotação de favorito em taça/jogo seguido: o Mais 2.5 e o BTTS não foram descontados (Inter 1-0 Genoa a 69%, Coventry 2-0 Ipswich a 64%; antes Benfica 4-0 só falhou na combinada). 2 casos; se houver um 3.º, descontar Mais 2.5 em 8-10 pts quando há rotação.
+## Em observação (1 ocorrência — confirmar antes de agir)
 
 - 2026-11-29 · Defesa com 3 centrais fora (Hoffenheim 0-4 Augsburg, vermelho) e favorito belga visitante com central fora (Standard 3-1 Club Brugge, 59%): descontar +8 a +10 nos golos sofridos com 3 centrais fora. Liga Portugal: a casa ganhou 2/2 no domingo (Gil Vicente, Porto), a lição de 28/11 fica 2/6 neste fim de semana: sem ação. Dortmund em casa após Europa (1-2 Leverkusen): rotação pesa mais do que −3%.
 
