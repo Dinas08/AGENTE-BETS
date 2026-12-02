@@ -5995,7 +5995,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nSociedad 0-4 Real Madrid",
    "expira": "2026-12-03T20:01:11.852049",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 1865,
     "5728356568": 1866
@@ -6051,7 +6051,12 @@
    "texto": "🌎 <b>AMÉRICAS</b>\n\n🇺🇸 <b>MLS – QUINTA 03/12</b>\nInter Miami x Columbus Crew | 00h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.23</b> (estimativa nas casas)\n\n📊 Golos esperados: Inter Miami 2.1 – Columbus Crew 2.1\n📊 Inter Miami: 2 vitórias nos últimos 6 jogos\n📊 Columbus Crew: 6 vitórias nos últimos 6 jogos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-02T21:30:00"
+   "enviar_a": "2026-12-02T21:30:00",
+   "admin_msgs": {
+    "5575304800": 1871,
+    "5728356568": 1872
+   },
+   "admin_msg": 1871
   },
   {
    "pid": "0221011397",
@@ -6073,7 +6078,12 @@
    "texto": "🌎 <b>AMÉRICAS</b>\n\n🇧🇷 <b>BRASILEIRÃO – QUINTA 03/12</b>\nVasco x Vitoria | 00h30\n\n✅ <b>Dica: Vitória Vasco</b>\n💰 Odd: <b>1.44</b>\n\n📊 Golos esperados: Vasco 2.4 – Vitoria 0.9\n📊 Vasco: 4 vitórias nos últimos 6 jogos\n📊 Vitoria: 2 vitórias nos últimos 6 jogos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-02T21:30:00"
+   "enviar_a": "2026-12-02T21:30:00",
+   "admin_msgs": {
+    "5575304800": 1873,
+    "5728356568": 1874
+   },
+   "admin_msg": 1873
   },
   {
    "pid": "0221011398",
@@ -6148,7 +6158,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1875,
+    "5728356568": 1876
+   },
+   "admin_msg": 1875
   },
   {
    "pid": "02210113101",
@@ -6172,7 +6187,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1877,
+    "5728356568": 1878
+   },
+   "admin_msg": 1877
   },
   {
    "pid": "02210113102",
@@ -6196,7 +6216,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1879,
+    "5728356568": 1880
+   },
+   "admin_msg": 1879
   },
   {
    "pid": "02210113103",
@@ -6220,7 +6245,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1881,
+    "5728356568": 1882
+   },
+   "admin_msg": 1881
   },
   {
    "pid": "02210113104",
@@ -6244,7 +6274,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1883,
+    "5728356568": 1884
+   },
+   "admin_msg": 1883
   },
   {
    "pid": "02210113105",
@@ -6268,7 +6303,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1885,
+    "5728356568": 1886
+   },
+   "admin_msg": 1885
   },
   {
    "pid": "02210113106",
@@ -6292,7 +6332,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1887,
+    "5728356568": 1888
+   },
+   "admin_msg": 1887
   },
   {
    "pid": "02210113107",
@@ -6316,7 +6361,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1889,
+    "5728356568": 1890
+   },
+   "admin_msg": 1889
   },
   {
    "pid": "02210113108",
@@ -6340,7 +6390,12 @@
    "expira": "2026-12-03T00:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-02T21:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1891,
+    "5728356568": 1892
+   },
+   "admin_msg": 1891
   },
   {
    "pid": "02210113109",
@@ -6464,6 +6519,6 @@
   }
  ],
  "ultimo_resumo": 442,
- "offset_admin": 820373940,
+ "offset_admin": 820373941,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBjGsLoRQebegHck2IP3qpG1_IDm0YAALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
