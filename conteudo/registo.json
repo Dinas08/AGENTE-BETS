@@ -163,6 +163,17 @@
    "duracao": 58.8,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261202_kiel_koln": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-02T10:23",
+   "tipo": "jogo",
+   "tema": "Kiel 5-2 Köln: a 2.ª divisão eliminou a Bundesliga (hat-trick de quem ainda não marcava)",
+   "match_id": "20261201-DFB-holsteinkiel-fckoln",
+   "hora": "12:30",
+   "duracao": 59.3,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
