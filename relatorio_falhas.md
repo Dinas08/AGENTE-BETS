@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 02/12/2026 00:01. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 02/12/2026 20:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 26 Green · 22 Red → **54%** de acerto (o modelo esperava 64%).
-- **Últimos 30 dias:** 112 Green · 59 Red → **65%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 115 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 27 Green · 22 Red → **55%** de acerto (o modelo esperava 64%).
+- **Últimos 30 dias:** 113 Green · 59 Red → **66%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 116 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
@@ -17,7 +17,7 @@ _Atualizado automaticamente a 02/12/2026 00:01. Só dicas publicadas e já decid
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Resultado 1X2 | 60 | 67% | 66% | ✅ bem |
-| Golos +/- | 56 | 71% | 67% | ✅ bem |
+| Golos +/- | 57 | 72% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
@@ -33,8 +33,8 @@ _Atualizado automaticamente a 02/12/2026 00:01. Só dicas publicadas e já decid
 | Serie A | 17 | 76% | 65% | ⬆️ confiança a menos |
 | Liga Europa | 13 | 38% | 64% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
+| LaLiga | 10 | 80% | 67% | ⬆️ confiança a menos |
 | Liga Portugal | 9 | 44% | 62% | ⬇️ confiança a mais |
-| LaLiga | 9 | 78% | 66% | ⬆️ confiança a menos |
 | Bundesliga | 8 | 62% | 63% | ✅ bem |
 | Eredivisie | 7 | 86% | 68% | ⏳ poucos dados |
 | MLS | 6 | 50% | 62% | ⏳ poucos dados |
@@ -50,7 +50,7 @@ _Atualizado automaticamente a 02/12/2026 00:01. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 73 | 62% | 60% | ✅ bem |
-| 65-75% | 62 | 71% | 70% | ✅ bem |
+| 65-75% | 63 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 18 | 94% | 78% | ⬆️ confiança a menos |
 
@@ -59,7 +59,7 @@ _Atualizado automaticamente a 02/12/2026 00:01. Só dicas publicadas e já decid
 |---|---|---|---|---|
 | ☀️ Manhã | 132 | 67% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
-| 🌙 Tardia | 12 | 83% | 65% | ⬆️ confiança a menos |
+| 🌙 Tardia | 13 | 85% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 12 | 42% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas

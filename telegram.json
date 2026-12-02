@@ -2285,7 +2285,7 @@
    "prob": 0.744,
    "odd_casa": 1.3,
    "data": "2026-12-02",
-   "resultado": null,
+   "resultado": true,
    "tipo": "tardia",
    "extra": true,
    "message_id": 443
@@ -5858,7 +5858,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🏆 <b>COPPA ITALIA – QUARTA 02/12</b>\nComo x Cremonese | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.25</b> (estimativa nas casas)\n\n📊 Golos esperados: Como 3.3 – Cremonese 0.8\n📊 Como: 5 vitórias nos últimos 6 jogos, xG 8.3 contra 4.9\n📊 Cremonese: 4 vitórias nos últimos 6 jogos, xG 9.1 contra 9.3\n🚑 Como sem Kean\n🚑 Cremonese sem Vogliacco\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-02T20:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-02T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -5982,6 +5982,54 @@
     "5728356568": 1862
    },
    "admin_msg": 1861
+  },
+  {
+   "pid": "0220011194",
+   "origem": "resultado",
+   "data": "2026-12-02",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 443,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nSociedad 0-4 Real Madrid",
+   "expira": "2026-12-03T20:01:11.852049",
+   "estado": "pendente",
+   "admin_msgs": {
+    "5575304800": 1865,
+    "5728356568": 1866
+   },
+   "admin_msg": 1865
+  },
+  {
+   "pid": "0220011395",
+   "origem": "tardia",
+   "data": "2026-12-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261202-SP1-barcelona-athmadrid|1",
+    "match_id": "20261202-SP1-barcelona-athmadrid",
+    "key": "1",
+    "texto": "Vitória Barcelona",
+    "jogo": "Barcelona x Ath Madrid",
+    "prob": 0.7027,
+    "odd_casa": 1.38,
+    "data": "2026-12-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – QUARTA 02/12</b>\nBarcelona x Ath Madrid | 20h30\n\n✅ <b>Dica: Vitória Barcelona</b>\n💰 Odd: <b>1.38</b>\n\n📊 Golos esperados: Barcelona 2.5 – Ath Madrid 1.1\n📊 Barcelona: 5 vitórias nos últimos 6 jogos, xG 15.3 contra 7.1\n📊 Ath Madrid: 5 vitórias nos últimos 6 jogos, xG 11.7 contra 6.5\n🚑 Barcelona sem Jong, Balde, López\n🚑 Ath Madrid sem Lookman, Sørloth, Pubill\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-02T20:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-02T17:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1867,
+    "5728356568": 1868
+   },
+   "admin_msg": 1867
   }
  ],
  "ultimo_resumo": 442,
