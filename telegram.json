@@ -5155,6 +5155,89 @@
     "5728356568": 1926
    },
    "admin_msg": 1925
+  },
+  {
+   "pid": "0312474960",
+   "origem": "dicas",
+   "data": "2026-12-03",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261203-CI-juventus-sassuolo|1",
+    "match_id": "20261203-CI-juventus-sassuolo",
+    "key": "1",
+    "texto": "Vitória Juventus",
+    "jogo": "Juventus x Sassuolo",
+    "prob": 0.7227,
+    "odd_casa": 1.37,
+    "data": "2026-12-03",
+    "resultado": null
+   },
+   "texto": "🏆 <b>COPPA ITALIA – QUINTA 03/12</b>\nJuventus x Sassuolo | 20h00\n\n✅ <b>Dica: Vitória Juventus</b>\n💰 Odd: <b>1.37</b>\n\n📊 Golos esperados: Juventus 2.3 – Sassuolo 0.8\n📊 Juventus: 3 vitórias nos últimos 6 jogos, xG 8.2 contra 6.7\n📊 Sassuolo: 0 vitórias nos últimos 6 jogos, xG 4.8 contra 15.5\n🚑 Juventus sem Yildiz, Locatelli, Thuram\n🚑 Sassuolo sem Leysen, Koné\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-03T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-03T17:00:00"
+  },
+  {
+   "pid": "0312474961",
+   "origem": "dicas",
+   "data": "2026-12-03",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261203-E0-tottenham-fulham|cantos_over_9.5",
+    "match_id": "20261203-E0-tottenham-fulham",
+    "key": "cantos_over_9.5",
+    "texto": "Mais de 9.5 cantos",
+    "jogo": "Tottenham x Fulham",
+    "prob": 0.5916,
+    "odd_casa": null,
+    "data": "2026-12-03",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUINTA 03/12</b>\nTottenham x Fulham | 20h00\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.55</b> (estimativa nas casas)\n\n📊 Golos esperados: Tottenham 1.6 – Fulham 0.9\n📊 Tottenham: 5 vitórias nos últimos 6 jogos, xG 9.8 contra 4.6\n📊 Fulham: 2 vitórias nos últimos 6 jogos, xG 7.2 contra 7.4\n🚑 Tottenham sem Simons, Savio, Maddison\n🚑 Fulham sem Andersen, Rowe\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-03T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-03T17:00:00"
+  },
+  {
+   "pid": "0312474962",
+   "origem": "dicas",
+   "data": "2026-12-03",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-03",
+    "tipo": "segura",
+    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+    "partes": [
+     "20261203-CI-juventus-sassuolo|1",
+     "20261203-E0-tottenham-fulham|cantos_over_9.5"
+    ],
+    "pernas": [
+     {
+      "id": "20261203-CI-juventus-sassuolo|1",
+      "match_id": "20261203-CI-juventus-sassuolo",
+      "key": "1",
+      "prob": 0.7227,
+      "odd_casa": 1.37,
+      "jogo": "Juventus x Sassuolo",
+      "texto": "Vitória Juventus"
+     },
+     {
+      "id": "20261203-E0-tottenham-fulham|cantos_over_9.5",
+      "match_id": "20261203-E0-tottenham-fulham",
+      "key": "cantos_over_9.5",
+      "prob": 0.5916,
+      "odd_casa": null,
+      "jogo": "Tottenham x Fulham",
+      "texto": "Mais de 9.5 cantos"
+     }
+    ],
+    "prob": 0.4275,
+    "resultado": null
+   },
+   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Juventus x Sassuolo: Vitória Juventus (@1.37)\n• Tottenham x Fulham: Mais de 9.5 cantos (@1.55)\n\n💰 Odd total: <b>2.12</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-03T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-03T17:00:00"
   }
  ],
  "ultimo_resumo": 445,
