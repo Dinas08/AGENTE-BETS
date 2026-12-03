@@ -9,4 +9,4 @@
 
 - 2026-11-24 · 0-3 fora com Chapecoense (61%, 17%): favorito sem odds sobrevalorizado no Brasileirão.
 
-- 2026-12-02 · 1-1 com Coritiba em casa (47
+- 2026-12-02 · 1-1 com Coritiba em casa (47%, 9-2 em cantos): última jornada sem nada em jogo; empate de domínio sem eficácia.
