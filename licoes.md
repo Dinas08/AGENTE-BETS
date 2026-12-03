@@ -33,7 +33,7 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - **2026-11-23 · Ligue 1/Monaco: favoritos com muito xG e poucos golos (Monaco 1-1 Auxerre, Lens 1-1 Toulouse) e Monaco em 6 jogos sem vencer.** O que fazer: Monaco como grande instável (−3 a −5 nos golos marcados; ATENÇÃO: Monaco 3-1 Lyon fora a 29/11, a confirmar antes de aplicar); preferir '1X' à vitória seca em favoritos de 48-67% na Ligue 1.
 
-- **2026-11-24 · Brasileirão sem odds: favoritos a 58-63% falham demais.** Evidência: 23/11 1X2 0/4 (Inter 2-5 Vitória 63%, Santos 0-2 Grêmio 58%, Chapecoense 3-0 Palmeiras 61%, Botafogo 1-1 São Paulo 38%); antes Grémio 0-0 Bahia, Coritiba 0-1 Santos. O que fazer: favoritos sem odds ≤52%, evitar "X ou 2"/"1X" a 83-87% como dica segura e preferir mercados de cantos/cartões ou nenhuma dica.
+- **2026-11-24 · Brasileirão sem odds: favoritos a 58-63% falham demais.** Evidência: 23/11 1X2 0/4 (Inter 2-5 Vitória 63%, Santos 0-2 Grêmio 58%, Chapecoense 3-0 Palmeiras 61%, Botafogo 1-1 São Paulo 38%); antes Grémio 0-0 Bahia, Coritiba 0-1 Santos. O que fazer: favoritos sem odds ≤52%, evitar "X ou 2"/"1X" a 83-87% como dica segura e preferir mercados de cantos/cartões ou nenhuma dica. REFORÇADA a 02/12 (38.ª jornada): Flamengo campeão 0-0 Chapecoense a 86% com Mais 2.5 a 79% (21 remates, 0 golos) e Athletico-PR/Palmeiras 1-1 a 47-54%; sem odds nunca acima de 70% e, com campeão/despromovido já decidido, −10 a −15% nos golos. Aplicável só em 2027.
 - **2026-11-24 · Man City sem ganhar há 3 jogos (2-2 Napoli a 70%)** reforça a lição de quebra de forma de grandes equipas: aplicar o limite de ≤55% e −3 a −5 de golos marcados.
 
 - **2026-11-25 · Grandes europeus desfalcados (4+ titulares) fora de casa: 3.º caso.** Evidência: Bayern 1-1 Köln, Man City 2-2 Napoli, Lille 2-1 Bayern (53%, sem Kane/Olise/Neuer; xG 1.2-2.1). O que fazer: nestes casos limitar a ≤45-50% e −6 a −10 nos golos marcados; reforça as lições de baixas e de quebra de forma. 4.º caso a 28/11: Hamburg 0-0 Bayern (73%, sem Kane/Neuer/Davies/Gnabry; Kimmich expulso aos 44') — limitar a ≤50% também na Bundesliga.
@@ -45,6 +45,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - 2026-12-02 · Arsenal 4 empates seguidos (1-1 Brentford, xG 1.40-0.64, golo sofrido aos 88') e Dortmund 2 derrotas (1-2 Leverkusen, 2-5 Frankfurt): aplica a lição de quebra de forma (≤45-50%).
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
+
+- 2026-12-03 · MLS sem odds: LAFC 0-1 St. Louis (Mais 2.5 67%, BTTS 68%) e New England 2-1 Philadelphia (Menos 2.5 51%): 2/6 nos golos; a lição de MLS/Liga MX sem odds mantém-se, observar 1 semana.
 
 - 2026-11-29 · Defesa com 3 centrais fora (Hoffenheim 0-4 Augsburg, vermelho) e favorito belga visitante com central fora (Standard 3-1 Club Brugge, 59%): descontar +8 a +10 nos golos sofridos com 3 centrais fora. Liga Portugal: a casa ganhou 2/2 no domingo (Gil Vicente, Porto), a lição de 28/11 fica 2/6 neste fim de semana: sem ação. Dortmund em casa após Europa (1-2 Leverkusen): rotação pesa mais do que −3%.
 
