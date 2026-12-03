@@ -196,6 +196,17 @@
    "duracao": 70.1,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261203_barcelona_atletico": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-03T23:24",
+   "tipo": "jogo",
+   "tema": "Barcelona 2-1 Atlético: os dois golos nasceram do mesmo jogador",
+   "match_id": "20261202-SP1-barcelona-athmadrid",
+   "hora": "19:30",
+   "duracao": 67.5,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
