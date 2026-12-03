@@ -5175,7 +5175,12 @@
    "texto": "🏆 <b>COPPA ITALIA – QUINTA 03/12</b>\nJuventus x Sassuolo | 20h00\n\n✅ <b>Dica: Vitória Juventus</b>\n💰 Odd: <b>1.37</b>\n\n📊 Golos esperados: Juventus 2.3 – Sassuolo 0.8\n📊 Juventus: 3 vitórias nos últimos 6 jogos, xG 8.2 contra 6.7\n📊 Sassuolo: 0 vitórias nos últimos 6 jogos, xG 4.8 contra 15.5\n🚑 Juventus sem Yildiz, Locatelli, Thuram\n🚑 Sassuolo sem Leysen, Koné\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-03T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-03T17:00:00"
+   "enviar_a": "2026-12-03T17:00:00",
+   "admin_msgs": {
+    "5575304800": 1949,
+    "5728356568": 1950
+   },
+   "admin_msg": 1949
   },
   {
    "pid": "0312474961",
@@ -5196,7 +5201,12 @@
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUINTA 03/12</b>\nTottenham x Fulham | 20h00\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.55</b> (estimativa nas casas)\n\n📊 Golos esperados: Tottenham 1.6 – Fulham 0.9\n📊 Tottenham: 5 vitórias nos últimos 6 jogos, xG 9.8 contra 4.6\n📊 Fulham: 2 vitórias nos últimos 6 jogos, xG 7.2 contra 7.4\n🚑 Tottenham sem Simons, Savio, Maddison\n🚑 Fulham sem Andersen, Rowe\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-03T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-03T17:00:00"
+   "enviar_a": "2026-12-03T17:00:00",
+   "admin_msgs": {
+    "5575304800": 1951,
+    "5728356568": 1952
+   },
+   "admin_msg": 1951
   },
   {
    "pid": "0312474962",
@@ -5237,7 +5247,12 @@
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Juventus x Sassuolo: Vitória Juventus (@1.37)\n• Tottenham x Fulham: Mais de 9.5 cantos (@1.55)\n\n💰 Odd total: <b>2.12</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-03T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-03T17:00:00"
+   "enviar_a": "2026-12-03T17:00:00",
+   "admin_msgs": {
+    "5575304800": 1953,
+    "5728356568": 1954
+   },
+   "admin_msg": 1953
   }
  ],
  "ultimo_resumo": 445,
