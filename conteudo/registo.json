@@ -185,6 +185,17 @@
    "duracao": 61.6,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261203_sociedad_realmadrid": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-03T10:23",
+   "tipo": "jogo",
+   "tema": "Sociedad 0-4 Real Madrid: 0-0 ao intervalo e três golos do mesmo homem",
+   "match_id": "20261202-SP1-sociedad-realmadrid",
+   "hora": "19:30",
+   "duracao": 70.1,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
