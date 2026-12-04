@@ -4995,6 +4995,64 @@
     "5728356568": 1996
    },
    "admin_msg": 1995
+  },
+  {
+   "pid": "0419104753",
+   "origem": "tardia",
+   "data": "2026-12-04",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261204-F1-toulouse-parissg|over_2.5",
+    "match_id": "20261204-F1-toulouse-parissg",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Toulouse x Paris SG",
+    "prob": 0.7112,
+    "odd_casa": null,
+    "data": "2026-12-04",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SEXTA 04/12</b>\nToulouse x Paris SG | 19h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.33</b> (estimativa nas casas)\n\n📊 Golos esperados: Toulouse 1.2 – Paris SG 2.6\n📊 Toulouse: 3 vitórias nos últimos 6 jogos, xG 8.9 contra 7.6\n📊 Paris SG: 6 vitórias nos últimos 6 jogos, xG 14.4 contra 6.8\n🚑 Toulouse sem Nicolaisen\n🚑 Paris SG sem Doué, Kvaratskhelia\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-04T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-04T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1997,
+    "5728356568": 1998
+   },
+   "admin_msg": 1997
+  },
+  {
+   "pid": "0419104754",
+   "origem": "tardia",
+   "data": "2026-12-04",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261204-I1-bologna-roma|over_2.5",
+    "match_id": "20261204-I1-bologna-roma",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Bologna x Roma",
+    "prob": 0.6273,
+    "odd_casa": 1.69,
+    "data": "2026-12-04",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SEXTA 04/12</b>\nBologna x Roma | 19h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.69</b>\n\n📊 Golos esperados: Bologna 1.1 – Roma 2.1\n📊 Bologna: 4 vitórias nos últimos 6 jogos, xG 12.1 contra 8.7\n📊 Roma: 5 vitórias nos últimos 6 jogos, xG 17.5 contra 10.1\n🚑 Bologna sem Holm, Miranda\n🚑 Roma sem Pellegrini, Malen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-04T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-04T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 1999,
+    "5728356568": 2000
+   },
+   "admin_msg": 1999
   }
  ],
  "ultimo_resumo": 445,
