@@ -5082,6 +5082,35 @@
     "5728356568": 2009
    },
    "admin_msg": 2008
+  },
+  {
+   "pid": "0419504756",
+   "origem": "tardia",
+   "data": "2026-12-04",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261204-P1-splisbon-maritimo|over_2.5",
+    "match_id": "20261204-P1-splisbon-maritimo",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Sp Lisbon x Maritimo",
+    "prob": 0.6455,
+    "odd_casa": 1.45,
+    "data": "2026-12-04",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SEXTA 04/12</b>\nSp Lisbon x Maritimo | 20h15\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.45</b>\n\n📊 Golos esperados: Sp Lisbon 2.8 – Maritimo 0.5\n📊 Sp Lisbon: 3 vitórias nos últimos 6 jogos, xG 9.7 contra 7.0\n📊 Maritimo: 0 vitórias nos últimos 6 jogos, xG 5.3 contra 8.5\n🚑 Maritimo sem Correia, Guzzo, Santiago\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-04T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-04T17:15:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2010,
+    "5728356568": 2011
+   },
+   "admin_msg": 2010
   }
  ],
  "ultimo_resumo": 445,
