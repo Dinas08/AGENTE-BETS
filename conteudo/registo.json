@@ -207,6 +207,17 @@
    "duracao": 67.5,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261204_tres_grandes_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-04T10:22",
+   "tipo": "antevisao",
+   "tema": "3 grandes em 24 horas: 88%, 72% e 67% (e uma maldição de 16 anos)",
+   "match_id": "",
+   "hora": "12:30",
+   "duracao": 58.1,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
