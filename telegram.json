@@ -4941,6 +4941,33 @@
     "5728356568": 1954
    },
    "admin_msg": 1953
+  },
+  {
+   "pid": "0418310351",
+   "origem": "tardia",
+   "data": "2026-12-04",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261204-N1-telstar-groningen|btts_sim",
+    "match_id": "20261204-N1-telstar-groningen",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Telstar x Groningen",
+    "prob": 0.6658,
+    "odd_casa": null,
+    "data": "2026-12-04",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇳🇱 <b>EREDIVISIE – SEXTA 04/12</b>\nTelstar x Groningen | 19h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.40</b> (estimativa nas casas)\n\n📊 Golos esperados: Telstar 1.6 – Groningen 1.8\n📊 Telstar: 1 vitória nos últimos 6 jogos, xG 8.4 contra 11.3\n📊 Groningen: 0 vitórias nos últimos 6 jogos, xG 12.2 contra 13.0\n🚑 Groningen sem Janse, Jeng\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-04T19:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-04T16:00:00",
+   "admin_msgs": {
+    "5575304800": 1993,
+    "5728356568": 1994
+   },
+   "admin_msg": 1993
   }
  ],
  "ultimo_resumo": 445,
