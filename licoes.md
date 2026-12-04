@@ -44,6 +44,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - **2026-12-02 · Rotação total em taça contra equipa inferior: favorito sobrestimado (3 casos).** Evidência: Como 0-2 Cremonese (87%, 11 alterações; desfecho a 4%, xG 1.94-1.0 a favor), Inter 1-0 Genoa (78%, Mais 2.5 a 69% falhou), Coventry 2-0 Ipswich (Mais 2.5 64% falhou). O que fazer: com 8+ alterações previsíveis, favorito ≤75%, dupla "1X" ≤88%, −10 a −15% nos golos marcados e descontar 8-10 pts ao Mais 2.5.
 - 2026-12-02 · Arsenal 4 empates seguidos (1-1 Brentford, xG 1.40-0.64, golo sofrido aos 88') e Dortmund 2 derrotas (1-2 Leverkusen, 2-5 Frankfurt): aplica a lição de quebra de forma (≤45-50%).
 
+- 2026-12-04 · Mais 2.5 a 60-77% com favorito sólido caiu 4 vezes no dia (Bayern 1-0 Paderborn 77%, Toulouse 0-2 PSG 69%, Bologna 1-0 Roma 60%, Telstar 1-1 Groningen 66%); semana 53% contra 61% previsto. Reforça a lição ativa de Mais 2.5: com favorito ≥70% preferir 1X ou Menos 3.5, e −3 a −5 nos golos do outsider.
+
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
 - 2026-12-03 · MLS sem odds: LAFC 0-1 St. Louis (Mais 2.5 67%, BTTS 68%) e New England 2-1 Philadelphia (Menos 2.5 51%): 2/6 nos golos; a lição de MLS/Liga MX sem odds mantém-se, observar 1 semana.
@@ -90,3 +92,4 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-11-23 · Schalke em casa: 5 jogos sem marcar (0-0 com Stuttgart); descontar golos do Schalke em casa (−5). 1 caso confirmado. Dados 'TBD' na MLS (Vancouver) são erro do calendário, ignorar.
 - 2026-11-25 · Cantos 'Mais 9.5' a 75%+ em favoritos europeus (Shakhtar–Fener 8, Atlético–Viking 7) falharam; Mais 2.5 a 70-82% 4/6 falhados em 2 dias. 1 dia, observar.
+- 2026-12-04 · Defesas com 3+ baixas defensivas sofrem mais do que +8 (Alavés 2-2 Espanyol, 4 baixas): usar +10 a +12 (junta-se aos casos Hoffenheim, Standard). 04/12: FA Cup, Wycombe 0-2 MK Dons (44%, domínio 9-2 cantos) soma-se aos favoritos de taças inglesas que falham.

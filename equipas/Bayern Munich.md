@@ -11,3 +11,5 @@
 - 25/11/2026 (Champions): Lille 2-1 Bayern (Bayern 53%, 18% para este desfecho). Sem Kane/Olise/Neuer/Gnabry/Davies; xG 1.18 vs 2.11, autogolo de Pavlovic aos 65. Erro de leitura: grande desfalcado fora não passa de ~45%. 1.ª derrota da época.
 
 - 2026-11-28 · Hamburg 0-0 Bayern (73%, desfecho a 17%): sem Kane (meses), Neuer, Davies, Gnabry; Kimmich expulso aos 44'; 11 remates (mínimo da época). Erro de leitura: 73% fora com 4 baixas titulares excessivo. Limitar a ≤50% enquanto Kane estiver fora.
+
+- 04/12/2026 (S49): 1-0 Paderborn (80%, Mais 2.5 77% falhou) sem Kane, Musiala, Neuer, Laimer e Saibari: ajuste de baixas nos golos marcados ficou curto (usar −12 a −15 com 4+ titulares fora).
