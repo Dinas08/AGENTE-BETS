@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03",
+  "atualizado_em": "2026-12-04",
   "equipas": {
     "Fulham": {
       "golos_marcados": -3,
@@ -455,6 +455,482 @@
         "Sports Mole (03/12/2026)"
       ],
       "valido_ate": "2026-12-05"
+    },
+    "Chelsea": {
+      "golos_marcados": -4,
+      "golos_sofridos": 4,
+      "motivo": "James, Lacroix, Hato e Gittens fora; Caicedo a central; Joao Pedro dúvida (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Reece James",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Maxence Lacroix",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jorrel Hato",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jamie Gittens",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "João Pedro",
+          "motivo": "coxa (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://africasoccer.com/chelsea-v-liverpool-injuries-shape-probable-line-ups-for-stamford-bridge-meeting/"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Liverpool": {
+      "golos_marcados": -4,
+      "golos_sofridos": 0,
+      "motivo": "Gravenberch, Leoni, Bradley e Ekitike fora; Gakpo dúvida (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Ryan Gravenberch",
+          "motivo": "calcanhar",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Conor Bradley",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Giovanni Leoni",
+          "motivo": "joelho",
+          "importancia": "suplente"
+        },
+        {
+          "jogador": "Hugo Ekitike",
+          "motivo": "Aquiles",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Cody Gakpo",
+          "motivo": "dúvida",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.newsminimalist.com/articles/liverpool-vs-chelsea-confirmed-team-news-and-predicted-lineup-for-premier-league-clash-9fe3b216"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Man United": {
+      "golos_marcados": -5,
+      "golos_sofridos": 3,
+      "motivo": "Baleba, Sesko, Ugarte e Rashford fora; Mazraoui dúvida (doença) (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Benjamin Sesko",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Carlos Baleba",
+          "motivo": "isquiotibiais",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Manuel Ugarte",
+          "motivo": "cruzado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Marcus Rashford",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://dave.sport/news/man-utd-vs-coventry-injury-news/"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Coventry": {
+      "golos_marcados": -6,
+      "golos_sofridos": 5,
+      "motivo": "Haji Wright, Awoniyi, Amenda, Eccles e Woolfenden fora; Yirenkyi dúvida (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Haji Wright",
+          "motivo": "muscular",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Taiwo Awoniyi",
+          "motivo": "tornozelo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Aurèle Amenda",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Josh Eccles",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Luke Woolfenden",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://dave.sport/news/man-utd-vs-coventry-injury-news/"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Brentford": {
+      "golos_marcados": -4,
+      "golos_sofridos": 4,
+      "motivo": "Collins, Hickey, Henry, Furo e Milambo fora; Wilson dúvida (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Nathan Collins",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Aaron Hickey",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Rico Henry",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Callum Wilson",
+          "motivo": "tornozelo (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://khelnow.com/football/brentford-vs-manchester-city-preview-premier-league-202612"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Barcelona": {
+      "golos_marcados": -6,
+      "golos_sofridos": 4,
+      "motivo": "Yamal (bíceps femoral), Christensen, De Jong e Bernal fora (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Lamine Yamal",
+          "motivo": "bíceps femoral (até à pausa de Natal)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Andreas Christensen",
+          "motivo": "molestias",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Frenkie de Jong",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Marc Bernal",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.mundiario.com/deportes/andreas-christensen-es-baja-fc-barcelona-medirse-celta-vigo/20261203234150456557.html"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Celta": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Hugo González e Miguel Román fora; Aspas e Borja Iglesias dúvidas (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Hugo González",
+          "motivo": "recto anterior",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Miguel Román",
+          "motivo": "joelho",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Iago Aspas",
+          "motivo": "dúvida",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.jornadaperfecta.com/partido/13456/barcelona-celta"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Leverkusen": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Terrier e Andrich fora (musculares; Andrich até janeiro) (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Aleix García/Andrich",
+          "motivo": "Andrich: gémeo, até janeiro",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Terrier",
+          "motivo": "coxa",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://tipsterio.de/sportwetten-tipps/bayer-04-leverkusen-vs-borussia-moenchengladbach-wett-tipp-prognose-05-12-2026"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "M'gladbach": {
+      "golos_marcados": -4,
+      "golos_sofridos": 4,
+      "motivo": "Leopold, Leszczynski, Ullrich, Hashioka e Hack fora (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Leopold",
+          "motivo": "cruzado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Leszczynski",
+          "motivo": "menisco",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Ullrich",
+          "motivo": "clavícula",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Hashioka",
+          "motivo": "muscular",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Hack",
+          "motivo": "muscular",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.gladbachlive.de/news/doppel-ausfall-fuer-gladbach-fuer-polanski-kommt-s-knueppeldick-1111909"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Inter": {
+      "golos_marcados": -4,
+      "golos_sofridos": 3,
+      "motivo": "Bastoni e Calhanoglu fora (Calhanoglu até meados de dezembro) (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Alessandro Bastoni",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Hakan Calhanoglu",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153024878/frosinone-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Frosinone": {
+      "golos_marcados": -5,
+      "golos_sofridos": 0,
+      "motivo": "Kvernadze e Birligea fora (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Kvernadze",
+          "motivo": "peroneal",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Birligea",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153024878/frosinone-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "AZ Alkmaar": {
+      "golos_marcados": -5,
+      "golos_sofridos": 0,
+      "motivo": "Kees Smit, Schouten, Patati, Resink e Hornkamp fora (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Kees Smit",
+          "motivo": "virilha",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Lewis Schouten",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Weslley Patati",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jizz Hornkamp",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.beste-bookmakers.nl/az-vs-psv-voorspelling-en-wedtip-05-12-2026"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "PSV Eindhoven": {
+      "golos_marcados": -6,
+      "golos_sofridos": 4,
+      "motivo": "Perisic, Ouaissa, Mauro Júnior, J. Schouten, Bruns fora; Nagalo e Pléa suspensos (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Ivan Perisic",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Sami Ouaissa",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Mauro Júnior",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Adamo Nagalo",
+          "motivo": "castigo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Alassane Pléa",
+          "motivo": "castigo",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://pouletips.nl/eredivisie/psv/opstelling/"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Lens": {
+      "golos_marcados": -3,
+      "golos_sofridos": 4,
+      "motivo": "Nawrocki (cruzado) e Édouard fora; Aguilar dúvida (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Maik Nawrocki",
+          "motivo": "cruzado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Odsonne Édouard",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Ruben Aguilar",
+          "motivo": "isquiotibiais (dúvida)",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.topmercato.com/2160231-pronostic-lens-vs-le-havre-05-12-2026"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Le Havre": {
+      "golos_marcados": -8,
+      "golos_sofridos": 5,
+      "motivo": "Samatta, Koffi Vinette e Mwanga suspensos; Mpasi, Zagadou, Pembélé e Mambimbi fora (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Mbwana Samatta",
+          "motivo": "castigo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Enzo Koffi Vinette",
+          "motivo": "castigo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Junior Mwanga",
+          "motivo": "castigo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Lionel Mpasi-Nzau",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Stephan Zagadou",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.topmercato.com/2160231-pronostic-lens-vs-le-havre-05-12-2026"
+      ],
+      "valido_ate": "2026-12-06"
+    },
+    "Porto": {
+      "golos_marcados": 0,
+      "golos_sofridos": 3,
+      "motivo": "Smalling e Vasco Sousa fora (boletim clínico) (notícias 03-04/12/2026)",
+      "ausentes": [
+        {
+          "jogador": "Chris Smalling",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Vasco Sousa",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.ojogo.pt/futebol/artigo/fc-porto-prosseguiu-preparacao-para-o-santa-clara-sem-novidades-no-boletim-clinico/18155053"
+      ],
+      "valido_ate": "2026-12-06"
     }
   },
   "jogos": {}
