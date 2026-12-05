@@ -5967,7 +5967,7 @@
    },
    "texto": "🇳🇱 <b>EREDIVISIE – SÁBADO 05/12</b>\nSparta Rotterdam x Nijmegen | 17h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.39</b>\n\n📊 Golos esperados: Sparta Rotterdam 1.4 – Nijmegen 2.1\n📊 Sparta Rotterdam: 2 vitórias nos últimos 6 jogos, xG 11.1 contra 9.8\n📊 Nijmegen: 1 vitória nos últimos 6 jogos, xG 11.1 contra 9.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T17:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6429,6 +6429,33 @@
     "5728356568": 2193
    },
    "admin_msg": 2192
+  },
+  {
+   "pid": "05171048101",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-N1-spartarotterdam-nijmegen|over_2.5",
+    "match_id": "20261205-N1-spartarotterdam-nijmegen",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Sparta Rotterdam x Nijmegen",
+    "prob": 0.6827,
+    "odd_casa": 1.39,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇳🇱 <b>EREDIVISIE – SÁBADO 05/12</b>\nSparta Rotterdam x Nijmegen | 17h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.39</b>\n\n📊 Golos esperados: Sparta Rotterdam 1.4 – Nijmegen 2.1\n📊 Sparta Rotterdam: 2 vitórias nos últimos 6 jogos, xG 11.1 contra 9.8\n📊 Nijmegen: 1 vitória nos últimos 6 jogos, xG 11.1 contra 9.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T17:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T14:45:00",
+   "admin_msgs": {
+    "5575304800": 2210,
+    "5728356568": 2211
+   },
+   "admin_msg": 2210
   }
  ],
  "ultimo_resumo": 445,
