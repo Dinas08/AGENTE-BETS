@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 21:48. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 22:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 25 Green · 14 Red → **64%** de acerto (o modelo esperava 66%).
 - **Últimos 30 dias:** 108 Green · 60 Red → **64%** de acerto (o modelo esperava 64%).
@@ -63,7 +63,7 @@ _Atualizado automaticamente a 05/12/2026 21:48. Só dicas publicadas e já decid
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 59 apostas extra que ficaram por publicar, 34 teriam dado Green (**58%**), contra 65% das publicadas.
+Das 65 apostas extra que ficaram por publicar, 38 teriam dado Green (**58%**), contra 65% das publicadas.
 
 ## Últimos Reds
 - 05/12 · Paris FC x Le Mans **0-0** · Mais de 2.5 golos (61%, Golos +/-)
