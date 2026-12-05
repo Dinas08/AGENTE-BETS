@@ -2401,7 +2401,7 @@
    "prob": 0.6979,
    "odd_casa": 1.41,
    "data": "2026-12-05",
-   "resultado": null,
+   "resultado": true,
    "extra": true,
    "message_id": 455
   },
@@ -6177,7 +6177,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 05/12</b>\nBrentford x Man City | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Brentford 1.6 – Man City 1.6\n📊 Brentford: 3 vitórias nos últimos 6 jogos, xG 9.4 contra 10.1\n📊 Man City: 1 vitória nos últimos 6 jogos, xG 9.0 contra 5.8\n🚑 Brentford sem Collins, Hickey, Henry, Wilson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T20:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6205,7 +6205,7 @@
    },
    "texto": "🇳🇱 <b>EREDIVISIE – SÁBADO 05/12</b>\nFor Sittard x Zwolle | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.62</b> (estimativa nas casas)\n\n📊 Golos esperados: For Sittard 1.5 – Zwolle 1.3\n📊 For Sittard: 2 vitórias nos últimos 6 jogos, xG 6.6 contra 10.7\n📊 Zwolle: 3 vitórias nos últimos 6 jogos, xG 6.9 contra 9.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T20:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6233,7 +6233,7 @@
    },
    "texto": "🇪🇸 <b>LALIGA – SÁBADO 05/12</b>\nBarcelona x Celta | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.22</b>\n\n📊 Golos esperados: Barcelona 3.0 – Celta 0.8\n📊 Barcelona: 5 vitórias nos últimos 6 jogos, xG 14.8 contra 6.5\n📊 Celta: 1 vitória nos últimos 6 jogos, xG 8.7 contra 8.4\n🚑 Barcelona sem Yamal, Christensen, Jong\n🚑 Celta sem González, Aspas\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T20:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6591,9 +6591,115 @@
     "5728356568": 2223
    },
    "admin_msg": 2222
+  },
+  {
+   "pid": "05193328106",
+   "origem": "resultado",
+   "data": "2026-12-05",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 455,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nEin Frankfurt 2-1 Werder Bremen",
+   "expira": "2026-12-06T19:33:28.521928",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2226,
+    "5728356568": 2227
+   },
+   "admin_msg": 2226
+  },
+  {
+   "pid": "05193331107",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-SP1-barcelona-celta|over_2.5",
+    "match_id": "20261205-SP1-barcelona-celta",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Barcelona x Celta",
+    "prob": 0.722,
+    "odd_casa": 1.22,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – SÁBADO 05/12</b>\nBarcelona x Celta | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.22</b>\n\n📊 Golos esperados: Barcelona 3.0 – Celta 0.8\n📊 Barcelona: 5 vitórias nos últimos 6 jogos, xG 14.8 contra 6.5\n📊 Celta: 1 vitória nos últimos 6 jogos, xG 8.7 contra 8.4\n🚑 Barcelona sem Yamal, Christensen, Jong\n🚑 Celta sem González, Aspas\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2228,
+    "5728356568": 2229
+   },
+   "admin_msg": 2228
+  },
+  {
+   "pid": "05193331108",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-E0-brentford-mancity|btts_sim",
+    "match_id": "20261205-E0-brentford-mancity",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Brentford x Man City",
+    "prob": 0.6437,
+    "odd_casa": null,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 05/12</b>\nBrentford x Man City | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Brentford 1.6 – Man City 1.6\n📊 Brentford: 3 vitórias nos últimos 6 jogos, xG 9.4 contra 10.1\n📊 Man City: 1 vitória nos últimos 6 jogos, xG 9.0 contra 5.8\n🚑 Brentford sem Collins, Hickey, Henry, Wilson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2230,
+    "5728356568": 2231
+   },
+   "admin_msg": 2230
+  },
+  {
+   "pid": "05193332109",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-N1-forsittard-zwolle|btts_sim",
+    "match_id": "20261205-N1-forsittard-zwolle",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "For Sittard x Zwolle",
+    "prob": 0.576,
+    "odd_casa": null,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇳🇱 <b>EREDIVISIE – SÁBADO 05/12</b>\nFor Sittard x Zwolle | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.62</b> (estimativa nas casas)\n\n📊 Golos esperados: For Sittard 1.5 – Zwolle 1.3\n📊 For Sittard: 2 vitórias nos últimos 6 jogos, xG 6.6 contra 10.7\n📊 Zwolle: 3 vitórias nos últimos 6 jogos, xG 6.9 contra 9.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2232,
+    "5728356568": 2233
+   },
+   "admin_msg": 2232
   }
  ],
  "ultimo_resumo": 445,
- "offset_admin": 820373968,
+ "offset_admin": 820373969,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }

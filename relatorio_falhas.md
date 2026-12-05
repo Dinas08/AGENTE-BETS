@@ -1,14 +1,13 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 19:32. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 19:41. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 23 Green · 13 Red → **64%** de acerto (o modelo esperava 66%).
-- **Últimos 30 dias:** 106 Green · 59 Red → **64%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 120 Green · 64 Red → **65%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 24 Green · 13 Red → **65%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 107 Green · 59 Red → **64%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 121 Green · 64 Red → **65%** de acerto (o modelo esperava 64%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
-- ⚠️ **Bundesliga** (liga): acerto 55% em 11 dicas, o modelo esperava 65%.
 - ⚠️ **Liga Europa** (liga): acerto 38% em 13 dicas, o modelo esperava 64%.
 - ⚠️ **Liga Portugal** (liga): acerto 44% em 9 dicas, o modelo esperava 62%.
 - ⚠️ **< 55%** (faixa): acerto 41% em 22 dicas, o modelo esperava 52%.
@@ -18,7 +17,7 @@ _Atualizado automaticamente a 05/12/2026 19:32. Só dicas publicadas e já decid
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Resultado 1X2 | 66 | 64% | 66% | ✅ bem |
-| Golos +/- | 59 | 73% | 67% | ✅ bem |
+| Golos +/- | 60 | 73% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
@@ -34,7 +33,7 @@ _Atualizado automaticamente a 05/12/2026 19:32. Só dicas publicadas e já decid
 | Serie A | 18 | 72% | 65% | ✅ bem |
 | Liga Europa | 13 | 38% | 64% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
-| Bundesliga | 11 | 55% | 65% | ⬇️ confiança a mais |
+| Bundesliga | 12 | 58% | 65% | ✅ bem |
 | LaLiga | 10 | 80% | 67% | ⬆️ confiança a menos |
 | Liga Portugal | 9 | 44% | 62% | ⬇️ confiança a mais |
 | Eredivisie | 7 | 86% | 68% | ⏳ poucos dados |
@@ -51,14 +50,14 @@ _Atualizado automaticamente a 05/12/2026 19:32. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 76 | 61% | 60% | ✅ bem |
-| 65-75% | 67 | 70% | 70% | ✅ bem |
+| 65-75% | 68 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 19 | 95% | 78% | ⬆️ confiança a menos |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 139 | 66% | 65% | ✅ bem |
+| ☀️ Manhã | 140 | 66% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
 | 🌙 Tardia | 13 | 85% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
