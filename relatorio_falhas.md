@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 20:10. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 21:28. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 24 Green · 13 Red → **65%** de acerto (o modelo esperava 66%).
-- **Últimos 30 dias:** 107 Green · 59 Red → **64%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 121 Green · 64 Red → **65%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 25 Green · 13 Red → **66%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 108 Green · 59 Red → **65%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 122 Green · 64 Red → **66%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
@@ -17,7 +17,7 @@ _Atualizado automaticamente a 05/12/2026 20:10. Só dicas publicadas e já decid
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Resultado 1X2 | 66 | 64% | 66% | ✅ bem |
-| Golos +/- | 60 | 73% | 67% | ✅ bem |
+| Golos +/- | 61 | 74% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
@@ -36,7 +36,7 @@ _Atualizado automaticamente a 05/12/2026 20:10. Só dicas publicadas e já decid
 | Bundesliga | 12 | 58% | 65% | ✅ bem |
 | LaLiga | 10 | 80% | 67% | ⬆️ confiança a menos |
 | Liga Portugal | 9 | 44% | 62% | ⬇️ confiança a mais |
-| Eredivisie | 7 | 86% | 68% | ⏳ poucos dados |
+| Eredivisie | 8 | 88% | 69% | ⬆️ confiança a menos |
 | MLS | 6 | 50% | 62% | ⏳ poucos dados |
 | Liga Belga | 5 | 80% | 66% | ⏳ poucos dados |
 | Liga Conferência | 4 | 50% | 55% | ⏳ poucos dados |
@@ -50,20 +50,20 @@ _Atualizado automaticamente a 05/12/2026 20:10. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 76 | 61% | 60% | ✅ bem |
-| 65-75% | 68 | 71% | 70% | ✅ bem |
+| 65-75% | 69 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 19 | 95% | 78% | ⬆️ confiança a menos |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 140 | 66% | 65% | ✅ bem |
+| ☀️ Manhã | 141 | 67% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
 | 🌙 Tardia | 13 | 85% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 54 apostas extra que ficaram por publicar, 34 teriam dado Green (**63%**), contra 65% das publicadas.
+Das 54 apostas extra que ficaram por publicar, 34 teriam dado Green (**63%**), contra 66% das publicadas.
 
 ## Últimos Reds
 - 05/12 · Monza x Como **2-0** · Vitória Como (70%, Resultado 1X2)

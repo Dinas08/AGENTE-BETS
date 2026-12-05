@@ -2414,7 +2414,7 @@
    "prob": 0.7354,
    "odd_casa": 1.36,
    "data": "2026-12-05",
-   "resultado": null,
+   "resultado": true,
    "extra": true,
    "message_id": 457
   },
@@ -6774,9 +6774,28 @@
    "estado": "pendente",
    "enviar_a": "2026-12-05T21:30:00",
    "extra": true
+  },
+  {
+   "pid": "05212050113",
+   "origem": "resultado",
+   "data": "2026-12-05",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 457,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nAZ Alkmaar 1-2 PSV Eindhoven",
+   "expira": "2026-12-06T21:20:50.845641",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2238,
+    "5728356568": 2239
+   },
+   "admin_msg": 2238
   }
  ],
  "ultimo_resumo": 445,
- "offset_admin": 820373969,
+ "offset_admin": 820373970,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
