@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 00:29. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 14:39. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 19 Green · 9 Red → **68%** de acerto (o modelo esperava 65%).
-- **Últimos 30 dias:** 102 Green · 55 Red → **65%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 116 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 20 Green · 9 Red → **69%** de acerto (o modelo esperava 65%).
+- **Últimos 30 dias:** 103 Green · 55 Red → **65%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 117 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
@@ -17,7 +17,7 @@ _Atualizado automaticamente a 05/12/2026 00:29. Só dicas publicadas e já decid
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Resultado 1X2 | 60 | 67% | 66% | ✅ bem |
-| Golos +/- | 57 | 72% | 67% | ✅ bem |
+| Golos +/- | 58 | 72% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
@@ -28,8 +28,8 @@ _Atualizado automaticamente a 05/12/2026 00:29. Só dicas publicadas e já decid
 | Liga | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Liga das Nações | 38 | 71% | 64% | ✅ bem |
+| Premier League | 19 | 63% | 62% | ✅ bem |
 | Liga dos Campeões | 18 | 72% | 69% | ✅ bem |
-| Premier League | 18 | 61% | 61% | ✅ bem |
 | Serie A | 17 | 76% | 65% | ⬆️ confiança a menos |
 | Liga Europa | 13 | 38% | 64% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
@@ -50,14 +50,14 @@ _Atualizado automaticamente a 05/12/2026 00:29. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 73 | 62% | 60% | ✅ bem |
-| 65-75% | 63 | 71% | 70% | ✅ bem |
+| 65-75% | 64 | 72% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 18 | 94% | 78% | ⬆️ confiança a menos |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 132 | 67% | 65% | ✅ bem |
+| ☀️ Manhã | 133 | 67% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
 | 🌙 Tardia | 13 | 85% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 12 | 42% | 58% | ⬇️ confiança a mais |

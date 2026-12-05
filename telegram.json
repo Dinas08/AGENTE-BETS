@@ -2299,7 +2299,7 @@
    "prob": 0.6611,
    "odd_casa": 1.48,
    "data": "2026-12-05",
-   "resultado": null,
+   "resultado": true,
    "extra": true,
    "message_id": 446
   },
@@ -2391,6 +2391,19 @@
    "resultado": null,
    "extra": true,
    "message_id": 453
+  },
+  {
+   "id": "20261205-D1-einfrankfurt-werderbremen|over_2.5",
+   "match_id": "20261205-D1-einfrankfurt-werderbremen",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Ein Frankfurt x Werder Bremen",
+   "prob": 0.6979,
+   "odd_casa": 1.41,
+   "data": "2026-12-05",
+   "resultado": null,
+   "extra": true,
+   "message_id": 455
   }
  ],
  "multiplas": [
@@ -5022,7 +5035,7 @@
    },
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Monaco x Angers: Vitória Monaco (@1.25)\n• Lens x Le Havre: Vitória Lens (@1.31)\n• Leverkusen x M&#x27;gladbach: Vitória Leverkusen (@1.29)\n\n💰 Odd total: <b>2.11</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T14:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-05T11:30:00",
    "admin_msgs": {
     "5575304800": 2062,
@@ -5092,7 +5105,7 @@
    },
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Villarreal x Sociedad: Vitória Villarreal (@1.77)\n   <i>↳ golos esperados 2.2 – 1.3 · Villarreal 3V em 6</i>\n• RB Leipzig x Mainz: Mais de 2.5 golos (@1.30)\n   <i>↳ golos esperados 2.9 – 1.3</i>\n• Leeds x Ipswich: Vitória Leeds (@1.44)\n   <i>↳ golos esperados 2.3 – 0.7 · Leeds 3V em 6</i>\n• AZ Alkmaar x PSV Eindhoven: Mais de 2.5 golos (@1.36)\n   <i>↳ golos esperados 1.9 – 2.0</i>\n\n💰 Odd total: <b>4.51</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T14:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-05T11:30:00",
    "admin_msgs": {
     "5575304800": 2064,
@@ -5203,7 +5216,7 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 05/12</b>\nAugsburg x FC Koln | 14h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Augsburg 2.1 – FC Koln 1.5\n📊 Augsburg: 2 vitórias nos últimos 6 jogos, xG 15.1 contra 10.8\n📊 FC Koln: 1 vitória nos últimos 6 jogos, xG 9.7 contra 8.2\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T14:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-05T11:30:00",
    "extra": true,
    "admin_msgs": {
@@ -5231,7 +5244,7 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 05/12</b>\nUnion Berlin x Hamburg | 14h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.71</b> (estimativa nas casas)\n\n📊 Golos esperados: Union Berlin 1.2 – Hamburg 1.4\n📊 Union Berlin: 0 vitórias nos últimos 6 jogos, xG 4.6 contra 14.3\n📊 Hamburg: 2 vitórias nos últimos 6 jogos, xG 7.4 contra 9.8\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T14:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-05T11:30:00",
    "extra": true,
    "admin_msgs": {
@@ -5735,7 +5748,7 @@
    },
    "texto": "🇵🇹 <b>LIGA PORTUGAL – SÁBADO 05/12</b>\nNacional x Benfica | 15h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.53</b> (estimativa nas casas)\n\n📊 Golos esperados: Nacional 0.8 – Benfica 2.2\n📊 Nacional: 3 vitórias nos últimos 6 jogos, xG 4.9 contra 7.1\n📊 Benfica: 5 vitórias nos últimos 6 jogos, xG 12.0 contra 6.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T15:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T12:30:00",
    "extra": true,
    "admin_msgs": {
@@ -5763,7 +5776,7 @@
    },
    "texto": "🇫🇷 <b>LIGUE 1 – SÁBADO 05/12</b>\nLille x Auxerre | 16h15\n\n✅ <b>Dica: Vitória Lille</b>\n💰 Odd: <b>1.45</b>\n\n📊 Golos esperados: Lille 1.8 – Auxerre 0.6\n📊 Lille: 2 vitórias nos últimos 6 jogos, xG 7.1 contra 6.6\n📊 Auxerre: 1 vitória nos últimos 6 jogos, xG 6.5 contra 11.3\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T16:15:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T13:15:00",
    "extra": true,
    "admin_msgs": {
@@ -5791,7 +5804,7 @@
    },
    "texto": "🇮🇹 <b>SERIE A – SÁBADO 05/12</b>\nFrosinone x Inter | 17h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.24</b>\n\n📊 Golos esperados: Frosinone 1.3 – Inter 2.5\n📊 Frosinone: 3 vitórias nos últimos 6 jogos, xG 11.9 contra 10.3\n📊 Inter: 4 vitórias nos últimos 6 jogos, xG 14.7 contra 6.5\n🚑 Frosinone sem Kvernadze, Birligea\n🚑 Inter sem Bastoni, Calhanoglu\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T17:00:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T14:00:00",
    "extra": true,
    "admin_msgs": {
@@ -5819,7 +5832,7 @@
    },
    "texto": "🏆 <b>FA CUP – SÁBADO 05/12</b>\nDover Athletic x Leicester | 17h15\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.21</b> (estimativa nas casas)\n\n📊 Golos esperados: Dover Athletic 1.2 – Leicester 3.1\n📊 Leicester: 1 vitória nos últimos 6 jogos\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T17:15:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T14:15:00",
    "extra": true,
    "admin_msgs": {
@@ -5847,9 +5860,14 @@
    },
    "texto": "🇪🇸 <b>LALIGA – SÁBADO 05/12</b>\nVillarreal x Sociedad | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.38</b>\n\n📊 Golos esperados: Villarreal 2.2 – Sociedad 1.3\n📊 Villarreal: 3 vitórias nos últimos 6 jogos, xG 8.3 contra 6.6\n📊 Sociedad: 2 vitórias nos últimos 6 jogos, xG 10.2 contra 10.8\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T17:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T14:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2152,
+    "5728356568": 2153
+   },
+   "admin_msg": 2152
   },
   {
    "pid": "0500003391",
@@ -5870,9 +5888,14 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 05/12</b>\nEin Frankfurt x Werder Bremen | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.41</b>\n\n📊 Golos esperados: Ein Frankfurt 2.1 – Werder Bremen 1.6\n📊 Ein Frankfurt: 3 vitórias nos últimos 6 jogos, xG 9.8 contra 10.0\n📊 Werder Bremen: 3 vitórias nos últimos 6 jogos, xG 11.6 contra 8.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T17:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-05T14:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2154,
+    "5728356568": 2155
+   },
+   "admin_msg": 2154
   },
   {
    "pid": "0500003392",
@@ -5893,9 +5916,14 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 05/12</b>\nNott&#x27;m Forest x Brighton | 17h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.78</b> (estimativa nas casas)\n\n📊 Golos esperados: Nott&#x27;m Forest 1.1 – Brighton 1.4\n📊 Nott&#x27;m Forest: 2 vitórias nos últimos 6 jogos, xG 8.7 contra 8.7\n📊 Brighton: 2 vitórias nos últimos 6 jogos, xG 9.6 contra 7.7\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T17:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T14:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2156,
+    "5728356568": 2157
+   },
+   "admin_msg": 2156
   },
   {
    "pid": "0500003393",
@@ -6149,9 +6177,28 @@
    "estado": "pendente",
    "enviar_a": "2026-12-05T17:30:00",
    "extra": true
+  },
+  {
+   "pid": "0514310292",
+   "origem": "resultado",
+   "data": "2026-12-05",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 446,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nChelsea 3-0 Liverpool",
+   "expira": "2026-12-06T14:31:02.550775",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2150,
+    "5728356568": 2151
+   },
+   "admin_msg": 2150
   }
  ],
  "ultimo_resumo": 445,
- "offset_admin": 820373952,
+ "offset_admin": 820373960,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
