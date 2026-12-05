@@ -2388,7 +2388,7 @@
    "prob": 0.7025,
    "odd_casa": 1.39,
    "data": "2026-12-05",
-   "resultado": null,
+   "resultado": false,
    "extra": true,
    "message_id": 453
   },
@@ -2404,6 +2404,19 @@
    "resultado": null,
    "extra": true,
    "message_id": 455
+  },
+  {
+   "id": "20261205-N1-azalkmaar-psveindhoven|over_2.5",
+   "match_id": "20261205-N1-azalkmaar-psveindhoven",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "AZ Alkmaar x PSV Eindhoven",
+   "prob": 0.7354,
+   "odd_casa": 1.36,
+   "data": "2026-12-05",
+   "resultado": null,
+   "extra": true,
+   "message_id": 457
   }
  ],
  "multiplas": [
@@ -6000,9 +6013,14 @@
    },
    "texto": "🇳🇱 <b>EREDIVISIE – SÁBADO 05/12</b>\nAZ Alkmaar x PSV Eindhoven | 19h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.36</b>\n\n📊 Golos esperados: AZ Alkmaar 1.9 – PSV Eindhoven 2.0\n📊 AZ Alkmaar: 2 vitórias nos últimos 6 jogos, xG 11.3 contra 8.2\n📊 PSV Eindhoven: 4 vitórias nos últimos 6 jogos, xG 13.2 contra 7.9\n🚑 AZ Alkmaar sem Smit, Schouten, Patati\n🚑 PSV Eindhoven sem Perisic, Ouaissa, Júnior, Nagalo\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T19:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-05T16:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2166,
+    "5728356568": 2167
+   },
+   "admin_msg": 2166
   },
   {
    "pid": "0500003396",
@@ -6206,9 +6224,28 @@
     "5728356568": 2151
    },
    "admin_msg": 2150
+  },
+  {
+   "pid": "0516011193",
+   "origem": "resultado",
+   "data": "2026-12-05",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 453,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Vitória Como\nMonza 2-0 Como",
+   "expira": "2026-12-06T16:01:11.831350",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2164,
+    "5728356568": 2165
+   },
+   "admin_msg": 2164
   }
  ],
  "ultimo_resumo": 445,
- "offset_admin": 820373960,
+ "offset_admin": 820373962,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }

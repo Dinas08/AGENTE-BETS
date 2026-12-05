@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 15:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 16:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 20 Green · 9 Red → **69%** de acerto (o modelo esperava 65%).
-- **Últimos 30 dias:** 103 Green · 55 Red → **65%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 117 Green · 60 Red → **66%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 20 Green · 10 Red → **67%** de acerto (o modelo esperava 65%).
+- **Últimos 30 dias:** 103 Green · 56 Red → **65%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 117 Green · 61 Red → **66%** de acerto (o modelo esperava 64%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
@@ -16,7 +16,7 @@ _Atualizado automaticamente a 05/12/2026 15:09. Só dicas publicadas e já decid
 ## Por mercado
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| Resultado 1X2 | 60 | 67% | 66% | ✅ bem |
+| Resultado 1X2 | 61 | 66% | 66% | ✅ bem |
 | Golos +/- | 58 | 72% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
@@ -30,7 +30,7 @@ _Atualizado automaticamente a 05/12/2026 15:09. Só dicas publicadas e já decid
 | Liga das Nações | 38 | 71% | 64% | ✅ bem |
 | Premier League | 19 | 63% | 62% | ✅ bem |
 | Liga dos Campeões | 18 | 72% | 69% | ✅ bem |
-| Serie A | 17 | 76% | 65% | ⬆️ confiança a menos |
+| Serie A | 18 | 72% | 65% | ✅ bem |
 | Liga Europa | 13 | 38% | 64% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
 | LaLiga | 10 | 80% | 67% | ⬆️ confiança a menos |
@@ -50,14 +50,14 @@ _Atualizado automaticamente a 05/12/2026 15:09. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 73 | 62% | 60% | ✅ bem |
-| 65-75% | 64 | 72% | 70% | ✅ bem |
+| 65-75% | 65 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 18 | 94% | 78% | ⬆️ confiança a menos |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 133 | 67% | 65% | ✅ bem |
+| ☀️ Manhã | 134 | 66% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
 | 🌙 Tardia | 13 | 85% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 12 | 42% | 58% | ⬇️ confiança a mais |
@@ -66,6 +66,7 @@ _Atualizado automaticamente a 05/12/2026 15:09. Só dicas publicadas e já decid
 Das 29 apostas extra que ficaram por publicar, 18 teriam dado Green (**62%**), contra 66% das publicadas.
 
 ## Últimos Reds
+- 05/12 · Monza x Como **2-0** · Vitória Como (70%, Resultado 1X2)
 - 29/11 · Porto x Sp Lisbon **2-0** · xG 1.9-0.6 · Ambas marcam (49%, Ambas marcam)
 - 29/11 · Standard x Club Brugge **3-1** · xG 1.1-3.2 · Vitória Club Brugge (59%, Resultado 1X2)
 - 29/11 · Zwolle x AZ Alkmaar **1-1** · xG 1.1-1.3 · Mais de 2.5 golos (67%, Golos +/-)
@@ -75,4 +76,3 @@ Das 29 apostas extra que ficaram por publicar, 18 teriam dado Green (**62%**), c
 - 28/11 · FC Cincinnati x Nashville SC **1-0** · Ambas marcam (55%, Ambas marcam)
 - 28/11 · Man United x Brentford **0-4** · xG 2.4-2.4 · Ambas marcam (65%, Ambas marcam)
 - 28/11 · Betis x Vallecano **0-1** · xG 0.7-1.0 · Vitória Betis (59%, Resultado 1X2)
-- 27/11 · Fluminense x Cruzeiro **0-1** · Ambas marcam (53%, Ambas marcam)
