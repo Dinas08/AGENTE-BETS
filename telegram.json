@@ -2417,6 +2417,20 @@
    "resultado": null,
    "extra": true,
    "message_id": 457
+  },
+  {
+   "id": "20261205-F1-parisfc-lemans|over_2.5",
+   "match_id": "20261205-F1-parisfc-lemans",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Paris FC x Le Mans",
+   "prob": 0.6144,
+   "odd_casa": 1.58,
+   "data": "2026-12-05",
+   "resultado": null,
+   "tipo": "tardia",
+   "extra": true,
+   "message_id": 461
   }
  ],
  "multiplas": [
@@ -6051,7 +6065,7 @@
    },
    "texto": "🇫🇷 <b>LIGUE 1 – SÁBADO 05/12</b>\nParis FC x Le Mans | 19h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.58</b>\n\n📊 Golos esperados: Paris FC 2.0 – Le Mans 1.1\n📊 Paris FC: 4 vitórias nos últimos 6 jogos, xG 12.4 contra 8.7\n📊 Le Mans: 2 vitórias nos últimos 6 jogos, xG 8.9 contra 8.7\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T19:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T16:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6079,7 +6093,7 @@
    },
    "texto": "🇫🇷 <b>LIGUE 1 – SÁBADO 05/12</b>\nStrasbourg x Lorient | 19h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.56</b> (estimativa nas casas)\n\n📊 Golos esperados: Strasbourg 1.5 – Lorient 1.1\n📊 Strasbourg: 2 vitórias nos últimos 6 jogos, xG 11.4 contra 8.4\n📊 Lorient: 2 vitórias nos últimos 6 jogos, xG 8.4 contra 7.2\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T19:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T16:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6107,7 +6121,7 @@
    },
    "texto": "🇮🇹 <b>SERIE A – SÁBADO 05/12</b>\nNapoli x Lecce | 19h45\n\n✅ <b>Dica: Vitória Napoli</b>\n💰 Odd: <b>1.33</b>\n\n📊 Golos esperados: Napoli 2.1 – Lecce 0.7\n📊 Napoli: 2 vitórias nos últimos 6 jogos, xG 10.3 contra 6.2\n📊 Lecce: 0 vitórias nos últimos 6 jogos, xG 6.2 contra 9.3\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T19:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T16:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6247,7 +6261,7 @@
    },
    "texto": "🇵🇹 <b>LIGA PORTUGAL – SÁBADO 05/12</b>\nSp Braga x Arouca | 20h30\n\n✅ <b>Dica: Vitória Sp Braga</b>\n💰 Odd: <b>1.55</b>\n\n📊 Golos esperados: Sp Braga 1.7 – Arouca 0.7\n📊 Sp Braga: 2 vitórias nos últimos 6 jogos, xG 9.9 contra 4.0\n📊 Arouca: 3 vitórias nos últimos 6 jogos, xG 7.0 contra 4.7\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T20:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-05T17:30:00",
    "extra": true,
    "admin_msgs": {
@@ -6306,7 +6320,7 @@
    },
    "texto": "❌ RED: Vitória Freiburg\nFreiburg 1-1 Hoffenheim",
    "expira": "2026-12-06T16:31:01.748130",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2168,
     "5728356568": 2169
@@ -6325,7 +6339,7 @@
    },
    "texto": "❌ RED: Vitória RB Leipzig\nRB Leipzig 1-3 Mainz",
    "expira": "2026-12-06T16:31:02.428150",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2170,
     "5728356568": 2171
@@ -6344,7 +6358,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Vitória Leverkusen\nLeverkusen 3-1 M&#x27;gladbach",
    "expira": "2026-12-06T16:31:03.095859",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2172,
     "5728356568": 2173
@@ -6490,9 +6504,96 @@
     "5728356568": 2213
    },
    "admin_msg": 2212
+  },
+  {
+   "pid": "05191558103",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-I1-napoli-lecce|1",
+    "match_id": "20261205-I1-napoli-lecce",
+    "key": "1",
+    "texto": "Vitória Napoli",
+    "jogo": "Napoli x Lecce",
+    "prob": 0.7171,
+    "odd_casa": 1.33,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SÁBADO 05/12</b>\nNapoli x Lecce | 19h45\n\n✅ <b>Dica: Vitória Napoli</b>\n💰 Odd: <b>1.33</b>\n\n📊 Golos esperados: Napoli 2.1 – Lecce 0.7\n📊 Napoli: 2 vitórias nos últimos 6 jogos, xG 10.3 contra 6.2\n📊 Lecce: 0 vitórias nos últimos 6 jogos, xG 6.2 contra 9.3\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2218,
+    "5728356568": 2219
+   },
+   "admin_msg": 2218
+  },
+  {
+   "pid": "05191559104",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-F1-parisfc-lemans|over_2.5",
+    "match_id": "20261205-F1-parisfc-lemans",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Paris FC x Le Mans",
+    "prob": 0.6144,
+    "odd_casa": 1.58,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 05/12</b>\nParis FC x Le Mans | 19h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.58</b>\n\n📊 Golos esperados: Paris FC 2.0 – Le Mans 1.1\n📊 Paris FC: 4 vitórias nos últimos 6 jogos, xG 12.4 contra 8.7\n📊 Le Mans: 2 vitórias nos últimos 6 jogos, xG 8.9 contra 8.7\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T19:45:00",
+   "estado": "publicada",
+   "enviar_a": "2026-12-05T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2220,
+    "5728356568": 2221
+   },
+   "admin_msg": 2220
+  },
+  {
+   "pid": "05191559105",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-F1-strasbourg-lorient|cantos_under_9.5",
+    "match_id": "20261205-F1-strasbourg-lorient",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Strasbourg x Lorient",
+    "prob": 0.5886,
+    "odd_casa": null,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 05/12</b>\nStrasbourg x Lorient | 19h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.56</b> (estimativa nas casas)\n\n📊 Golos esperados: Strasbourg 1.5 – Lorient 1.1\n📊 Strasbourg: 2 vitórias nos últimos 6 jogos, xG 11.4 contra 8.4\n📊 Lorient: 2 vitórias nos últimos 6 jogos, xG 8.4 contra 7.2\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T19:45:00",
+   "estado": "descartada",
+   "enviar_a": "2026-12-05T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2222,
+    "5728356568": 2223
+   },
+   "admin_msg": 2222
   }
  ],
  "ultimo_resumo": 445,
- "offset_admin": 820373962,
+ "offset_admin": 820373968,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
