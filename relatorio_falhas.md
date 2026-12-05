@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 21:28. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 21:48. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 25 Green · 13 Red → **66%** de acerto (o modelo esperava 66%).
-- **Últimos 30 dias:** 108 Green · 59 Red → **65%** de acerto (o modelo esperava 64%).
-- **Desde o início:** 122 Green · 64 Red → **66%** de acerto (o modelo esperava 65%).
+- **Últimos 7 dias:** 25 Green · 14 Red → **64%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 108 Green · 60 Red → **64%** de acerto (o modelo esperava 64%).
+- **Desde o início:** 122 Green · 65 Red → **65%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 28.
 
 ## Alertas
@@ -17,7 +17,7 @@ _Atualizado automaticamente a 05/12/2026 21:28. Só dicas publicadas e já decid
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | Resultado 1X2 | 66 | 64% | 66% | ✅ bem |
-| Golos +/- | 61 | 74% | 67% | ✅ bem |
+| Golos +/- | 62 | 73% | 67% | ✅ bem |
 | Ambas marcam | 40 | 60% | 60% | ✅ bem |
 | Cantos | 7 | 57% | 61% | ⏳ poucos dados |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
@@ -41,7 +41,7 @@ _Atualizado automaticamente a 05/12/2026 21:28. Só dicas publicadas e já decid
 | Liga Belga | 5 | 80% | 66% | ⏳ poucos dados |
 | Liga Conferência | 4 | 50% | 55% | ⏳ poucos dados |
 | Liga Argentina | 4 | 50% | 60% | ⏳ poucos dados |
-| Ligue 1 | 3 | 0% | 60% | ⏳ poucos dados |
+| Ligue 1 | 4 | 0% | 60% | ⏳ poucos dados |
 | Coppa Italia | 1 | 100% | 80% | ⏳ poucos dados |
 | DFB-Pokal | 1 | 100% | 58% | ⏳ poucos dados |
 | Taça de Portugal | 1 | 100% | 72% | ⏳ poucos dados |
@@ -49,7 +49,7 @@ _Atualizado automaticamente a 05/12/2026 21:28. Só dicas publicadas e já decid
 ## Por probabilidade
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| 55-65% | 76 | 61% | 60% | ✅ bem |
+| 55-65% | 77 | 60% | 60% | ✅ bem |
 | 65-75% | 69 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 19 | 95% | 78% | ⬆️ confiança a menos |
@@ -59,20 +59,20 @@ _Atualizado automaticamente a 05/12/2026 21:28. Só dicas publicadas e já decid
 |---|---|---|---|---|
 | ☀️ Manhã | 141 | 67% | 65% | ✅ bem |
 | 🌎 Américas | 19 | 63% | 62% | ✅ bem |
-| 🌙 Tardia | 13 | 85% | 65% | ⬆️ confiança a menos |
+| 🌙 Tardia | 14 | 79% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 54 apostas extra que ficaram por publicar, 34 teriam dado Green (**63%**), contra 66% das publicadas.
+Das 59 apostas extra que ficaram por publicar, 34 teriam dado Green (**58%**), contra 65% das publicadas.
 
 ## Últimos Reds
+- 05/12 · Paris FC x Le Mans **0-0** · Mais de 2.5 golos (61%, Golos +/-)
 - 05/12 · Monza x Como **2-0** · Vitória Como (70%, Resultado 1X2)
 - 05/12 · RB Leipzig x Mainz **1-3** · Vitória RB Leipzig (72%, Resultado 1X2)
 - 05/12 · Freiburg x Hoffenheim **1-1** · Vitória Freiburg (61%, Resultado 1X2)
 - 05/12 · Bournemouth x Hull **0-2** · Vitória Bournemouth (62%, Resultado 1X2)
-- 29/11 · Porto x Sp Lisbon **2-0** · xG 1.9-0.6 · Ambas marcam (49%, Ambas marcam)
-- 29/11 · Standard x Club Brugge **3-1** · xG 1.1-3.2 · Vitória Club Brugge (59%, Resultado 1X2)
-- 29/11 · Zwolle x AZ Alkmaar **1-1** · xG 1.1-1.3 · Mais de 2.5 golos (67%, Golos +/-)
 - 29/11 · Sassuolo x Napoli **0-0** · xG 0.9-1.5 · Mais de 2.5 golos (62%, Golos +/-)
-- 29/11 · Auxerre x Marseille **0-2** · xG 0.9-2.6 · Ambas marcam (58%, Ambas marcam)
 - 29/11 · Everton x Liverpool **1-1** · xG 0.7-1.6 · Mais de 2.5 golos (62%, Golos +/-)
+- 29/11 · Auxerre x Marseille **0-2** · xG 0.9-2.6 · Ambas marcam (58%, Ambas marcam)
+- 29/11 · Zwolle x AZ Alkmaar **1-1** · xG 1.1-1.3 · Mais de 2.5 golos (67%, Golos +/-)
+- 29/11 · Standard x Club Brugge **3-1** · xG 1.1-3.2 · Vitória Club Brugge (59%, Resultado 1X2)

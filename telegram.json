@@ -2427,7 +2427,7 @@
    "prob": 0.6144,
    "odd_casa": 1.58,
    "data": "2026-12-05",
-   "resultado": null,
+   "resultado": false,
    "tipo": "tardia",
    "extra": true,
    "message_id": 461
@@ -6803,9 +6803,28 @@
     "5728356568": 2239
    },
    "admin_msg": 2238
+  },
+  {
+   "pid": "05214050114",
+   "origem": "resultado",
+   "data": "2026-12-05",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 461,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Mais de 2.5 golos\nParis FC 0-0 Le Mans",
+   "expira": "2026-12-06T21:40:50.567588",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2246,
+    "5728356568": 2247
+   },
+   "admin_msg": 2246
   }
  ],
  "ultimo_resumo": 445,
- "offset_admin": 820373970,
+ "offset_admin": 820373971,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
