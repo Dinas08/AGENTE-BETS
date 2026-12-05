@@ -11,3 +11,5 @@
 - 08/11/2026: 1-1 com Lazio com 9 baixas; 'Mais 2.5' falhou, 'Não há empate' falhou. Jogo equilibrado, previsão certa nos ajustes.
 
 - 2026-11-24 · 2-2 fora com Man City (Di Lorenzo e vários defesas fora): resistiu bem; subestimado como visitante nos grandes jogos.
+
+- 2026-12-05: 0-1 em casa com Lecce (72%, esperado 2.1-0.7, cantos 12-3): domínio sem golos, jogo fechado; dupla 91% foi excessiva.

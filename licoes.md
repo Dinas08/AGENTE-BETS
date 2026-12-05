@@ -93,3 +93,5 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - 2026-11-23 · Schalke em casa: 5 jogos sem marcar (0-0 com Stuttgart); descontar golos do Schalke em casa (−5). 1 caso confirmado. Dados 'TBD' na MLS (Vancouver) são erro do calendário, ignorar.
 - 2026-11-25 · Cantos 'Mais 9.5' a 75%+ em favoritos europeus (Shakhtar–Fener 8, Atlético–Viking 7) falharam; Mais 2.5 a 70-82% 4/6 falhados em 2 dias. 1 dia, observar.
 - 2026-12-04 · Defesas com 3+ baixas defensivas sofrem mais do que +8 (Alavés 2-2 Espanyol, 4 baixas): usar +10 a +12 (junta-se aos casos Hoffenheim, Standard). 04/12: FA Cup, Wycombe 0-2 MK Dons (44%, domínio 9-2 cantos) soma-se aos favoritos de taças inglesas que falham.
+
+- 2026-12-05 · Duplas "X ou favorito" a 89-94% e favoritos 70-80% falharam 5 vezes num dia (Lens 0-1 Le Havre 80%, Napoli 0-1 Lecce 72%, Willem II 1-0 Feyenoord 73%, Monza 2-0 Como 70%, Leipzig 1-3 Mainz 72%; semana 1X2 53% contra 58%). Com favorito fora ou adversário de bloco baixo, limitar a dupla a ≤85% e a vitória a ≤65%; −3 a −5 nos golos do favorito em Ligue 1. Ativa.
