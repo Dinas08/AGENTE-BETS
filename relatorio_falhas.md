@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 19:41. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 05/12/2026 19:50. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 24 Green · 13 Red → **65%** de acerto (o modelo esperava 66%).
 - **Últimos 30 dias:** 107 Green · 59 Red → **64%** de acerto (o modelo esperava 64%).
@@ -63,7 +63,7 @@ _Atualizado automaticamente a 05/12/2026 19:41. Só dicas publicadas e já decid
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 51 apostas extra que ficaram por publicar, 33 teriam dado Green (**65%**), contra 65% das publicadas.
+Das 52 apostas extra que ficaram por publicar, 34 teriam dado Green (**65%**), contra 65% das publicadas.
 
 ## Últimos Reds
 - 05/12 · Monza x Como **2-0** · Vitória Como (70%, Resultado 1X2)
