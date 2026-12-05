@@ -5995,7 +5995,7 @@
    },
    "texto": "🇵🇹 <b>LIGA PORTUGAL – SÁBADO 05/12</b>\nSanta Clara x Porto | 18h00\n\n✅ <b>Dica: Vitória Porto</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Santa Clara 0.6 – Porto 1.8\n📊 Santa Clara: 3 vitórias nos últimos 6 jogos, xG 5.3 contra 6.9\n📊 Porto: 6 vitórias nos últimos 6 jogos, xG 11.1 contra 3.3\n🚑 Porto sem Smalling\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-05T18:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-05T15:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6249,7 +6249,12 @@
    "expira": "2026-12-05T20:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-05T17:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2214,
+    "5728356568": 2215
+   },
+   "admin_msg": 2214
   },
   {
    "pid": "0514310292",
@@ -6456,6 +6461,35 @@
     "5728356568": 2211
    },
    "admin_msg": 2210
+  },
+  {
+   "pid": "05173052102",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-P1-santaclara-porto|2",
+    "match_id": "20261205-P1-santaclara-porto",
+    "key": "2",
+    "texto": "Vitória Porto",
+    "jogo": "Santa Clara x Porto",
+    "prob": 0.6636,
+    "odd_casa": 1.42,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SÁBADO 05/12</b>\nSanta Clara x Porto | 18h00\n\n✅ <b>Dica: Vitória Porto</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Santa Clara 0.6 – Porto 1.8\n📊 Santa Clara: 3 vitórias nos últimos 6 jogos, xG 5.3 contra 6.9\n📊 Porto: 6 vitórias nos últimos 6 jogos, xG 11.1 contra 3.3\n🚑 Porto sem Smalling\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T18:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T15:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2212,
+    "5728356568": 2213
+   },
+   "admin_msg": 2212
   }
  ],
  "ultimo_resumo": 445,
