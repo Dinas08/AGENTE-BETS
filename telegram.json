@@ -6697,6 +6697,35 @@
     "5728356568": 2233
    },
    "admin_msg": 2232
+  },
+  {
+   "pid": "05200114110",
+   "origem": "tardia",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261205-P1-spbraga-arouca|1",
+    "match_id": "20261205-P1-spbraga-arouca",
+    "key": "1",
+    "texto": "Vitória Sp Braga",
+    "jogo": "Sp Braga x Arouca",
+    "prob": 0.6444,
+    "odd_casa": 1.55,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SÁBADO 05/12</b>\nSp Braga x Arouca | 20h30\n\n✅ <b>Dica: Vitória Sp Braga</b>\n💰 Odd: <b>1.55</b>\n\n📊 Golos esperados: Sp Braga 1.7 – Arouca 0.7\n📊 Sp Braga: 2 vitórias nos últimos 6 jogos, xG 9.9 contra 4.0\n📊 Arouca: 3 vitórias nos últimos 6 jogos, xG 7.0 contra 4.7\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-05T20:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T17:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2236,
+    "5728356568": 2237
+   },
+   "admin_msg": 2236
   }
  ],
  "ultimo_resumo": 445,
