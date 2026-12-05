@@ -6726,6 +6726,54 @@
     "5728356568": 2237
    },
    "admin_msg": 2236
+  },
+  {
+   "pid": "05210113111",
+   "origem": "madrugada",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261206-USA-tbdhome-columbuscrew|over_2.5",
+    "match_id": "20261206-USA-tbdhome-columbuscrew",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "TBD Home x Columbus Crew",
+    "prob": 0.6649,
+    "odd_casa": null,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "madrugada",
+    "extra": true
+   },
+   "texto": "🌎 <b>AMÉRICAS</b>\n\n🇺🇸 <b>MLS – DOMINGO 06/12</b>\nTBD Home x Columbus Crew | 00h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.42</b> (estimativa nas casas)\n\n📊 Golos esperados: TBD Home 0.6 – Columbus Crew 2.9\n📊 Columbus Crew: 6 vitórias nos últimos 6 jogos\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-06T00:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T21:30:00",
+   "extra": true
+  },
+  {
+   "pid": "05210113112",
+   "origem": "madrugada",
+   "data": "2026-12-05",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261206-USA-newenglandrevolution-columbuscrew|btts_sim",
+    "match_id": "20261206-USA-newenglandrevolution-columbuscrew",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "New England Revolution x Columbus Crew",
+    "prob": 0.5194,
+    "odd_casa": null,
+    "data": "2026-12-05",
+    "resultado": null,
+    "tipo": "madrugada",
+    "extra": true
+   },
+   "texto": "🌎 <b>AMÉRICAS</b>\n\n🇺🇸 <b>MLS – DOMINGO 06/12</b>\nNew England Revolution x Columbus Crew | 00h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.80</b> (estimativa nas casas)\n\n📊 Golos esperados: New England Revolution 1.1 – Columbus Crew 1.3\n📊 New England Revolution: 3 vitórias nos últimos 6 jogos\n📊 Columbus Crew: 6 vitórias nos últimos 6 jogos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-06T00:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-05T21:30:00",
+   "extra": true
   }
  ],
  "ultimo_resumo": 445,
