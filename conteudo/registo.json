@@ -240,6 +240,17 @@
    "duracao": 62.5,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261205_santaclara_porto": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-05T23:31",
+   "tipo": "jogo",
+   "tema": "Santa Clara 2-2 Porto: 2-0 aos 78 minutos e um empate aos 90+8",
+   "match_id": "20261205-P1-santaclara-porto",
+   "hora": "23:30",
+   "duracao": 62.9,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
