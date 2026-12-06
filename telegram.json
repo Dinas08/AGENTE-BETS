@@ -5446,7 +5446,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nAston Villa 3-3 Crystal Palace",
    "expira": "2026-12-06T17:01:15.806877",
-   "estado": "pendente",
+   "estado": "expirada",
    "admin_msgs": {
     "5575304800": 2188,
     "5728356568": 2189
@@ -5465,7 +5465,7 @@
    },
    "texto": "❌ RED: Vitória Bournemouth\nBournemouth 0-2 Hull",
    "expira": "2026-12-06T17:01:16.666825",
-   "estado": "pendente",
+   "estado": "expirada",
    "admin_msgs": {
     "5575304800": 2190,
     "5728356568": 2191
@@ -5484,7 +5484,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Vitória Leeds\nLeeds 2-1 Ipswich",
    "expira": "2026-12-06T17:01:17.356670",
-   "estado": "pendente",
+   "estado": "expirada",
    "admin_msgs": {
     "5575304800": 2192,
     "5728356568": 2193
