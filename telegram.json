@@ -2444,6 +2444,19 @@
    "resultado": null,
    "tipo": "tardia",
    "message_id": 466
+  },
+  {
+   "id": "20261206-SP1-getafe-valencia|under_2.5",
+   "match_id": "20261206-SP1-getafe-valencia",
+   "key": "under_2.5",
+   "texto": "Menos de 2.5 golos",
+   "jogo": "Getafe x Valencia",
+   "prob": 0.6684,
+   "odd_casa": 1.44,
+   "data": "2026-12-06",
+   "resultado": null,
+   "tipo": "tardia",
+   "message_id": 467
   }
  ],
  "multiplas": [
@@ -5897,9 +5910,36 @@
     "5728356568": 2295
    },
    "admin_msg": 2294
+  },
+  {
+   "pid": "0617010982",
+   "origem": "tardia",
+   "data": "2026-12-06",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261206-SP1-getafe-valencia|under_2.5",
+    "match_id": "20261206-SP1-getafe-valencia",
+    "key": "under_2.5",
+    "texto": "Menos de 2.5 golos",
+    "jogo": "Getafe x Valencia",
+    "prob": 0.6684,
+    "odd_casa": 1.44,
+    "data": "2026-12-06",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – DOMINGO 06/12</b>\nGetafe x Valencia | 17h30\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.44</b>\n\n📊 Golos esperados: Getafe 0.9 – Valencia 0.9\n📊 Getafe: 1 vitória nos últimos 6 jogos, xG 4.4 contra 11.5\n📊 Valencia: 2 vitórias nos últimos 6 jogos, xG 4.9 contra 7.4\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-06T17:30:00",
+   "estado": "publicada",
+   "enviar_a": "2026-12-06T14:30:00",
+   "admin_msgs": {
+    "5575304800": 2296,
+    "5728356568": 2297
+   },
+   "admin_msg": 2296
   }
  ],
  "ultimo_resumo": 465,
- "offset_admin": 820373973,
+ "offset_admin": 820373974,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
