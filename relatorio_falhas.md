@@ -1,9 +1,9 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 05/12/2026 22:49. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 06/12/2026 00:03. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 25 Green · 14 Red → **64%** de acerto (o modelo esperava 66%).
-- **Últimos 30 dias:** 108 Green · 60 Red → **64%** de acerto (o modelo esperava 64%).
+- **Últimos 7 dias:** 19 Green · 11 Red → **63%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 102 Green · 56 Red → **65%** de acerto (o modelo esperava 64%).
 - **Desde o início:** 122 Green · 65 Red → **65%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 28.
 
