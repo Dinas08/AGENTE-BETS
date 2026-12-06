@@ -5851,7 +5851,7 @@
    },
    "texto": "📊 <b>RESUMO DE 05/12</b>\n\n🟢 6 Green · 🔴 5 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-07T00:04:15.867962",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2266,
     "5728356568": 2267
@@ -5859,7 +5859,7 @@
    "admin_msg": 2266
   }
  ],
- "ultimo_resumo": 445,
- "offset_admin": 820373971,
+ "ultimo_resumo": 465,
+ "offset_admin": 820373972,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
