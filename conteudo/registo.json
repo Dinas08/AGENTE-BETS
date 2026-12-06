@@ -251,6 +251,17 @@
    "duracao": 62.9,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261206_nacional_benfica": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-06T10:40",
+   "tipo": "jogo",
+   "tema": "Nacional 0-4 Benfica: hat-trick de Pavlidis… e um golo que ele diz não ser dele",
+   "match_id": "20261205-P1-nacional-benfica",
+   "hora": "12:30",
+   "duracao": 61.4,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
