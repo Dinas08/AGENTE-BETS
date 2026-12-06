@@ -2431,6 +2431,19 @@
    "tipo": "tardia",
    "extra": true,
    "message_id": 461
+  },
+  {
+   "id": "20261206-I1-juventus-udinese|1",
+   "match_id": "20261206-I1-juventus-udinese",
+   "key": "1",
+   "texto": "Vitória Juventus",
+   "jogo": "Juventus x Udinese",
+   "prob": 0.63,
+   "odd_casa": 1.42,
+   "data": "2026-12-06",
+   "resultado": null,
+   "tipo": "tardia",
+   "message_id": 466
   }
  ],
  "multiplas": [
@@ -5857,9 +5870,36 @@
     "5728356568": 2267
    },
    "admin_msg": 2266
+  },
+  {
+   "pid": "0616310481",
+   "origem": "tardia",
+   "data": "2026-12-06",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261206-I1-juventus-udinese|1",
+    "match_id": "20261206-I1-juventus-udinese",
+    "key": "1",
+    "texto": "Vitória Juventus",
+    "jogo": "Juventus x Udinese",
+    "prob": 0.63,
+    "odd_casa": 1.42,
+    "data": "2026-12-06",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – DOMINGO 06/12</b>\nJuventus x Udinese | 17h00\n\n✅ <b>Dica: Vitória Juventus</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Juventus 1.9 – Udinese 0.8\n📊 Juventus: 3 vitórias nos últimos 6 jogos, xG 8.2 contra 6.7\n📊 Udinese: 1 vitória nos últimos 6 jogos, xG 7.4 contra 11.3\n🚑 Juventus sem Yildiz, Locatelli, Thuram, Muani\n🚑 Udinese sem Bertola, Gueye, Davis\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-06T17:00:00",
+   "estado": "publicada",
+   "enviar_a": "2026-12-06T14:00:00",
+   "admin_msgs": {
+    "5575304800": 2294,
+    "5728356568": 2295
+   },
+   "admin_msg": 2294
   }
  ],
  "ultimo_resumo": 465,
- "offset_admin": 820373972,
+ "offset_admin": 820373973,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
