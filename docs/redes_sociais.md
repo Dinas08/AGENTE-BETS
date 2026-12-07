@@ -22,6 +22,8 @@ Dias fortes: **domingo e segunda à noite** (jogos da Liga), **terça/quarta à 
 Evitar publicar à hora de um jogo grande que não seja o do vídeo (a atenção está no jogo).
 
 ## Formato que funciona
+- **Formato v2** (desde 7 dez 2026): quadro tático de ecrã inteiro, títulos grandes por partes, números nas
+  camisolas, legenda em pílula e fecho "Partilha com o teu amigo <adepto>" (as partilhas espalham o vídeo).
 - **Primeiros 2 segundos decidem tudo** (ver "Gancho" abaixo): começar com o contraste ou a curiosidade, nunca com
   "olá", logótipo ou contexto ("Taça de Portugal, 4.ª eliminatória…" é contexto, não gancho).
 - **55–65 s** para recaps; até 80 s só se a história o pedir. Frases curtas, sem tempos mortos entre cenas.
