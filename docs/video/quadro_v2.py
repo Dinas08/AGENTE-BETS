@@ -232,7 +232,8 @@ class VideoV2(qt.Video):
                 pilula(d, x0 - 14, 320, cena.minuto, self.f["chip"], "coral", 255, anchor="r")
         if cena.palavras:
             self.legenda_v2(q, cena, t_real)
-        if cena.golo and cena.golo[0] <= t <= cena.golo[0] + 2.0:
+        # cena.sem_faixa = True: os golos só mudam o placar (cenas-resumo com vários golos seguidos)
+        if cena.golo and not getattr(cena, "sem_faixa", False) and cena.golo[0] <= t <= cena.golo[0] + 2.0:
             self.anim_golo(q, cena, t - cena.golo[0])
         q.texto((W / 2, H - 40), self.fonte_txt, self.f["peq"], CREME_45, "mm")
         d.rectangle((0, H - 6, W * tg, H), fill=CORAL + (255,))
