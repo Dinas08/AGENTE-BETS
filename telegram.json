@@ -2480,7 +2480,7 @@
    "prob": 0.6786,
    "odd_casa": null,
    "data": "2026-12-08",
-   "resultado": null,
+   "resultado": true,
    "message_id": 473
   },
   {
@@ -2492,7 +2492,7 @@
    "prob": 0.6998,
    "odd_casa": null,
    "data": "2026-12-08",
-   "resultado": null,
+   "resultado": false,
    "message_id": 474
   },
   {
@@ -2504,7 +2504,7 @@
    "prob": 0.7687,
    "odd_casa": null,
    "data": "2026-12-08",
-   "resultado": null,
+   "resultado": false,
    "message_id": 475
   },
   {
@@ -2516,7 +2516,7 @@
    "prob": 0.6432,
    "odd_casa": null,
    "data": "2026-12-08",
-   "resultado": null,
+   "resultado": false,
    "message_id": 476
   }
  ],
@@ -3705,7 +3705,7 @@
     }
    ],
    "prob": 0.365,
-   "resultado": null,
+   "resultado": false,
    "message_id": 477
   }
  ],
@@ -6588,9 +6588,104 @@
     "5728356568": 2494
    },
    "admin_msg": 2493
+  },
+  {
+   "pid": "08220123102",
+   "origem": "resultado",
+   "data": "2026-12-08",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 473,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nBarcelona 2-1 Man City",
+   "expira": "2026-12-09T22:01:23.719660",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2495,
+    "5728356568": 2496
+   },
+   "admin_msg": 2495
+  },
+  {
+   "pid": "08220124103",
+   "origem": "resultado",
+   "data": "2026-12-08",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 474,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Mais de 2.5 golos\nRoma 0-0 Sp Lisbon",
+   "expira": "2026-12-09T22:01:24.613987",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2497,
+    "5728356568": 2498
+   },
+   "admin_msg": 2497
+  },
+  {
+   "pid": "08220125104",
+   "origem": "resultado",
+   "data": "2026-12-08",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 475,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Mais de 2.5 golos\nMan United 1-1 RB Leipzig",
+   "expira": "2026-12-09T22:01:25.400809",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2499,
+    "5728356568": 2500
+   },
+   "admin_msg": 2499
+  },
+  {
+   "pid": "08220126105",
+   "origem": "resultado",
+   "data": "2026-12-08",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 476,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Mais de 2.5 golos\nAston Villa 1-1 Paris SG",
+   "expira": "2026-12-09T22:01:26.223873",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2501,
+    "5728356568": 2502
+   },
+   "admin_msg": 2501
+  },
+  {
+   "pid": "08220127106",
+   "origem": "resultado",
+   "data": "2026-12-08",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 477,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED na múltipla (1/3 pernas certas até agora)",
+   "expira": "2026-12-09T22:01:27.037291",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2503,
+    "5728356568": 2504
+   },
+   "admin_msg": 2503
   }
  ],
  "ultimo_resumo": 472,
- "offset_admin": 820373985,
+ "offset_admin": 820373990,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
