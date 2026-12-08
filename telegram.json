@@ -2470,6 +2470,54 @@
    "resultado": true,
    "tipo": "madrugada",
    "message_id": 468
+  },
+  {
+   "id": "20261208-UCL-barcelona-mancity|over_2.5",
+   "match_id": "20261208-UCL-barcelona-mancity",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Barcelona x Man City",
+   "prob": 0.6786,
+   "odd_casa": null,
+   "data": "2026-12-08",
+   "resultado": null,
+   "message_id": 473
+  },
+  {
+   "id": "20261208-UCL-roma-splisbon|over_2.5",
+   "match_id": "20261208-UCL-roma-splisbon",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Roma x Sp Lisbon",
+   "prob": 0.6998,
+   "odd_casa": null,
+   "data": "2026-12-08",
+   "resultado": null,
+   "message_id": 474
+  },
+  {
+   "id": "20261208-UCL-manunited-rbleipzig|over_2.5",
+   "match_id": "20261208-UCL-manunited-rbleipzig",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Man United x RB Leipzig",
+   "prob": 0.7687,
+   "odd_casa": null,
+   "data": "2026-12-08",
+   "resultado": null,
+   "message_id": 475
+  },
+  {
+   "id": "20261208-UCL-astonvilla-parissg|over_2.5",
+   "match_id": "20261208-UCL-astonvilla-parissg",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Aston Villa x Paris SG",
+   "prob": 0.6432,
+   "odd_casa": null,
+   "data": "2026-12-08",
+   "resultado": null,
+   "message_id": 476
   }
  ],
  "multiplas": [
@@ -3617,6 +3665,48 @@
    "prob": 0.3907,
    "resultado": false,
    "message_id": 437
+  },
+  {
+   "data": "2026-12-08",
+   "tipo": "segura",
+   "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+   "partes": [
+    "20261208-UCL-manunited-rbleipzig|over_2.5",
+    "20261208-UCL-roma-splisbon|over_2.5",
+    "20261208-UCL-barcelona-mancity|over_2.5"
+   ],
+   "pernas": [
+    {
+     "id": "20261208-UCL-manunited-rbleipzig|over_2.5",
+     "match_id": "20261208-UCL-manunited-rbleipzig",
+     "key": "over_2.5",
+     "prob": 0.7687,
+     "odd_casa": null,
+     "jogo": "Man United x RB Leipzig",
+     "texto": "Mais de 2.5 golos"
+    },
+    {
+     "id": "20261208-UCL-roma-splisbon|over_2.5",
+     "match_id": "20261208-UCL-roma-splisbon",
+     "key": "over_2.5",
+     "prob": 0.6998,
+     "odd_casa": null,
+     "jogo": "Roma x Sp Lisbon",
+     "texto": "Mais de 2.5 golos"
+    },
+    {
+     "id": "20261208-UCL-barcelona-mancity|over_2.5",
+     "match_id": "20261208-UCL-barcelona-mancity",
+     "key": "over_2.5",
+     "prob": 0.6786,
+     "odd_casa": null,
+     "jogo": "Barcelona x Man City",
+     "texto": "Mais de 2.5 golos"
+    }
+   ],
+   "prob": 0.365,
+   "resultado": null,
+   "message_id": 477
   }
  ],
  "balancos": [
@@ -6119,7 +6209,7 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – TERÇA 08/12</b>\nMan United x RB Leipzig | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.23</b> (estimativa nas casas)\n\n📊 Golos esperados: Man United 2.1 – RB Leipzig 2.1\n📊 Man United: 1 vitória nos últimos 6 jogos, xG 11.4 contra 15.8\n📊 RB Leipzig: 4 vitórias nos últimos 6 jogos, xG 17.7 contra 8.4\n🚑 Man United sem Sesko, Baleba, Ugarte, Rashford\n🚑 RB Leipzig sem Ouédraogo, Estève, Seiwald\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-08T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-08T17:00:00",
    "admin_msgs": {
     "5575304800": 2473,
@@ -6145,7 +6235,7 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – TERÇA 08/12</b>\nRoma x Sp Lisbon | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.35</b> (estimativa nas casas)\n\n📊 Golos esperados: Roma 2.5 – Sp Lisbon 1.2\n📊 Roma: 5 vitórias nos últimos 6 jogos, xG 18.3 contra 8.5\n📊 Sp Lisbon: 4 vitórias nos últimos 6 jogos, xG 9.9 contra 6.4\n🚑 Roma sem Wesley, Pellegrini\n🚑 Sp Lisbon sem Quaresma, Ioannidis\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-08T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-08T17:00:00",
    "admin_msgs": {
     "5575304800": 2475,
@@ -6171,7 +6261,7 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – TERÇA 08/12</b>\nBarcelona x Man City | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.39</b> (estimativa nas casas)\n\n📊 Golos esperados: Barcelona 2.2 – Man City 1.3\n📊 Barcelona: 6 vitórias nos últimos 6 jogos, xG 17.3 contra 5.8\n📊 Man City: 1 vitória nos últimos 6 jogos, xG 9.8 contra 7.4\n🚑 Barcelona sem Pedri, Yamal, Jong, Christensen\n🚑 Man City sem Kovacic, Nunes\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-08T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-08T17:00:00",
    "admin_msgs": {
     "5575304800": 2477,
@@ -6197,7 +6287,7 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – TERÇA 08/12</b>\nAston Villa x Paris SG | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.47</b> (estimativa nas casas)\n\n📊 Golos esperados: Aston Villa 1.2 – Paris SG 2.1\n📊 Aston Villa: 1 vitória nos últimos 6 jogos, xG 11.7 contra 9.7\n📊 Paris SG: 6 vitórias nos últimos 6 jogos, xG 13.2 contra 5.9\n🚑 Aston Villa sem Onana, Ruggeri, Mings\n🚑 Paris SG sem Kvaratskhelia, Doué, Ruiz\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-08T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-08T17:00:00",
    "admin_msgs": {
     "5575304800": 2479,
@@ -6280,7 +6370,7 @@
    },
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Man United x RB Leipzig: Mais de 2.5 golos (@1.23)\n• Roma x Sp Lisbon: Mais de 2.5 golos (@1.35)\n• Barcelona x Man City: Mais de 2.5 golos (@1.39)\n\n💰 Odd total: <b>2.31</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-08T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-08T17:00:00",
    "admin_msgs": {
     "5575304800": 2483,
@@ -6472,6 +6562,6 @@
   }
  ],
  "ultimo_resumo": 472,
- "offset_admin": 820373980,
+ "offset_admin": 820373985,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
