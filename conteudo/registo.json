@@ -306,6 +306,17 @@
    "duracao": 64.6,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261208_roma_sporting": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-08T23:23",
+   "tipo": "jogo",
+   "tema": "Roma 0-0 Sporting: 2 golos anulados e uma grande penalidade que o VAR mandou rever",
+   "match_id": "20261208-UCL-roma-splisbon",
+   "hora": "12:30",
+   "duracao": 66.0,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
