@@ -1,0 +1,311 @@
+{
+ "videos": {
+  "20261124_taca_grandes": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-24T03:52",
+   "tipo": "recap",
+   "tema": "Os 3 grandes na Taça de Portugal (4.ª eliminatória): Porto nos penáltis, Sporting 4-0, Benfica no Jamor",
+   "match_id": "20261120-TP-porto-paredes",
+   "duracao": 60.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261125_feyenoord_porto": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-24T23:31",
+   "tipo": "jogo",
+   "tema": "Feyenoord 0-1 Porto: marcou aos 2 minutos e passou o resto a sofrer",
+   "match_id": "20261124-UCL-feyenoord-porto",
+   "hora": "12:30",
+   "duracao": 56.0,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261125_sporting_manutd_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-25T10:22",
+   "tipo": "antevisao",
+   "tema": "Sporting x Man United: o United chega com 4 baixas e a vir de um 0-4",
+   "match_id": "20261125-UCL-splisbon-manunited",
+   "hora": "17:30",
+   "duracao": 60.6,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261126_sporting_united": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-26T10:23",
+   "tipo": "jogo",
+   "tema": "Sporting 2-2 Man United: 3 penalidades, 2 golos anulados e uma bola solta",
+   "match_id": "20261125-UCL-splisbon-manunited",
+   "hora": "12:30",
+   "duracao": 69.2,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261126_sporting_united_memes": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-26T15:00",
+   "tipo": "memes",
+   "tema": "Memes do Sporting 2-2 Man United: Lammens herói e vilão, o torrão do Bruno",
+   "match_id": "20261125-UCL-splisbon-manunited",
+   "hora": "",
+   "duracao": null,
+   "voz": "",
+   "erro": ""
+  },
+  "20261126_plzen_benfica": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-26T23:22",
+   "tipo": "jogo",
+   "tema": "Plzen 4-0 Benfica: 69% de bola e 3 golos em 4 minutos",
+   "match_id": "20261126-UEL-viktoriaplzen-benfica",
+   "hora": "12:30",
+   "duracao": 54.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261127_porto_sporting_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-27T10:23",
+   "tipo": "antevisao",
+   "tema": "Porto x Sporting: o Dragão com 3 baixas de um lado e 0 do outro",
+   "match_id": "20261129-P1-porto-splisbon",
+   "hora": "17:30",
+   "duracao": 57.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261128_benfica_famalicao_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-27T23:30",
+   "tipo": "antevisao",
+   "tema": "Benfica x Famalicão: levou 4 em Plzen e ainda tem 72%",
+   "match_id": "20261130-P1-benfica-famalicao",
+   "hora": "12:30",
+   "duracao": 47.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261128_forest_chelsea": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-28T10:37",
+   "tipo": "jogo",
+   "tema": "Forest 3-2 Chelsea: 65% da bola e 3.ª derrota seguida",
+   "match_id": "20261127-E0-nottmforest-chelsea",
+   "hora": "12:30",
+   "duracao": 63.3,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261128_realmadrid_alaves": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-28T23:37",
+   "tipo": "jogo",
+   "tema": "Real Madrid 1-2 Alavés: 10 vitórias seguidas e 74% da bola",
+   "match_id": "20261128-SP1-realmadrid-alaves",
+   "hora": "12:30",
+   "duracao": 72.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261129_manunited_brentford": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-29T10:35",
+   "tipo": "jogo",
+   "tema": "Man United 0-4 Brentford: 8 remates à baliza e 0 golos",
+   "match_id": "20261128-E0-manunited-brentford",
+   "hora": "12:30",
+   "duracao": 64.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261129_porto_sporting": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-29T23:23",
+   "tipo": "jogo",
+   "tema": "Porto 2-0 Sporting: decidido em 4 minutos, com o Sporting a ter mais bola",
+   "match_id": "20261129-P1-porto-splisbon",
+   "hora": "23:30",
+   "duracao": 60.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261130_dortmund_leverkusen": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-30T10:22",
+   "tipo": "jogo",
+   "tema": "Dortmund 1-2 Leverkusen: invicto até ao golo número 100",
+   "match_id": "20261129-D1-dortmund-leverkusen",
+   "hora": "12:30",
+   "duracao": 63.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261130_benfica_famalicao": {
+   "estado": "enviado",
+   "enviado_em": "2026-11-30T23:35",
+   "tipo": "jogo",
+   "tema": "Benfica 4-0 Famalicão: levou 4 em Plzen e devolveu 4, com 3 golos em 7 minutos",
+   "match_id": "20261130-P1-benfica-famalicao",
+   "hora": "12:30",
+   "duracao": 55.6,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261201_bayern_hertha": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-01T23:23",
+   "tipo": "jogo",
+   "tema": "Bayern 6-1 Hertha: sem golos em Hamburgo, seis em Munique (3 de um médio)",
+   "match_id": "20261201-DFB-bayernmunich-hertha",
+   "hora": "12:30",
+   "duracao": 58.8,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261202_kiel_koln": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-02T10:23",
+   "tipo": "jogo",
+   "tema": "Kiel 5-2 Köln: a 2.ª divisão eliminou a Bundesliga (hat-trick de quem ainda não marcava)",
+   "match_id": "20261201-DFB-holsteinkiel-fckoln",
+   "hora": "12:30",
+   "duracao": 59.3,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261202_leverkusen_leipzig": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-02T23:31",
+   "tipo": "jogo",
+   "tema": "Leverkusen 4-5 Leipzig: 9 golos, 2 vermelhos e o último aos 119 minutos",
+   "match_id": "20261202-DFB-leverkusen-rbleipzig",
+   "hora": "12:30",
+   "duracao": 61.6,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261203_sociedad_realmadrid": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-03T10:23",
+   "tipo": "jogo",
+   "tema": "Sociedad 0-4 Real Madrid: 0-0 ao intervalo e três golos do mesmo homem",
+   "match_id": "20261202-SP1-sociedad-realmadrid",
+   "hora": "19:30",
+   "duracao": 70.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261203_barcelona_atletico": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-03T23:24",
+   "tipo": "jogo",
+   "tema": "Barcelona 2-1 Atlético: os dois golos nasceram do mesmo jogador",
+   "match_id": "20261202-SP1-barcelona-athmadrid",
+   "hora": "19:30",
+   "duracao": 67.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261204_tres_grandes_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-04T10:22",
+   "tipo": "antevisao",
+   "tema": "3 grandes em 24 horas: 88%, 72% e 67% (e uma maldição de 16 anos)",
+   "match_id": "",
+   "hora": "12:30",
+   "duracao": 58.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261204_sporting_maritimo": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-04T23:23",
+   "tipo": "jogo",
+   "tema": "Sporting 3-2 Marítimo: perdia ao intervalo, ficou com 10 e virou em 6 minutos",
+   "match_id": "20261204-P1-splisbon-maritimo",
+   "hora": "23:30",
+   "duracao": 62.7,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261205_bologna_roma": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-05T10:31",
+   "tipo": "jogo",
+   "tema": "Bologna 1-0 Roma: grande penalidade falhada, 65% da bola e a 1.ª derrota",
+   "match_id": "20261204-I1-bologna-roma",
+   "hora": "12:30",
+   "duracao": 62.5,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261205_santaclara_porto": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-05T23:31",
+   "tipo": "jogo",
+   "tema": "Santa Clara 2-2 Porto: 2-0 aos 78 minutos e um empate aos 90+8",
+   "match_id": "20261205-P1-santaclara-porto",
+   "hora": "23:30",
+   "duracao": 62.9,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261206_nacional_benfica": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-06T10:40",
+   "tipo": "jogo",
+   "tema": "Nacional 0-4 Benfica: hat-trick de Pavlidis… e um golo que ele diz não ser dele",
+   "match_id": "20261205-P1-nacional-benfica",
+   "hora": "12:30",
+   "duracao": 61.4,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261206_athmadrid_betis": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-06T23:31",
+   "tipo": "jogo",
+   "tema": "Atlético 5-6 Betis: 5 golos em casa… e perdeu (o último aos 99 minutos)",
+   "match_id": "20261206-SP1-athmadrid-betis",
+   "hora": "23:30",
+   "duracao": 75.1,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261207_roma_sporting_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-07T10:41",
+   "tipo": "antevisao",
+   "tema": "Roma vs Sporting: a 25.ª precisa de ganhar, o 9.º nunca perdeu fora (66% para a Roma)",
+   "match_id": "20261208-UCL-roma-splisbon",
+   "hora": "19:30",
+   "duracao": 66.4,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261207_elversberg_stuttgart": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-07T23:22",
+   "tipo": "jogo",
+   "tema": "Elversberg 5-2 Stuttgart: o promovido com 3 derrotas seguidas que goleou",
+   "match_id": "20261206-D1-elversberg-stuttgart",
+   "hora": "12:30",
+   "duracao": 62.3,
+   "voz": "ElevenLabs",
+   "erro": ""
+  },
+  "20261208_liverpool_porto_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-08T10:41",
+   "tipo": "antevisao",
+   "tema": "Liverpool vs Porto: o líder da Liga vai a Anfield sendo 22.º na Champions (52% para o Liverpool)",
+   "match_id": "20261209-UCL-liverpool-porto",
+   "hora": "12:30",
+   "duracao": 64.6,
+   "voz": "ElevenLabs",
+   "erro": ""
+  }
+ }
+}

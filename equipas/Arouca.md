@@ -1,0 +1,15 @@
+# Arouca
+
+*Ficha mantida pelo agente: estilo, tendências, e o que o modelo tem lido mal. Ler antes de ajustar jogos desta equipa.*
+
+## Estado atual
+- Ganhou 1-0 ao Nacional em casa (01/11).
+
+## Tendências observadas
+- Amostra de 1 jogo: ainda sem tendência.
+
+## Erros do modelo com esta equipa
+- 2026-11-01 1-0: vencedor certo (52%) mas falhámos golos, BTTS e cartões; jogo fechado.
+
+
+- 2026-11-28 · Arouca 0-0 Rio Ave (55%): ataque do Arouca fraco (aprendizagem -12), casa sobrestimada.
