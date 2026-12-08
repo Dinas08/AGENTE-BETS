@@ -13,3 +13,5 @@
 - 2026-11-28 · Hamburg 0-0 Bayern (73%, desfecho a 17%): sem Kane (meses), Neuer, Davies, Gnabry; Kimmich expulso aos 44'; 11 remates (mínimo da época). Erro de leitura: 73% fora com 4 baixas titulares excessivo. Limitar a ≤50% enquanto Kane estiver fora.
 
 - 04/12/2026 (S49): 1-0 Paderborn (80%, Mais 2.5 77% falhou) sem Kane, Musiala, Neuer, Laimer e Saibari: ajuste de baixas nos golos marcados ficou curto (usar −12 a −15 com 4+ titulares fora).
+
+- 08/12/2026 (Champions): 3-5 em casa com Slavia (79%, desfecho a 8%). Sem Kane, Musiala, Neuer, Laimer, Gnabry e Davies; 13-1 em cantos mas sofreu 5. Erro de leitura: com 5+ titulares fora, favorito ≤55-60% e +10 a +15% nos golos sofridos sem Neuer. 5.º caso de grande desfalcado.

@@ -11,3 +11,5 @@
 - 25/11/2026: 2-2 em Paris SG (outsider a 18%): ataque forte (+12% aprendizagem certa); marca fora contra grandes.
 
 - 04/12/2026 (S49): 0-1 em Bologna (61%, desfecho a 17%): primeira derrota na liga em 14 jornadas, penálti falhado por Malen aos 53', Wesley lesionado aos 14'. Azar parcial; jogo fechado entre equipas do topo, Mais 2.5 não deve passar de 55%.
+
+- 08/12/2026 (Champions): 0-0 em casa com o Sporting (68%, 2.5-1.2 esperado). xG ligeiramente a favor do Sporting, golo de Malen anulado (fora de jogo). Azar parcial; Mais 2.5 a 70% demasiado alto para a Roma em jogos europeus fechados (3 baixas).

@@ -46,6 +46,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-12-04 · Mais 2.5 a 60-77% com favorito sólido caiu 4 vezes no dia (Bayern 1-0 Paderborn 77%, Toulouse 0-2 PSG 69%, Bologna 1-0 Roma 60%, Telstar 1-1 Groningen 66%); semana 53% contra 61% previsto. Reforça a lição ativa de Mais 2.5: com favorito ≥70% preferir 1X ou Menos 3.5, e −3 a −5 nos golos do outsider.
 
+- 2026-12-08 · Champions, 5.º caso de grande desfalcado: Bayern 3-5 Slavia (79%, sem Kane/Musiala/Neuer/Laimer/Gnabry/Davies) e Aston Villa 1-1 PSG (61%, sem Kvaratskhelia/Doué). Limitar a ≤55-60% e, sem guarda-redes titular, +10 a +15% nos golos sofridos. Mais 2.5/BTTS a 76-77% em Europa com baixas (United 1-1 Leipzig, Roma 0-0 Sporting): teto de 65%. Cantos Mais/Menos 9.5 na Champions: teto de ~58%.
+
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
 - 2026-12-06 · Grandes visitantes a 43-64% empataram 3 vezes no dia (Real Madrid em Bilbao, Arsenal em Tottenham, Atalanta em Lazio) e casas pequenas marcaram 3-5 (Go Ahead 3-2 Twente, Elversberg 5-2 Stuttgart, Rennes 4-3 Brest): observar; se repetir, descontar 3-4 pts ao visitante favorito fora e +5 golos à casa pequena.
@@ -57,6 +59,7 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-11-28 · Liga Portugal: casa a 35-55% 0/4 no 1X2 (Arouca 0-0 Rio Ave, Moreirense 0-2 Santa Clara, Viseu 1-2 Alverca, Guimarães 1-1 Estrela) e defesas desfalcadas (Santa Clara, Alverca) não sofreram como previsto. 1 dia; se repetir, limitar casa ≤45% e atenuar ajustes de golos sofridos por baixas.
 
+- 2026-12-08 · 'Grande português fora na Europa' (lição de 26/11, Benfica 0-4 Plzen): Sporting 0-0 em Roma com mais xG que a Roma; 1 a favor, 1 contra. Se o próximo caso também for contra, apagar.
 - 2026-11-26 · Cartões "Menos 4.5" a 55%+ falharam 14/31 nos jogos da Conference/Liga Europa: 1 dia, observar; Benfica 0-4 Plzen (65%) sem golo do Benfica: grande português fora na Europa, descontar 5 pts.
 - 2026-11-21 · Treinador novo em equipa em crise (Eder Sarabia, Espanyol 1-0 Ath Bilbao a 15%): efeito treinador novo não está no modelo; dar +3 a +4 golos marcados à equipa visitante com treinador novo no 1.º jogo. 1 caso.
 

@@ -7,3 +7,5 @@
 - 2026-10-31 (S44): Empate 1-1 com Fulham em casa (47%). Favorito moderado em casa que não ganhou; variância.
 
 - 08/11/2026: 4-4 em Old Trafford; defesa frágil, jogos abertos.
+
+- 08/12/2026 (Champions): 1-1 com PSG (Mais 2.5 64% falhou). Sem Onana e Ruggeri. Jogo equilibrado em casa; Villa em casa contra grandes costuma empatar (observar).
