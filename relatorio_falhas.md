@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 08/12/2026 19:49. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 08/12/2026 19:58. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 11 Green · 6 Red → **65%** de acerto (o modelo esperava 68%).
 - **Últimos 30 dias:** 97 Green · 53 Red → **65%** de acerto (o modelo esperava 65%).
@@ -63,7 +63,7 @@ _Atualizado automaticamente a 08/12/2026 19:49. Só dicas publicadas e já decid
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 51 apostas extra que ficaram por publicar, 28 teriam dado Green (**55%**), contra 65% das publicadas.
+Das 52 apostas extra que ficaram por publicar, 29 teriam dado Green (**56%**), contra 65% das publicadas.
 
 ## Últimos Reds
 - 06/12 · Getafe x Valencia **0-3** · xG 1.3-2.1 · Menos de 2.5 golos (67%, Golos +/-)
