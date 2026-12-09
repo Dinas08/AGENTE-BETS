@@ -5296,7 +5296,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Vitória Shakhtar Donetsk\nSlovan Bratislava 0-3 Shakhtar Donetsk",
    "expira": "2026-12-10T19:40:52.967652",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2575,
     "5728356568": 2576
@@ -5315,7 +5315,7 @@
    },
    "texto": "❌ RED: Ambas marcam\nBetis 0-0 Como",
    "expira": "2026-12-10T19:40:53.568121",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2577,
     "5728356568": 2578
@@ -5324,6 +5324,6 @@
   }
  ],
  "ultimo_resumo": 483,
- "offset_admin": 820374001,
+ "offset_admin": 820374003,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
