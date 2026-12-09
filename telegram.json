@@ -2608,6 +2608,19 @@
    "resultado": null,
    "extra": true,
    "message_id": 490
+  },
+  {
+   "id": "20261209-UCL-liverpool-porto|btts_sim",
+   "match_id": "20261209-UCL-liverpool-porto",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Liverpool x Porto",
+   "prob": 0.595,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "tipo": "tardia",
+   "message_id": 491
   }
  ],
  "multiplas": [
@@ -5243,9 +5256,36 @@
     "5728356568": 2570
    },
    "admin_msg": 2569
+  },
+  {
+   "pid": "0919310250",
+   "origem": "tardia",
+   "data": "2026-12-09",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261209-UCL-liverpool-porto|btts_sim",
+    "match_id": "20261209-UCL-liverpool-porto",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Liverpool x Porto",
+    "prob": 0.595,
+    "odd_casa": null,
+    "data": "2026-12-09",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nLiverpool x Porto | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.57</b> (estimativa nas casas)\n\n📊 Golos esperados: Liverpool 1.7 – Porto 1.2\n📊 Liverpool: 3 vitórias nos últimos 6 jogos, xG 13.0 contra 8.4\n📊 Porto: 5 vitórias nos últimos 6 jogos, xG 10.8 contra 3.1\n🚑 Liverpool sem Ekitike, Gravenberch, Gakpo\n🚑 Porto sem Sousa, Giménez\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-09T20:00:00",
+   "estado": "publicada",
+   "enviar_a": "2026-12-09T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2573,
+    "5728356568": 2574
+   },
+   "admin_msg": 2573
   }
  ],
  "ultimo_resumo": 483,
- "offset_admin": 820374000,
+ "offset_admin": 820374001,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
