@@ -2544,6 +2544,70 @@
    "resultado": null,
    "extra": true,
    "message_id": 485
+  },
+  {
+   "id": "20261209-UCL-dortmund-inter|btts_sim",
+   "match_id": "20261209-UCL-dortmund-inter",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Dortmund x Inter",
+   "prob": 0.6608,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "message_id": 486
+  },
+  {
+   "id": "20261209-UCL-arsenal-realmadrid|btts_sim",
+   "match_id": "20261209-UCL-arsenal-realmadrid",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Arsenal x Real Madrid",
+   "prob": 0.5881,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "extra": true,
+   "message_id": 487
+  },
+  {
+   "id": "20261209-UCL-lasklinz-fenerbahce|cantos_over_9.5",
+   "match_id": "20261209-UCL-lasklinz-fenerbahce",
+   "key": "cantos_over_9.5",
+   "texto": "Mais de 9.5 cantos",
+   "jogo": "LASK Linz x Fenerbahce",
+   "prob": 0.7663,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "extra": true,
+   "message_id": 488
+  },
+  {
+   "id": "20261209-UCL-lens-bodoglimt|btts_sim",
+   "match_id": "20261209-UCL-lens-bodoglimt",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Lens x Bodo/Glimt",
+   "prob": 0.6097,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "extra": true,
+   "message_id": 489
+  },
+  {
+   "id": "20261209-UCL-stuttgart-lille|btts_sim",
+   "match_id": "20261209-UCL-stuttgart-lille",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Stuttgart x Lille",
+   "prob": 0.5854,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "extra": true,
+   "message_id": 490
   }
  ],
  "multiplas": [
@@ -4819,7 +4883,12 @@
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nPSV Eindhoven x Ath Madrid | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.34</b> (estimativa nas casas)\n\n📊 Golos esperados: PSV Eindhoven 1.6 – Ath Madrid 2.1\n📊 PSV Eindhoven: 5 vitórias nos últimos 6 jogos, xG 12.7 contra 8.8\n📊 Ath Madrid: 3 vitórias nos últimos 6 jogos, xG 12.8 contra 8.7\n🚑 PSV Eindhoven sem Pléa, Schouten, Nagalo\n🚑 Ath Madrid sem Sørloth, Lookman, Romero\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-09T17:00:00"
+   "enviar_a": "2026-12-09T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2553,
+    "5728356568": 2554
+   },
+   "admin_msg": 2553
   },
   {
    "pid": "0902510839",
@@ -4839,8 +4908,13 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nDortmund x Inter | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.41</b> (estimativa nas casas)\n\n📊 Golos esperados: Dortmund 1.5 – Inter 1.9\n📊 Dortmund: 4 vitórias nos últimos 6 jogos, xG 8.6 contra 11.3\n📊 Inter: 3 vitórias nos últimos 6 jogos, xG 14.0 contra 8.7\n🚑 Dortmund sem Anton, Reggiani, Can\n🚑 Inter sem Bastoni, Çalhanoglu, Bisseck\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
-   "estado": "pendente",
-   "enviar_a": "2026-12-09T17:00:00"
+   "estado": "publicada",
+   "enviar_a": "2026-12-09T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2555,
+    "5728356568": 2556
+   },
+   "admin_msg": 2555
   },
   {
    "pid": "0902510840",
@@ -4908,7 +4982,12 @@
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• PSV Eindhoven x Ath Madrid: Mais de 2.5 golos (@1.34)\n• Dortmund x Inter: Ambas marcam (@1.41)\n\n💰 Odd total: <b>1.89</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-09T17:00:00"
+   "enviar_a": "2026-12-09T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2557,
+    "5728356568": 2558
+   },
+   "admin_msg": 2557
   },
   {
    "pid": "0902510842",
@@ -4962,7 +5041,12 @@
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Stuttgart x Lille: Mais de 2.5 golos (@1.68)\n   <i>↳ golos esperados 1.5 – 1.4</i>\n• PSV Eindhoven x Ath Madrid: Ambas marcam (@1.35)\n   <i>↳ golos esperados 1.6 – 2.1</i>\n• Dortmund x Inter: Mais de 2.5 golos (@1.43)\n   <i>↳ golos esperados 1.5 – 1.9</i>\n\n💰 Odd total: <b>3.24</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-09T17:00:00"
+   "enviar_a": "2026-12-09T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2559,
+    "5728356568": 2560
+   },
+   "admin_msg": 2559
   },
   {
    "pid": "0902510843",
@@ -5039,9 +5123,14 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nArsenal x Real Madrid | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.59</b> (estimativa nas casas)\n\n📊 Golos esperados: Arsenal 1.4 – Real Madrid 1.4\n📊 Arsenal: 2 vitórias nos últimos 6 jogos, xG 9.4 contra 7.1\n📊 Real Madrid: 4 vitórias nos últimos 6 jogos, xG 13.8 contra 5.2\n🚑 Arsenal sem Saka, Zubimendi\n🚑 Real Madrid sem Júnior\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-09T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2561,
+    "5728356568": 2562
+   },
+   "admin_msg": 2561
   },
   {
    "pid": "0902510846",
@@ -5062,9 +5151,14 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nLASK Linz x Fenerbahce | 20h00\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.20</b> (estimativa nas casas)\n\n📊 Golos esperados: LASK Linz 1.3 – Fenerbahce 1.7\n📊 Fenerbahce: 2 vitórias nos últimos 6 jogos, xG 10.2 contra 9.4\n🚑 LASK Linz sem Andrade, Jungwirth\n🚑 Fenerbahce sem Asensio, Diouf\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-09T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2563,
+    "5728356568": 2564
+   },
+   "admin_msg": 2563
   },
   {
    "pid": "0902510847",
@@ -5085,9 +5179,14 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nLens x Bodo/Glimt | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.53</b> (estimativa nas casas)\n\n📊 Golos esperados: Lens 1.5 – Bodo/Glimt 1.5\n📊 Lens: 2 vitórias nos últimos 6 jogos, xG 9.5 contra 6.5\n🚑 Lens sem Édouard, Nawrocki, Baidoo\n🚑 Bodo/Glimt sem Evjen, Mikkelsen, Kitolano\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-09T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2565,
+    "5728356568": 2566
+   },
+   "admin_msg": 2565
   },
   {
    "pid": "0902510848",
@@ -5108,9 +5207,14 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nLiverpool x Porto | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.57</b> (estimativa nas casas)\n\n📊 Golos esperados: Liverpool 1.7 – Porto 1.2\n📊 Liverpool: 3 vitórias nos últimos 6 jogos, xG 13.0 contra 8.4\n📊 Porto: 5 vitórias nos últimos 6 jogos, xG 10.8 contra 3.1\n🚑 Liverpool sem Ekitike, Gravenberch, Gakpo\n🚑 Porto sem Sousa, Giménez\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-09T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2567,
+    "5728356568": 2568
+   },
+   "admin_msg": 2567
   },
   {
    "pid": "0902510849",
@@ -5131,12 +5235,17 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nStuttgart x Lille | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.60</b> (estimativa nas casas)\n\n📊 Golos esperados: Stuttgart 1.5 – Lille 1.4\n📊 Stuttgart: 2 vitórias nos últimos 6 jogos, xG 12.8 contra 13.3\n📊 Lille: 2 vitórias nos últimos 6 jogos, xG 9.1 contra 7.2\n🚑 Stuttgart sem Chabot, Jeltsch, Mittelstädt\n🚑 Lille sem Santos, Igamane\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-09T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2569,
+    "5728356568": 2570
+   },
+   "admin_msg": 2569
   }
  ],
  "ultimo_resumo": 483,
- "offset_admin": 820373994,
+ "offset_admin": 820374000,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
