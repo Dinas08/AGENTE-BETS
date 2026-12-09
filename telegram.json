@@ -4861,8 +4861,13 @@
    },
    "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇪🇸 <b>LALIGA – QUARTA 09/12</b>\nVallecano x Ath Bilbao | 19h00\n\n✅ <b>Dica: Ambas não marcam</b>\n💰 Odd: <b>1.82</b> (estimativa nas casas)\n\n📊 Golos esperados: Vallecano 1.1 – Ath Bilbao 1.2\n📊 Vallecano: 3 vitórias nos últimos 6 jogos, xG 8.5 contra 7.8\n📊 Ath Bilbao: 3 vitórias nos últimos 6 jogos, xG 12.0 contra 5.4\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T19:00:00",
-   "estado": "pendente",
-   "enviar_a": "2026-12-09T16:00:00"
+   "estado": "descartada",
+   "enviar_a": "2026-12-09T16:00:00",
+   "admin_msgs": {
+    "5575304800": 2551,
+    "5728356568": 2552
+   },
+   "admin_msg": 2551
   },
   {
    "pid": "0902510841",
@@ -5132,6 +5137,6 @@
   }
  ],
  "ultimo_resumo": 483,
- "offset_admin": 820373993,
+ "offset_admin": 820373994,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
