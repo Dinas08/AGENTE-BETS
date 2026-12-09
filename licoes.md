@@ -48,6 +48,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-12-08 · Champions, 5.º caso de grande desfalcado: Bayern 3-5 Slavia (79%, sem Kane/Musiala/Neuer/Laimer/Gnabry/Davies) e Aston Villa 1-1 PSG (61%, sem Kvaratskhelia/Doué). Limitar a ≤55-60% e, sem guarda-redes titular, +10 a +15% nos golos sofridos. Mais 2.5/BTTS a 76-77% em Europa com baixas (United 1-1 Leipzig, Roma 0-0 Sporting): teto de 65%. Cantos Mais/Menos 9.5 na Champions: teto de ~58%.
 
+- 2026-12-09 · Champions 09/12: 1X2 2/9 (22% contra 48% previsto); cantos 2/9 (Mais 9.5 a 77-79% falhou em LASK e Lens); Mais 2.5 a 56-70% falhou em Betis–Como (0-0), PSV–Atlético (1-1) e Stuttgart–Lille (0-1), todos com ataques/defesas desfalcados. Favoritos a 38-51% perderam fora/em casa com visitantes fortes (Real Madrid 4-2 Arsenal, Porto 2-1 Liverpool, Lille). Reforça: teto de 58% em cantos e 65% em Mais 2.5 na Europa com baixas; não usar 1X2 seco a <55% na Champions.
+
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
 - 2026-12-06 · Grandes visitantes a 43-64% empataram 3 vezes no dia (Real Madrid em Bilbao, Arsenal em Tottenham, Atalanta em Lazio) e casas pequenas marcaram 3-5 (Go Ahead 3-2 Twente, Elversberg 5-2 Stuttgart, Rennes 4-3 Brest): observar; se repetir, descontar 3-4 pts ao visitante favorito fora e +5 golos à casa pequena.

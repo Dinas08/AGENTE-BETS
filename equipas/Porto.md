@@ -10,3 +10,5 @@
 - 20/11/2026: Porto 1-1 Paredes (Taça, Liga 3), 3-1 nos penáltis (Cláudio Ramos defendeu 3). Modelo 91%/98% "1X" com dados limitados e rotação: erro de leitura. Contra equipas inferiores em taça com onze B, baixar o favorito para ≤80% e evitar Mais 2.5.
 
 - 2026-12-05: 2-2 em Santa Clara (66%, cantos 5-12): jogo aberto, defesa a ceder golos; Menos 2.5 não usar.
+
+- 2026-12-09 (Champions): Porto 2-1 Liverpool: 1.ª vitória em Inglaterra, golos aos 80 e 89 (xG 1.44); defesa sólida (-8% sofridos).

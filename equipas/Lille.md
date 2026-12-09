@@ -12,3 +12,5 @@
 - 2026-11-28 · Le Mans 2-1 Lille (Lille 39%): Lille a 3 dias de jogo europeu, sem Nianzou, perdeu fora. Cansaço pós-Europa pesa mais do que o modelo diz.
 
 - 2026-12-05: 1-1 com Auxerre (66%, cantos 9-3): muito domínio e poucos golos, padrão da Ligue 1.
+
+- 2026-12-09 (Champions): Lille 1-0 Stuttgart fora: defesa sólida (-8% sofridos confirmado).

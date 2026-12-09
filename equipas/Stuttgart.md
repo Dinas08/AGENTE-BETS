@@ -14,3 +14,5 @@
 
 
 - 2026-11-28 · Stuttgart 2-2 Ein Frankfurt (49%): jogo aberto, empate; variância.
+
+- 2026-12-09 (Champions): Stuttgart 0-1 Lille: sem Chabot/Spalt, sem golos; ataque sobrestimado (-8%) confirmado.
