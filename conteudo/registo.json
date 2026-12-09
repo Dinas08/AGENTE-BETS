@@ -328,6 +328,17 @@
    "duracao": 66.6,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261209_liverpool_porto": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-09T23:22",
+   "tipo": "jogo",
+   "tema": "Liverpool 1-2 Porto: perdia aos 79 minutos e ganhou em Anfield com dois golos em 9 minutos",
+   "match_id": "20261209-UCL-liverpool-porto",
+   "hora": "12:30",
+   "duracao": 56.9,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
