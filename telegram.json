@@ -2554,7 +2554,7 @@
    "prob": 0.6608,
    "odd_casa": null,
    "data": "2026-12-09",
-   "resultado": null,
+   "resultado": true,
    "message_id": 486
   },
   {
@@ -2566,7 +2566,7 @@
    "prob": 0.5881,
    "odd_casa": null,
    "data": "2026-12-09",
-   "resultado": null,
+   "resultado": true,
    "extra": true,
    "message_id": 487
   },
@@ -2579,7 +2579,7 @@
    "prob": 0.7663,
    "odd_casa": null,
    "data": "2026-12-09",
-   "resultado": null,
+   "resultado": false,
    "extra": true,
    "message_id": 488
   },
@@ -2592,7 +2592,7 @@
    "prob": 0.6097,
    "odd_casa": null,
    "data": "2026-12-09",
-   "resultado": null,
+   "resultado": false,
    "extra": true,
    "message_id": 489
   },
@@ -2605,7 +2605,7 @@
    "prob": 0.5854,
    "odd_casa": null,
    "data": "2026-12-09",
-   "resultado": null,
+   "resultado": false,
    "extra": true,
    "message_id": 490
   },
@@ -2618,7 +2618,7 @@
    "prob": 0.595,
    "odd_casa": null,
    "data": "2026-12-09",
-   "resultado": null,
+   "resultado": true,
    "tipo": "tardia",
    "message_id": 491
   }
@@ -5321,9 +5321,123 @@
     "5728356568": 2578
    },
    "admin_msg": 2577
+  },
+  {
+   "pid": "0922011853",
+   "origem": "resultado",
+   "data": "2026-12-09",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 486,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Ambas marcam\nDortmund 2-1 Inter",
+   "expira": "2026-12-10T22:01:18.312909",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2579,
+    "5728356568": 2580
+   },
+   "admin_msg": 2579
+  },
+  {
+   "pid": "0922011854",
+   "origem": "resultado",
+   "data": "2026-12-09",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 487,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Ambas marcam\nArsenal 2-4 Real Madrid",
+   "expira": "2026-12-10T22:01:18.954458",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2581,
+    "5728356568": 2582
+   },
+   "admin_msg": 2581
+  },
+  {
+   "pid": "0922011955",
+   "origem": "resultado",
+   "data": "2026-12-09",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 488,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Mais de 9.5 cantos\nLASK Linz 2-2 Fenerbahce",
+   "expira": "2026-12-10T22:01:19.614149",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2583,
+    "5728356568": 2584
+   },
+   "admin_msg": 2583
+  },
+  {
+   "pid": "0922012056",
+   "origem": "resultado",
+   "data": "2026-12-09",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 489,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Ambas marcam\nLens 4-0 Bodo/Glimt",
+   "expira": "2026-12-10T22:01:20.288550",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2585,
+    "5728356568": 2586
+   },
+   "admin_msg": 2585
+  },
+  {
+   "pid": "0922012057",
+   "origem": "resultado",
+   "data": "2026-12-09",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 490,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Ambas marcam\nStuttgart 0-1 Lille",
+   "expira": "2026-12-10T22:01:20.982281",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2587,
+    "5728356568": 2588
+   },
+   "admin_msg": 2587
+  },
+  {
+   "pid": "0922012158",
+   "origem": "resultado",
+   "data": "2026-12-09",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 491,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Ambas marcam\nLiverpool 1-2 Porto",
+   "expira": "2026-12-10T22:01:21.656043",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2589,
+    "5728356568": 2590
+   },
+   "admin_msg": 2589
   }
  ],
  "ultimo_resumo": 483,
- "offset_admin": 820374003,
+ "offset_admin": 820374009,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
