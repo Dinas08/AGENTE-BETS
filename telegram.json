@@ -2518,6 +2518,32 @@
    "data": "2026-12-08",
    "resultado": false,
    "message_id": 476
+  },
+  {
+   "id": "20261209-UCL-slovanbratislava-shakhtardonetsk|2",
+   "match_id": "20261209-UCL-slovanbratislava-shakhtardonetsk",
+   "key": "2",
+   "texto": "Vitória Shakhtar Donetsk",
+   "jogo": "Slovan Bratislava x Shakhtar Donetsk",
+   "prob": 0.5677,
+   "odd_casa": 1.65,
+   "data": "2026-12-09",
+   "resultado": null,
+   "extra": true,
+   "message_id": 484
+  },
+  {
+   "id": "20261209-UCL-betis-como|btts_sim",
+   "match_id": "20261209-UCL-betis-como",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Betis x Como",
+   "prob": 0.6186,
+   "odd_casa": null,
+   "data": "2026-12-09",
+   "resultado": null,
+   "extra": true,
+   "message_id": 485
   }
  ],
  "multiplas": [
@@ -4952,7 +4978,7 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nBetis x Como | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.51</b> (estimativa nas casas)\n\n📊 Golos esperados: Betis 1.6 – Como 1.5\n📊 Betis: 3 vitórias nos últimos 6 jogos, xG 7.9 contra 9.4\n📊 Como: 4 vitórias nos últimos 6 jogos, xG 7.2 contra 6.1\n🚑 Betis sem Celso, Losada\n🚑 Como sem Kean, Milla, Goldaniga\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T17:45:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-09T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -4980,7 +5006,7 @@
    },
    "texto": "⭐ <b>LIGA DOS CAMPEÕES – QUARTA 09/12</b>\nSlovan Bratislava x Shakhtar Donetsk | 17h45\n\n✅ <b>Dica: Vitória Shakhtar Donetsk</b>\n💰 Odd: <b>1.65</b>\n\n📊 Golos esperados: Slovan Bratislava 0.9 – Shakhtar Donetsk 1.7\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-09T17:45:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-09T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5106,6 +5132,6 @@
   }
  ],
  "ultimo_resumo": 483,
- "offset_admin": 820373991,
+ "offset_admin": 820373993,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
