@@ -5608,7 +5608,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nFreiburg x Panathinaikos | 17h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.50</b> (estimativa nas casas)\n\n📊 Golos esperados: Freiburg 1.7 – Panathinaikos 0.9\n📊 Freiburg: 3 vitórias nos últimos 6 jogos, xG 9.6 contra 8.9\n📊 Panathinaikos: 6 vitórias nos últimos 6 jogos, xG 11.5 contra 3.5\n🚑 Freiburg sem Scherhant\n🚑 Panathinaikos sem Drongelen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5804,7 +5804,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nAnderlecht x Hoffenheim | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.57</b> (estimativa nas casas)\n\n📊 Golos esperados: Anderlecht 1.6 – Hoffenheim 1.3\n📊 Anderlecht: 4 vitórias nos últimos 6 jogos, xG 9.9 contra 5.8\n📊 Hoffenheim: 2 vitórias nos últimos 6 jogos, xG 11.2 contra 10.8\n🚑 Anderlecht sem Camara, Hey\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6232,6 +6232,60 @@
     "5728356568": 2751
    },
    "admin_msg": 2750
+  },
+  {
+   "pid": "1017105385",
+   "origem": "tardia",
+   "data": "2026-12-10",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261210-UECL-freiburg-panathinaikos|cantos_under_9.5",
+    "match_id": "20261210-UECL-freiburg-panathinaikos",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Freiburg x Panathinaikos",
+    "prob": 0.6122,
+    "odd_casa": null,
+    "data": "2026-12-10",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nFreiburg x Panathinaikos | 17h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.50</b> (estimativa nas casas)\n\n📊 Golos esperados: Freiburg 1.7 – Panathinaikos 0.9\n📊 Freiburg: 3 vitórias nos últimos 6 jogos, xG 9.6 contra 8.9\n📊 Panathinaikos: 6 vitórias nos últimos 6 jogos, xG 11.5 contra 3.5\n🚑 Freiburg sem Scherhant\n🚑 Panathinaikos sem Drongelen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-10T17:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-10T14:45:00",
+   "admin_msgs": {
+    "5575304800": 2754,
+    "5728356568": 2755
+   },
+   "admin_msg": 2754
+  },
+  {
+   "pid": "1017105486",
+   "origem": "tardia",
+   "data": "2026-12-10",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261210-UEL-anderlecht-hoffenheim|btts_sim",
+    "match_id": "20261210-UEL-anderlecht-hoffenheim",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Anderlecht x Hoffenheim",
+    "prob": 0.5934,
+    "odd_casa": null,
+    "data": "2026-12-10",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nAnderlecht x Hoffenheim | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.57</b> (estimativa nas casas)\n\n📊 Golos esperados: Anderlecht 1.6 – Hoffenheim 1.3\n📊 Anderlecht: 4 vitórias nos últimos 6 jogos, xG 9.9 contra 5.8\n📊 Hoffenheim: 2 vitórias nos últimos 6 jogos, xG 11.2 contra 10.8\n🚑 Anderlecht sem Camara, Hey\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-10T17:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-10T14:45:00",
+   "admin_msgs": {
+    "5575304800": 2756,
+    "5728356568": 2757
+   },
+   "admin_msg": 2756
   }
  ],
  "ultimo_resumo": 500,
