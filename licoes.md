@@ -50,6 +50,9 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-12-09 · Champions 09/12: 1X2 2/9 (22% contra 48% previsto); cantos 2/9 (Mais 9.5 a 77-79% falhou em LASK e Lens); Mais 2.5 a 56-70% falhou em Betis–Como (0-0), PSV–Atlético (1-1) e Stuttgart–Lille (0-1), todos com ataques/defesas desfalcados. Favoritos a 38-51% perderam fora/em casa com visitantes fortes (Real Madrid 4-2 Arsenal, Porto 2-1 Liverpool, Lille). Reforça: teto de 58% em cantos e 65% em Mais 2.5 na Europa com baixas; não usar 1X2 seco a <55% na Champions.
 
+- 2026-12-10 · Champions/Europa: 6.º caso de grande desfalcado (Ajax 49% fora, sem ter Stegen/Dolberg, perdeu 0-2 em St Truiden) e Bournemouth 74% perdeu 2-3 com Plzen (dados limitados): aplicar tetos ≤55% a desfalcados e ≤70% a favoritos com dados limitados. Mais 2.5 (53%) e BTTS (56%) abaixo do previsto na Europa a 10/12.
+- 2026-12-10 · **"Menos 4.5 cartões" a 55-66% falhou 16/36 na quinta europeia** (e 3/5 a 07/12; 14/31 a 26/11): 3 ocorrências, ativa. O que fazer: teto de 58% nesse mercado e não usar como dica principal; com vermelho possível (rivalidade, equipa desfalcada) preferir nenhuma dica de cartões.
+
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
 - 2026-12-06 · Grandes visitantes a 43-64% empataram 3 vezes no dia (Real Madrid em Bilbao, Arsenal em Tottenham, Atalanta em Lazio) e casas pequenas marcaram 3-5 (Go Ahead 3-2 Twente, Elversberg 5-2 Stuttgart, Rennes 4-3 Brest): observar; se repetir, descontar 3-4 pts ao visitante favorito fora e +5 golos à casa pequena.
@@ -61,6 +64,7 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-11-28 · Liga Portugal: casa a 35-55% 0/4 no 1X2 (Arouca 0-0 Rio Ave, Moreirense 0-2 Santa Clara, Viseu 1-2 Alverca, Guimarães 1-1 Estrela) e defesas desfalcadas (Santa Clara, Alverca) não sofreram como previsto. 1 dia; se repetir, limitar casa ≤45% e atenuar ajustes de golos sofridos por baixas.
 
+- 2026-12-10 · Braga 63% perdeu 0-1 em Brann (desfecho a 15%): 2 a favor, 1 contra para 'grande português fora na Europa' (Benfica Plzen, Braga Brann vs Sporting Roma). Passar a ativa se o próximo confirmar.
 - 2026-12-08 · 'Grande português fora na Europa' (lição de 26/11, Benfica 0-4 Plzen): Sporting 0-0 em Roma com mais xG que a Roma; 1 a favor, 1 contra. Se o próximo caso também for contra, apagar.
 - 2026-11-26 · Cartões "Menos 4.5" a 55%+ falharam 14/31 nos jogos da Conference/Liga Europa: 1 dia, observar; Benfica 0-4 Plzen (65%) sem golo do Benfica: grande português fora na Europa, descontar 5 pts.
 - 2026-11-21 · Treinador novo em equipa em crise (Eder Sarabia, Espanyol 1-0 Ath Bilbao a 15%): efeito treinador novo não está no modelo; dar +3 a +4 golos marcados à equipa visitante com treinador novo no 1.º jogo. 1 caso.
