@@ -5136,7 +5136,12 @@
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nMarseille x Celta | 17h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Marseille 1.5 – Celta 1.1\n📊 Marseille: 5 vitórias nos últimos 6 jogos, xG 10.9 contra 12.8\n📊 Celta: 0 vitórias nos últimos 6 jogos, xG 8.9 contra 11.0\n🚑 Marseille sem Cornelius, Palmieri\n🚑 Celta sem Aspas, Román, Núñez\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-10T14:45:00"
+   "enviar_a": "2026-12-10T14:45:00",
+   "admin_msgs": {
+    "5575304800": 2676,
+    "5728356568": 2677
+   },
+   "admin_msg": 2676
   },
   {
    "pid": "1001024348",
@@ -5251,7 +5256,12 @@
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Leverkusen x Besiktas: Mais de 2.5 golos (@1.25)\n• Benfica x OFI Crete: Mais de 9.5 cantos (@1.39)\n• Marseille x Celta: Menos de 9.5 cantos (@1.45)\n\n💰 Odd total: <b>2.52</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-10T14:45:00"
+   "enviar_a": "2026-12-10T14:45:00",
+   "admin_msgs": {
+    "5575304800": 2678,
+    "5728356568": 2679
+   },
+   "admin_msg": 2678
   },
   {
    "pid": "1001024352",
@@ -5305,7 +5315,12 @@
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Freiburg x Panathinaikos: Vitória Freiburg (@1.80)\n   <i>↳ golos esperados 1.7 – 0.9 · Freiburg 3V em 6</i>\n• Leverkusen x Besiktas: Vitória Leverkusen (@1.47)\n   <i>↳ golos esperados 2.9 – 1.2 · Leverkusen 4V em 6</i>\n• Benfica x OFI Crete: Ambas marcam (@1.42)\n   <i>↳ golos esperados 3.4 – 1.2</i>\n\n💰 Odd total: <b>3.76</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-10T14:45:00"
+   "enviar_a": "2026-12-10T14:45:00",
+   "admin_msgs": {
+    "5575304800": 2680,
+    "5728356568": 2681
+   },
+   "admin_msg": 2680
   },
   {
    "pid": "1001024353",
@@ -5356,7 +5371,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2682,
+    "5728356568": 2683
+   },
+   "admin_msg": 2682
   },
   {
    "pid": "1001024355",
@@ -5379,7 +5399,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2684,
+    "5728356568": 2685
+   },
+   "admin_msg": 2684
   },
   {
    "pid": "1001024356",
@@ -5402,7 +5427,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2686,
+    "5728356568": 2687
+   },
+   "admin_msg": 2686
   },
   {
    "pid": "1001024357",
@@ -5425,7 +5455,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2688,
+    "5728356568": 2689
+   },
+   "admin_msg": 2688
   },
   {
    "pid": "1001024358",
@@ -5448,7 +5483,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2690,
+    "5728356568": 2691
+   },
+   "admin_msg": 2690
   },
   {
    "pid": "1001024359",
@@ -5471,7 +5511,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2692,
+    "5728356568": 2693
+   },
+   "admin_msg": 2692
   },
   {
    "pid": "1001024360",
@@ -5494,7 +5539,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2694,
+    "5728356568": 2695
+   },
+   "admin_msg": 2694
   },
   {
    "pid": "1001024361",
@@ -5517,7 +5567,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2696,
+    "5728356568": 2697
+   },
+   "admin_msg": 2696
   },
   {
    "pid": "1001024362",
@@ -5540,7 +5595,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2698,
+    "5728356568": 2699
+   },
+   "admin_msg": 2698
   },
   {
    "pid": "1001024363",
@@ -5563,7 +5623,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2700,
+    "5728356568": 2701
+   },
+   "admin_msg": 2700
   },
   {
    "pid": "1001024364",
@@ -5586,7 +5651,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2702,
+    "5728356568": 2703
+   },
+   "admin_msg": 2702
   },
   {
    "pid": "1001024365",
@@ -5609,7 +5679,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2704,
+    "5728356568": 2705
+   },
+   "admin_msg": 2704
   },
   {
    "pid": "1001024366",
@@ -5632,7 +5707,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2706,
+    "5728356568": 2707
+   },
+   "admin_msg": 2706
   },
   {
    "pid": "1001024367",
@@ -5655,7 +5735,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2708,
+    "5728356568": 2709
+   },
+   "admin_msg": 2708
   },
   {
    "pid": "1001024368",
@@ -5678,7 +5763,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2710,
+    "5728356568": 2711
+   },
+   "admin_msg": 2710
   },
   {
    "pid": "1001024369",
@@ -5701,7 +5791,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2712,
+    "5728356568": 2713
+   },
+   "admin_msg": 2712
   },
   {
    "pid": "1001024370",
@@ -5724,7 +5819,12 @@
    "expira": "2026-12-10T17:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T14:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2714,
+    "5728356568": 2715
+   },
+   "admin_msg": 2714
   },
   {
    "pid": "1001024371",
