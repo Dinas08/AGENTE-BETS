@@ -5998,7 +5998,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nBrighton x Monaco | 20h00\n\n✅ <b>Dica: Vitória Brighton</b>\n💰 Odd: <b>1.49</b>\n\n📊 Golos esperados: Brighton 1.7 – Monaco 0.8\n📊 Brighton: 2 vitórias nos últimos 6 jogos, xG 9.8 contra 8.2\n📊 Monaco: 2 vitórias nos últimos 6 jogos, xG 9.0 contra 6.6\n🚑 Brighton sem O&#x27;Riley, Ferguson, Mitoma, Dunk\n🚑 Monaco sem Brunner, Fati, Golovin\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-10T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6166,7 +6166,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nMilan x Sunderland | 20h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.58</b> (estimativa nas casas)\n\n📊 Golos esperados: Milan 1.5 – Sunderland 0.8\n📊 Milan: 5 vitórias nos últimos 6 jogos, xG 8.6 contra 7.2\n📊 Sunderland: 2 vitórias nos últimos 6 jogos, xG 6.9 contra 7.7\n🚑 Milan sem Rabiot, Gila, Loftus-Cheek, Saelemaekers\n🚑 Sunderland sem Xhaka, Ballard, Brobbey, Diarra\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-10T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6312,6 +6312,64 @@
     "5728356568": 2757
    },
    "admin_msg": 2756
+  },
+  {
+   "pid": "1019310887",
+   "origem": "tardia",
+   "data": "2026-12-10",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261210-UECL-brighton-monaco|1",
+    "match_id": "20261210-UECL-brighton-monaco",
+    "key": "1",
+    "texto": "Vitória Brighton",
+    "jogo": "Brighton x Monaco",
+    "prob": 0.5902,
+    "odd_casa": 1.49,
+    "data": "2026-12-10",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nBrighton x Monaco | 20h00\n\n✅ <b>Dica: Vitória Brighton</b>\n💰 Odd: <b>1.49</b>\n\n📊 Golos esperados: Brighton 1.7 – Monaco 0.8\n📊 Brighton: 2 vitórias nos últimos 6 jogos, xG 9.8 contra 8.2\n📊 Monaco: 2 vitórias nos últimos 6 jogos, xG 9.0 contra 6.6\n🚑 Brighton sem O&#x27;Riley, Ferguson, Mitoma, Dunk\n🚑 Monaco sem Brunner, Fati, Golovin\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-10T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-10T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2760,
+    "5728356568": 2761
+   },
+   "admin_msg": 2760
+  },
+  {
+   "pid": "1019310988",
+   "origem": "tardia",
+   "data": "2026-12-10",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261210-UEL-milan-sunderland|cantos_under_9.5",
+    "match_id": "20261210-UEL-milan-sunderland",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Milan x Sunderland",
+    "prob": 0.5793,
+    "odd_casa": null,
+    "data": "2026-12-10",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nMilan x Sunderland | 20h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.58</b> (estimativa nas casas)\n\n📊 Golos esperados: Milan 1.5 – Sunderland 0.8\n📊 Milan: 5 vitórias nos últimos 6 jogos, xG 8.6 contra 7.2\n📊 Sunderland: 2 vitórias nos últimos 6 jogos, xG 6.9 contra 7.7\n🚑 Milan sem Rabiot, Gila, Loftus-Cheek, Saelemaekers\n🚑 Sunderland sem Xhaka, Ballard, Brobbey, Diarra\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-10T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-10T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2762,
+    "5728356568": 2763
+   },
+   "admin_msg": 2762
   }
  ],
  "ultimo_resumo": 500,
