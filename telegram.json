@@ -2621,6 +2621,32 @@
    "resultado": true,
    "tipo": "tardia",
    "message_id": 491
+  },
+  {
+   "id": "20261210-UEL-sociedad-torreense|over_2.5",
+   "match_id": "20261210-UEL-sociedad-torreense",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Sociedad x Torreense",
+   "prob": 0.7654,
+   "odd_casa": null,
+   "data": "2026-12-10",
+   "resultado": null,
+   "extra": true,
+   "message_id": 501
+  },
+  {
+   "id": "20261210-UECL-sttruiden-ajax|btts_sim",
+   "match_id": "20261210-UECL-sttruiden-ajax",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "St Truiden x Ajax",
+   "prob": 0.5561,
+   "odd_casa": null,
+   "data": "2026-12-10",
+   "resultado": null,
+   "extra": true,
+   "message_id": 502
   }
  ],
  "multiplas": [
@@ -5135,7 +5161,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nMarseille x Celta | 17h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Marseille 1.5 – Celta 1.1\n📊 Marseille: 5 vitórias nos últimos 6 jogos, xG 10.9 contra 12.8\n📊 Celta: 0 vitórias nos últimos 6 jogos, xG 8.9 contra 11.0\n🚑 Marseille sem Cornelius, Palmieri\n🚑 Celta sem Aspas, Román, Núñez\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "admin_msgs": {
     "5575304800": 2676,
@@ -5270,7 +5296,7 @@
    },
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Leverkusen x Besiktas: Mais de 2.5 golos (@1.25)\n• Benfica x OFI Crete: Mais de 9.5 cantos (@1.39)\n• Marseille x Celta: Menos de 9.5 cantos (@1.45)\n\n💰 Odd total: <b>2.52</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "admin_msgs": {
     "5575304800": 2678,
@@ -5329,7 +5355,7 @@
    },
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Freiburg x Panathinaikos: Vitória Freiburg (@1.80)\n   <i>↳ golos esperados 1.7 – 0.9 · Freiburg 3V em 6</i>\n• Leverkusen x Besiktas: Vitória Leverkusen (@1.47)\n   <i>↳ golos esperados 2.9 – 1.2 · Leverkusen 4V em 6</i>\n• Benfica x OFI Crete: Ambas marcam (@1.42)\n   <i>↳ golos esperados 3.4 – 1.2</i>\n\n💰 Odd total: <b>3.76</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "admin_msgs": {
     "5575304800": 2680,
@@ -5384,7 +5410,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nTrabzonspor x Jablonec | 17h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.29</b> (estimativa nas casas)\n\n📊 Golos esperados: Trabzonspor 2.1 – Jablonec 1.1\n📊 Trabzonspor: 6 vitórias nos últimos 6 jogos, xG 11.8 contra 7.3\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5412,7 +5438,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nSK Brann x Sp Braga | 17h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.40</b> (estimativa nas casas)\n\n📊 Golos esperados: SK Brann 0.9 – Sp Braga 2.0\n📊 Sp Braga: 3 vitórias nos últimos 6 jogos, xG 10.5 contra 5.1\n🚑 Sp Braga sem Lagerbielke, Gómez\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5440,7 +5466,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nRiga FC x Atalanta | 17h45\n\n✅ <b>Dica: Vitória Atalanta</b>\n💰 Odd: <b>1.53</b>\n\n📊 Golos esperados: Riga FC 0.9 – Atalanta 2.4\n📊 Atalanta: 2 vitórias nos últimos 6 jogos, xG 12.0 contra 9.4\n🚑 Riga FC sem Pirić, Siqueira\n🚑 Atalanta sem Carnesecchi, Hien\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5468,7 +5494,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nLincoln Red Imps x FC Midtjylland | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.65</b> (estimativa nas casas)\n\n📊 Golos esperados: Lincoln Red Imps 1.6 – FC Midtjylland 1.2\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5496,7 +5522,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nKuPS Kuopio x CSKA Sofia | 17h45\n\n✅ <b>Dica: Vitória CSKA Sofia</b>\n💰 Odd: <b>1.83</b>\n\n📊 Golos esperados: KuPS Kuopio 1.0 – CSKA Sofia 1.6\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5524,7 +5550,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nIberia 1999 x Red Star Belgrade | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.72</b> (estimativa nas casas)\n\n📊 Golos esperados: Iberia 1999 1.0 – Red Star Belgrade 1.7\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5552,7 +5578,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nGetafe x Inter D&#x27;Escaldes | 17h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.56</b> (estimativa nas casas)\n\n📊 Golos esperados: Getafe 1.9 – Inter D&#x27;Escaldes 0.6\n📊 Getafe: 1 vitória nos últimos 6 jogos, xG 5.0 contra 11.4\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5580,7 +5606,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nF.C. København x FC Lugano | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.61</b> (estimativa nas casas)\n\n📊 Golos esperados: F.C. København 1.6 – FC Lugano 1.3\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5636,7 +5662,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nOmonia Nicosia x Celtic | 17h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.20</b> (estimativa nas casas)\n\n📊 Golos esperados: Omonia Nicosia 1.3 – Celtic 2.1\n📊 Celtic: 4 vitórias nos últimos 6 jogos, xG 15.6 contra 6.3\n🚑 Omonia Nicosia sem Šatka, Tănase\n🚑 Celtic sem Carter-Vickers\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5664,7 +5690,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nNK Celje x Olympiakos | 17h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.67</b>\n\n📊 Golos esperados: NK Celje 1.0 – Olympiakos 1.8\n📊 Olympiakos: 5 vitórias nos últimos 6 jogos, xG 12.5 contra 7.2\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5692,7 +5718,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nJagiellonia Bialystok x Crystal Palace | 17h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.57</b>\n\n📊 Golos esperados: Jagiellonia Bialystok 1.1 – Crystal Palace 1.8\n📊 Crystal Palace: 0 vitórias nos últimos 6 jogos, xG 7.4 contra 13.2\n🚑 Crystal Palace sem Sarr, Riad, Tomiyasu, Pino\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5720,7 +5746,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nHapoel Be&#x27;er x Juventus | 17h45\n\n✅ <b>Dica: Vitória Juventus</b>\n💰 Odd: <b>1.27</b>\n\n📊 Golos esperados: Hapoel Be&#x27;er 0.9 – Juventus 2.9\n📊 Juventus: 3 vitórias nos últimos 6 jogos, xG 8.3 contra 6.4\n🚑 Juventus sem Woltemade, Yildiz, Locatelli, Thuram\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5748,7 +5774,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nAZ Alkmaar x SK Sturm Graz | 17h45\n\n✅ <b>Dica: Vitória AZ Alkmaar</b>\n💰 Odd: <b>1.43</b>\n\n📊 Golos esperados: AZ Alkmaar 3.1 – SK Sturm Graz 1.1\n📊 AZ Alkmaar: 2 vitórias nos últimos 6 jogos, xG 12.0 contra 7.2\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5776,7 +5802,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nArarat-Armenia x Nijmegen | 17h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.24</b> (estimativa nas casas)\n\n📊 Golos esperados: Ararat-Armenia 1.3 – Nijmegen 2.9\n📊 Nijmegen: 2 vitórias nos últimos 6 jogos, xG 9.5 contra 8.8\n🚑 Nijmegen sem Nuytinck, Schuurs, Storm, Sandler\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5832,7 +5858,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nRennes x Dinamo Zagreb | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.55</b> (estimativa nas casas)\n\n📊 Golos esperados: Rennes 1.8 – Dinamo Zagreb 1.2\n📊 Rennes: 2 vitórias nos últimos 6 jogos, xG 11.0 contra 10.0\n🚑 Rennes sem Samba\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6196,7 +6222,7 @@
    },
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nSociedad x Torreense | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.23</b> (estimativa nas casas)\n\n📊 Golos esperados: Sociedad 3.1 – Torreense 1.0\n📊 Sociedad: 1 vitória nos últimos 6 jogos, xG 8.8 contra 12.7\n🚑 Sociedad sem Barrenetxea, Odriozola, Herrera, Martín\n🚑 Torreense sem Baradji, Jatta\n⚠️ Dados limitados: uma das equipas tem pouco histórico nas ligas que seguimos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-10T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6224,7 +6250,7 @@
    },
    "texto": "🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nSt Truiden x Ajax | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.68</b> (estimativa nas casas)\n\n📊 Golos esperados: St Truiden 1.1 – Ajax 1.6\n📊 St Truiden: 1 vitória nos últimos 6 jogos, xG 12.8 contra 8.4\n📊 Ajax: 4 vitórias nos últimos 6 jogos, xG 7.2 contra 7.2\n🚑 St Truiden sem Soelle, Ishiwatari\n🚑 Ajax sem Stegen, Dolberg, Wijndal, Henrique\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-10T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6252,7 +6278,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🟢 <b>LIGA CONFERÊNCIA – QUINTA 10/12</b>\nFreiburg x Panathinaikos | 17h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.50</b> (estimativa nas casas)\n\n📊 Golos esperados: Freiburg 1.7 – Panathinaikos 0.9\n📊 Freiburg: 3 vitórias nos últimos 6 jogos, xG 9.6 contra 8.9\n📊 Panathinaikos: 6 vitórias nos últimos 6 jogos, xG 11.5 contra 3.5\n🚑 Freiburg sem Scherhant\n🚑 Panathinaikos sem Drongelen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "admin_msgs": {
     "5575304800": 2754,
@@ -6279,7 +6305,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nAnderlecht x Hoffenheim | 17h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.57</b> (estimativa nas casas)\n\n📊 Golos esperados: Anderlecht 1.6 – Hoffenheim 1.3\n📊 Anderlecht: 4 vitórias nos últimos 6 jogos, xG 9.9 contra 5.8\n📊 Hoffenheim: 2 vitórias nos últimos 6 jogos, xG 11.2 contra 10.8\n🚑 Anderlecht sem Camara, Hey\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T17:45:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-10T14:45:00",
    "admin_msgs": {
     "5575304800": 2756,
@@ -6289,6 +6315,6 @@
   }
  ],
  "ultimo_resumo": 500,
- "offset_admin": 820374010,
+ "offset_admin": 820374018,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
