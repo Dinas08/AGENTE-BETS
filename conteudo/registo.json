@@ -350,6 +350,17 @@
    "duracao": 62.4,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261210_benfica_oficrete": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-10T23:33",
+   "tipo": "jogo",
+   "tema": "Benfica 6-1 OFI Crete: de 0-4 em Plzen a seis golos na Luz",
+   "match_id": "20261210-UEL-benfica-oficrete",
+   "hora": "12:30",
+   "duracao": 59.3,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
