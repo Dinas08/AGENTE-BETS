@@ -6383,7 +6383,7 @@
    },
    "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nSociedad 3-2 Torreense",
    "expira": "2026-12-11T22:01:19.895083",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2766,
     "5728356568": 2767
@@ -6402,7 +6402,7 @@
    },
    "texto": "❌ RED: Ambas marcam\nSt Truiden 2-0 Ajax",
    "expira": "2026-12-11T22:01:20.894005",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2768,
     "5728356568": 2769
@@ -6411,6 +6411,6 @@
   }
  ],
  "ultimo_resumo": 500,
- "offset_admin": 820374018,
+ "offset_admin": 820374020,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
