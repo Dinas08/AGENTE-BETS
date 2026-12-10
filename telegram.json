@@ -5162,7 +5162,12 @@
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nLeverkusen x Besiktas | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.25</b> (estimativa nas casas)\n\n📊 Golos esperados: Leverkusen 2.9 – Besiktas 1.2\n📊 Leverkusen: 4 vitórias nos últimos 6 jogos, xG 16.1 contra 10.3\n📊 Besiktas: 4 vitórias nos últimos 6 jogos, xG 13.8 contra 4.6\n🚑 Leverkusen sem Andrich, Terrier\n🚑 Besiktas sem Vlahović, Murillo, Agbadou\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-10T17:00:00"
+   "enviar_a": "2026-12-10T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2718,
+    "5728356568": 2719
+   },
+   "admin_msg": 2718
   },
   {
    "pid": "1001024349",
@@ -5183,7 +5188,12 @@
    "texto": "🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nBenfica x OFI Crete | 20h00\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.39</b> (estimativa nas casas)\n\n📊 Golos esperados: Benfica 3.4 – OFI Crete 1.2\n📊 Benfica: 6 vitórias nos últimos 6 jogos, xG 12.4 contra 5.1\n📊 OFI Crete: 4 vitórias nos últimos 6 jogos, xG 8.9 contra 6.5\n🚑 Benfica sem Lenglet, Prestianni, Barrenechea\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-10T17:00:00"
+   "enviar_a": "2026-12-10T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2720,
+    "5728356568": 2721
+   },
+   "admin_msg": 2720
   },
   {
    "pid": "1001024350",
@@ -5205,7 +5215,12 @@
    "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🟠 <b>LIGA EUROPA – QUINTA 10/12</b>\nLyon x St. Gilloise | 20h00\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.95</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Lyon 1.1 – St. Gilloise 1.2\n📊 Lyon: 3 vitórias nos últimos 6 jogos, xG 7.2 contra 8.2\n📊 St. Gilloise: 5 vitórias nos últimos 6 jogos, xG 9.0 contra 5.0\n🚑 Lyon sem Openda, Duranville\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-10T17:00:00"
+   "enviar_a": "2026-12-10T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2722,
+    "5728356568": 2723
+   },
+   "admin_msg": 2722
   },
   {
    "pid": "1001024351",
@@ -5847,7 +5862,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2724,
+    "5728356568": 2725
+   },
+   "admin_msg": 2724
   },
   {
    "pid": "1001024372",
@@ -5870,7 +5890,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2726,
+    "5728356568": 2727
+   },
+   "admin_msg": 2726
   },
   {
    "pid": "1001024373",
@@ -5893,7 +5918,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2728,
+    "5728356568": 2729
+   },
+   "admin_msg": 2728
   },
   {
    "pid": "1001024374",
@@ -5916,7 +5946,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2730,
+    "5728356568": 2731
+   },
+   "admin_msg": 2730
   },
   {
    "pid": "1001024375",
@@ -5939,7 +5974,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2732,
+    "5728356568": 2733
+   },
+   "admin_msg": 2732
   },
   {
    "pid": "1001024376",
@@ -5962,7 +6002,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2734,
+    "5728356568": 2735
+   },
+   "admin_msg": 2734
   },
   {
    "pid": "1001024377",
@@ -5985,7 +6030,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2736,
+    "5728356568": 2737
+   },
+   "admin_msg": 2736
   },
   {
    "pid": "1001024378",
@@ -6008,7 +6058,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2738,
+    "5728356568": 2739
+   },
+   "admin_msg": 2738
   },
   {
    "pid": "1001024379",
@@ -6031,7 +6086,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2740,
+    "5728356568": 2741
+   },
+   "admin_msg": 2740
   },
   {
    "pid": "1001024380",
@@ -6054,7 +6114,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2742,
+    "5728356568": 2743
+   },
+   "admin_msg": 2742
   },
   {
    "pid": "1001024381",
@@ -6077,7 +6142,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2744,
+    "5728356568": 2745
+   },
+   "admin_msg": 2744
   },
   {
    "pid": "1001024382",
@@ -6100,7 +6170,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2746,
+    "5728356568": 2747
+   },
+   "admin_msg": 2746
   },
   {
    "pid": "1001024383",
@@ -6123,7 +6198,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2748,
+    "5728356568": 2749
+   },
+   "admin_msg": 2748
   },
   {
    "pid": "1001024384",
@@ -6146,7 +6226,12 @@
    "expira": "2026-12-10T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-10T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2750,
+    "5728356568": 2751
+   },
+   "admin_msg": 2750
   }
  ],
  "ultimo_resumo": 500,
