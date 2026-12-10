@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 10/12/2026 17:28. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 10/12/2026 19:49. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 13 Green · 13 Red → **50%** de acerto (o modelo esperava 67%).
 - **Últimos 30 dias:** 93 Green · 57 Red → **62%** de acerto (o modelo esperava 65%).
@@ -64,7 +64,7 @@ _Atualizado automaticamente a 10/12/2026 17:28. Só dicas publicadas e já decid
 | 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 9 apostas extra que ficaram por publicar, 5 teriam dado Green (**56%**), contra 64% das publicadas.
+Das 24 apostas extra que ficaram por publicar, 17 teriam dado Green (**71%**), contra 64% das publicadas.
 
 ## Últimos Reds
 - 09/12 · Stuttgart x Lille **0-1** · Ambas marcam (59%, Ambas marcam)
