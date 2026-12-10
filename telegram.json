@@ -3852,350 +3852,12 @@
   "2026-12-02",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ],
  "offset": 892007170,
  "ignorados": [],
  "pendentes": [
-  {
-   "pid": "06000415115",
-   "origem": "resumo",
-   "data": "2026-12-06",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": null,
-    "resumo": true,
-    "animacao": false
-   },
-   "texto": "📊 <b>RESUMO DE 05/12</b>\n\n🟢 6 Green · 🔴 5 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-07T00:04:15.867962",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 2266,
-    "5728356568": 2267
-   },
-   "admin_msg": 2266
-  },
-  {
-   "pid": "0616310481",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-I1-juventus-udinese|1",
-    "match_id": "20261206-I1-juventus-udinese",
-    "key": "1",
-    "texto": "Vitória Juventus",
-    "jogo": "Juventus x Udinese",
-    "prob": 0.63,
-    "odd_casa": 1.42,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia"
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – DOMINGO 06/12</b>\nJuventus x Udinese | 17h00\n\n✅ <b>Dica: Vitória Juventus</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Juventus 1.9 – Udinese 0.8\n📊 Juventus: 3 vitórias nos últimos 6 jogos, xG 8.2 contra 6.7\n📊 Udinese: 1 vitória nos últimos 6 jogos, xG 7.4 contra 11.3\n🚑 Juventus sem Yildiz, Locatelli, Thuram, Muani\n🚑 Udinese sem Bertola, Gueye, Davis\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T17:00:00",
-   "estado": "publicada",
-   "enviar_a": "2026-12-06T14:00:00",
-   "admin_msgs": {
-    "5575304800": 2294,
-    "5728356568": 2295
-   },
-   "admin_msg": 2294
-  },
-  {
-   "pid": "0617010982",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-SP1-getafe-valencia|under_2.5",
-    "match_id": "20261206-SP1-getafe-valencia",
-    "key": "under_2.5",
-    "texto": "Menos de 2.5 golos",
-    "jogo": "Getafe x Valencia",
-    "prob": 0.6684,
-    "odd_casa": 1.44,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia"
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – DOMINGO 06/12</b>\nGetafe x Valencia | 17h30\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.44</b>\n\n📊 Golos esperados: Getafe 0.9 – Valencia 0.9\n📊 Getafe: 1 vitória nos últimos 6 jogos, xG 4.4 contra 11.5\n📊 Valencia: 2 vitórias nos últimos 6 jogos, xG 4.9 contra 7.4\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T17:30:00",
-   "estado": "publicada",
-   "enviar_a": "2026-12-06T14:30:00",
-   "admin_msgs": {
-    "5575304800": 2296,
-    "5728356568": 2297
-   },
-   "admin_msg": 2296
-  },
-  {
-   "pid": "0617310983",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-P1-estoril-guimaraes|btts_sim",
-    "match_id": "20261206-P1-estoril-guimaraes",
-    "key": "btts_sim",
-    "texto": "Ambas marcam",
-    "jogo": "Estoril x Guimaraes",
-    "prob": 0.5792,
-    "odd_casa": null,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – DOMINGO 06/12</b>\nEstoril x Guimaraes | 18h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.61</b> (estimativa nas casas)\n\n📊 Golos esperados: Estoril 1.3 – Guimaraes 1.5\n📊 Estoril: 0 vitórias nos últimos 6 jogos, xG 6.9 contra 11.2\n📊 Guimaraes: 1 vitória nos últimos 6 jogos, xG 5.3 contra 7.1\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T18:00:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-06T15:00:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2298,
-    "5728356568": 2299
-   },
-   "admin_msg": 2298
-  },
-  {
-   "pid": "0618510084",
-   "origem": "resultado",
-   "data": "2026-12-06",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": 466,
-    "resumo": false,
-    "animacao": false
-   },
-   "texto": "✅ <b>GREEN</b>: Vitória Juventus\nJuventus 4-0 Udinese",
-   "expira": "2026-12-07T18:51:00.851348",
-   "estado": "expirada",
-   "admin_msgs": {
-    "5575304800": 2300,
-    "5728356568": 2301
-   },
-   "admin_msg": 2300
-  },
-  {
-   "pid": "0619105485",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-I1-milan-parma|1",
-    "match_id": "20261206-I1-milan-parma",
-    "key": "1",
-    "texto": "Vitória Milan",
-    "jogo": "Milan x Parma",
-    "prob": 0.8072,
-    "odd_casa": 1.21,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – DOMINGO 06/12</b>\nMilan x Parma | 19h45\n\n✅ <b>Dica: Vitória Milan</b>\n💰 Odd: <b>1.21</b>\n\n📊 Golos esperados: Milan 2.7 – Parma 0.7\n📊 Milan: 5 vitórias nos últimos 6 jogos, xG 10.7 contra 7.1\n📊 Parma: 1 vitória nos últimos 6 jogos, xG 6.4 contra 14.4\n🚑 Milan sem Gabbia, Saelemaekers, Loftus-Cheek, Modric\n🚑 Parma sem Britschgi\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T19:45:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-06T16:45:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2302,
-    "5728356568": 2303
-   },
-   "admin_msg": 2302
-  },
-  {
-   "pid": "0619105486",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-F1-marseille-nice|btts_sim",
-    "match_id": "20261206-F1-marseille-nice",
-    "key": "btts_sim",
-    "texto": "Ambas marcam",
-    "jogo": "Marseille x Nice",
-    "prob": 0.6323,
-    "odd_casa": null,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – DOMINGO 06/12</b>\nMarseille x Nice | 19h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.48</b> (estimativa nas casas)\n\n📊 Golos esperados: Marseille 1.8 – Nice 1.4\n📊 Marseille: 5 vitórias nos últimos 6 jogos, xG 11.7 contra 14.2\n📊 Nice: 4 vitórias nos últimos 6 jogos, xG 11.2 contra 10.3\n🚑 Marseille sem Cornelius, Emerson\n🚑 Nice sem Abergel, Mendy, Diop, Bombito\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T19:45:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-06T16:45:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2304,
-    "5728356568": 2305
-   },
-   "admin_msg": 2304
-  },
-  {
-   "pid": "0619310787",
-   "origem": "resultado",
-   "data": "2026-12-06",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": 467,
-    "resumo": false,
-    "animacao": false
-   },
-   "texto": "❌ RED: Menos de 2.5 golos\nGetafe 0-3 Valencia",
-   "expira": "2026-12-07T19:31:07.963116",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 2308,
-    "5728356568": 2309
-   },
-   "admin_msg": 2308
-  },
-  {
-   "pid": "0619310988",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-SP1-athmadrid-betis|1",
-    "match_id": "20261206-SP1-athmadrid-betis",
-    "key": "1",
-    "texto": "Vitória Ath Madrid",
-    "jogo": "Ath Madrid x Betis",
-    "prob": 0.5844,
-    "odd_casa": 1.6,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – DOMINGO 06/12</b>\nAth Madrid x Betis | 20h00\n\n✅ <b>Dica: Vitória Ath Madrid</b>\n💰 Odd: <b>1.60</b>\n\n📊 Golos esperados: Ath Madrid 1.8 – Betis 0.9\n📊 Ath Madrid: 4 vitórias nos últimos 6 jogos, xG 10.8 contra 8.6\n📊 Betis: 2 vitórias nos últimos 6 jogos, xG 7.3 contra 9.2\n🚑 Ath Madrid sem Lookman, Sørloth\n🚑 Betis sem Celso, Firpo\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T20:00:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-06T17:00:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2310,
-    "5728356568": 2311
-   },
-   "admin_msg": 2310
-  },
-  {
-   "pid": "0620010789",
-   "origem": "tardia",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-P1-famalicao-academicoviseu|cantos_over_9.5",
-    "match_id": "20261206-P1-famalicao-academicoviseu",
-    "key": "cantos_over_9.5",
-    "texto": "Mais de 9.5 cantos",
-    "jogo": "Famalicao x Academico Viseu",
-    "prob": 0.538,
-    "odd_casa": null,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – DOMINGO 06/12</b>\nFamalicao x Academico Viseu | 20h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.71</b> (estimativa nas casas)\n\n📊 Golos esperados: Famalicao 1.4 – Academico Viseu 1.0\n📊 Famalicao: 3 vitórias nos últimos 6 jogos, xG 5.3 contra 10.0\n📊 Academico Viseu: 4 vitórias nos últimos 6 jogos, xG 7.8 contra 8.5\n🚑 Academico Viseu sem Correia\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T20:30:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-06T17:30:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2312,
-    "5728356568": 2313
-   },
-   "admin_msg": 2312
-  },
-  {
-   "pid": "0621011190",
-   "origem": "madrugada",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-ARG-riverplate-independiente|1",
-    "match_id": "20261206-ARG-riverplate-independiente",
-    "key": "1",
-    "texto": "Vitória River Plate",
-    "jogo": "River Plate x Independiente",
-    "prob": 0.6285,
-    "odd_casa": 1.46,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "madrugada"
-   },
-   "texto": "🌎 <b>AMÉRICAS</b>\n\n🇦🇷 <b>LIGA ARGENTINA – DOMINGO 06/12</b>\nRiver Plate x Independiente | 22h00\n\n✅ <b>Dica: Vitória River Plate</b>\n💰 Odd: <b>1.46</b>\n\n📊 Golos esperados: River Plate 1.8 – Independiente 0.8\n📊 River Plate: 5 vitórias nos últimos 6 jogos\n📊 Independiente: 2 vitórias nos últimos 6 jogos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T22:00:00",
-   "estado": "descartada",
-   "enviar_a": "2026-12-06T19:00:00",
-   "admin_msgs": {
-    "5575304800": 2314,
-    "5728356568": 2315
-   },
-   "admin_msg": 2314
-  },
-  {
-   "pid": "0621011191",
-   "origem": "madrugada",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261206-USA-vancouverwhitecaps-sanjoseearthquakes|1",
-    "match_id": "20261206-USA-vancouverwhitecaps-sanjoseearthquakes",
-    "key": "1",
-    "texto": "Vitória Vancouver Whitecaps",
-    "jogo": "Vancouver Whitecaps x San Jose Earthquakes",
-    "prob": 0.695,
-    "odd_casa": 1.37,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "madrugada"
-   },
-   "texto": "🌎 <b>AMÉRICAS</b>\n\n🇺🇸 <b>MLS – DOMINGO 06/12</b>\nVancouver Whitecaps x San Jose Earthquakes | 23h30\n\n✅ <b>Dica: Vitória Vancouver Whitecaps</b>\n💰 Odd: <b>1.37</b>\n\n📊 Golos esperados: Vancouver Whitecaps 2.5 – San Jose Earthquakes 1.1\n📊 Vancouver Whitecaps: 5 vitórias nos últimos 6 jogos\n📊 San Jose Earthquakes: 3 vitórias nos últimos 6 jogos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-06T23:30:00",
-   "estado": "publicada",
-   "enviar_a": "2026-12-06T20:30:00",
-   "admin_msgs": {
-    "5575304800": 2316,
-    "5728356568": 2317
-   },
-   "admin_msg": 2316
-  },
-  {
-   "pid": "0621011192",
-   "origem": "madrugada",
-   "data": "2026-12-06",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261207-ARG-rosariocentral-bocajuniors|under_2.5",
-    "match_id": "20261207-ARG-rosariocentral-bocajuniors",
-    "key": "under_2.5",
-    "texto": "Menos de 2.5 golos",
-    "jogo": "Rosario Central x Boca Juniors",
-    "prob": 0.5806,
-    "odd_casa": null,
-    "data": "2026-12-06",
-    "resultado": null,
-    "tipo": "madrugada",
-    "extra": true
-   },
-   "texto": "🌎 <b>AMÉRICAS</b>\n\n🇦🇷 <b>LIGA ARGENTINA – SEGUNDA 07/12</b>\nRosario Central x Boca Juniors | 01h00\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.62</b> (estimativa nas casas)\n\n📊 Golos esperados: Rosario Central 1.0 – Boca Juniors 1.2\n📊 Rosario Central: 5 vitórias nos últimos 6 jogos\n📊 Boca Juniors: 5 vitórias nos últimos 6 jogos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-07T01:00:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-06T22:00:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2320,
-    "5728356568": 2321
-   },
-   "admin_msg": 2320
-  },
   {
    "pid": "0701405089",
    "origem": "resultado",
@@ -5435,9 +5097,28 @@
     "5728356568": 2590
    },
    "admin_msg": 2589
+  },
+  {
+   "pid": "1000012159",
+   "origem": "resumo",
+   "data": "2026-12-10",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": null,
+    "resumo": true,
+    "animacao": false
+   },
+   "texto": "📊 <b>RESUMO DE 09/12</b>\n\n🟢 4 Green · 🔴 4 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T00:01:21.438758",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2609,
+    "5728356568": 2610
+   },
+   "admin_msg": 2609
   }
  ],
- "ultimo_resumo": 483,
- "offset_admin": 820374009,
+ "ultimo_resumo": 500,
+ "offset_admin": 820374010,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
