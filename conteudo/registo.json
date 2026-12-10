@@ -339,6 +339,17 @@
    "duracao": 56.9,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261210_arsenal_realmadrid": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-10T10:41",
+   "tipo": "jogo",
+   "tema": "Arsenal 2-4 Real Madrid: 0-2 aos 4 minutos, 2-4 ao intervalo e nenhum golo na 2.ª parte",
+   "match_id": "20261209-UCL-arsenal-realmadrid",
+   "hora": "12:30",
+   "duracao": 62.4,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
