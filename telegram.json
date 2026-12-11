@@ -2672,6 +2672,18 @@
    "resultado": null,
    "tipo": "odd_alta",
    "message_id": 507
+  },
+  {
+   "id": "20261211-SP1-elche-sevilla|X2",
+   "match_id": "20261211-SP1-elche-sevilla",
+   "key": "X2",
+   "texto": "Sevilla ou empate",
+   "jogo": "Elche x Sevilla",
+   "prob": 0.7948,
+   "odd_casa": null,
+   "data": "2026-12-11",
+   "resultado": null,
+   "message_id": 508
   }
  ],
  "multiplas": [
@@ -6317,20 +6329,25 @@
    "data": "2026-12-11",
    "lista": "dicas",
    "registo": {
-    "id": "20261211-SP1-elche-sevilla|cantos_under_9.5",
+    "id": "20261211-SP1-elche-sevilla|X2",
     "match_id": "20261211-SP1-elche-sevilla",
-    "key": "cantos_under_9.5",
-    "texto": "Menos de 9.5 cantos",
+    "key": "X2",
+    "texto": "Sevilla ou empate",
     "jogo": "Elche x Sevilla",
-    "prob": 0.6336,
+    "prob": 0.7948,
     "odd_casa": null,
     "data": "2026-12-11",
     "resultado": null
    },
-   "texto": "🇪🇸 <b>LALIGA – SEXTA 11/12</b>\nElche x Sevilla | 20h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Elche 1.1 – Sevilla 1.8\n📊 Elche: 1 vitória nos últimos 6 jogos, xG 7.1 contra 8.9\n📊 Sevilla: 3 vitórias nos últimos 6 jogos, xG 9.4 contra 5.2\n🚑 Elche sem Buonanotte, Sánchez\n🚑 Sevilla sem Guridi, Carmona, Marcão\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "texto": "🇪🇸 <b>LALIGA – SEXTA 11/12</b>\nElche x Sevilla | 20h00\n\n✅ <b>Dica: Sevilla ou empate</b>\n💰 Odd: <b>1.19</b> (estimativa nas casas)\n\n📊 Golos esperados: Elche 1.1 – Sevilla 1.8\n📊 Elche: 1 vitória nos últimos 6 jogos, xG 7.1 contra 8.9\n📊 Sevilla: 3 vitórias nos últimos 6 jogos, xG 9.4 contra 5.2\n🚑 Elche sem Buonanotte, Sánchez\n🚑 Sevilla sem Guridi, Carmona, Marcão\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-11T20:00:00",
-   "estado": "pendente",
-   "enviar_a": "2026-12-11T17:00:00"
+   "estado": "publicada",
+   "enviar_a": "2026-12-11T17:00:00",
+   "admin_msgs": {
+    "5575304800": 2823,
+    "5728356568": 2824
+   },
+   "admin_msg": 2823
   },
   {
    "pid": "1103504087",
@@ -6458,6 +6475,12 @@
   }
  ],
  "ultimo_resumo": 505,
- "offset_admin": 820374025,
- "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
+ "offset_admin": 820374029,
+ "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ",
+ "troca": {
+  "pid": "1103504086",
+  "i": -1,
+  "msg": 2828,
+  "chat": "5728356568"
+ }
 }
