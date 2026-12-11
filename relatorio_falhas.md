@@ -1,10 +1,10 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 11/12/2026 21:40. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 11/12/2026 21:50. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 14 Green · 15 Red → **48%** de acerto (o modelo esperava 66%).
-- **Últimos 30 dias:** 94 Green · 59 Red → **61%** de acerto (o modelo esperava 65%).
-- **Desde o início:** 130 Green · 75 Red → **63%** de acerto (o modelo esperava 65%).
+- **Últimos 7 dias:** 15 Green · 15 Red → **50%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 95 Green · 59 Red → **62%** de acerto (o modelo esperava 65%).
+- **Desde o início:** 131 Green · 75 Red → **64%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 29.
 
 ## Alertas
@@ -23,7 +23,7 @@ _Atualizado automaticamente a 11/12/2026 21:40. Só dicas publicadas e já decid
 | Ambas marcam | 47 | 57% | 60% | ✅ bem |
 | Cantos | 8 | 50% | 63% | ⬇️ confiança a mais |
 | Combinadas | 6 | 33% | 55% | ⏳ poucos dados |
-| Dupla hipótese | 4 | 75% | 70% | ⏳ poucos dados |
+| Dupla hipótese | 5 | 80% | 71% | ⏳ poucos dados |
 | Cartões | 2 | 100% | 67% | ⏳ poucos dados |
 
 ## Por liga
@@ -32,7 +32,7 @@ _Atualizado automaticamente a 11/12/2026 21:40. Só dicas publicadas e já decid
 | Liga das Nações | 38 | 71% | 64% | ✅ bem |
 | Liga dos Campeões | 30 | 60% | 67% | ✅ bem |
 | Premier League | 22 | 64% | 62% | ✅ bem |
-| Serie A | 19 | 74% | 65% | ⬆️ confiança a menos |
+| Serie A | 20 | 75% | 65% | ⬆️ confiança a menos |
 | Liga Europa | 14 | 43% | 65% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
 | Bundesliga | 13 | 54% | 65% | ⬇️ confiança a mais |
@@ -52,20 +52,20 @@ _Atualizado automaticamente a 11/12/2026 21:40. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 87 | 57% | 60% | ✅ bem |
-| 65-75% | 74 | 70% | 70% | ✅ bem |
+| 65-75% | 75 | 71% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 22 | 86% | 78% | ⬆️ confiança a menos |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 154 | 64% | 65% | ✅ bem |
+| ☀️ Manhã | 155 | 65% | 65% | ✅ bem |
 | 🌎 Américas | 20 | 65% | 62% | ✅ bem |
 | 🌙 Tardia | 17 | 76% | 65% | ⬆️ confiança a menos |
 | 💎 Odd alta | 14 | 36% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 39 apostas extra que ficaram por publicar, 27 teriam dado Green (**69%**), contra 63% das publicadas.
+Das 39 apostas extra que ficaram por publicar, 27 teriam dado Green (**69%**), contra 64% das publicadas.
 
 ## Últimos Reds
 - 11/12 · Hamburg x Schalke 04 **1-3** · Vitória Hamburg (56%, Resultado 1X2)

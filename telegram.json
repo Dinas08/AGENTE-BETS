@@ -2657,7 +2657,7 @@
    "prob": 0.7426,
    "odd_casa": null,
    "data": "2026-12-11",
-   "resultado": null,
+   "resultado": true,
    "message_id": 506
   },
   {
@@ -6563,9 +6563,28 @@
     "5728356568": 2839
    },
    "admin_msg": 2838
+  },
+  {
+   "pid": "1121504594",
+   "origem": "resultado",
+   "data": "2026-12-11",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 506,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Frosinone ou empate\nUdinese 2-3 Frosinone",
+   "expira": "2026-12-12T21:50:45.707917",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2840,
+    "5728356568": 2841
+   },
+   "admin_msg": 2840
   }
  ],
  "ultimo_resumo": 505,
- "offset_admin": 820374034,
+ "offset_admin": 820374035,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
