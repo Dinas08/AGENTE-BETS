@@ -6259,6 +6259,157 @@
     "5728356568": 2789
    },
    "admin_msg": 2788
+  },
+  {
+   "pid": "1103504085",
+   "origem": "dicas",
+   "data": "2026-12-11",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261211-I1-udinese-frosinone|cantos_over_9.5",
+    "match_id": "20261211-I1-udinese-frosinone",
+    "key": "cantos_over_9.5",
+    "texto": "Mais de 9.5 cantos",
+    "jogo": "Udinese x Frosinone",
+    "prob": 0.6759,
+    "odd_casa": null,
+    "data": "2026-12-11",
+    "resultado": null
+   },
+   "texto": "🇮🇹 <b>SERIE A – SEXTA 11/12</b>\nUdinese x Frosinone | 19h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.36</b> (estimativa nas casas)\n\n📊 Golos esperados: Udinese 1.4 – Frosinone 2.1\n📊 Udinese: 1 vitória nos últimos 6 jogos, xG 7.4 contra 8.9\n📊 Frosinone: 3 vitórias nos últimos 6 jogos, xG 12.4 contra 8.9\n🚑 Udinese sem Davis, Zanoli, Ebosse\n🚑 Frosinone sem Birligea, Kvernadze\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T16:45:00"
+  },
+  {
+   "pid": "1103504086",
+   "origem": "dicas",
+   "data": "2026-12-11",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261211-SP1-elche-sevilla|cantos_under_9.5",
+    "match_id": "20261211-SP1-elche-sevilla",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Elche x Sevilla",
+    "prob": 0.6336,
+    "odd_casa": null,
+    "data": "2026-12-11",
+    "resultado": null
+   },
+   "texto": "🇪🇸 <b>LALIGA – SEXTA 11/12</b>\nElche x Sevilla | 20h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.45</b> (estimativa nas casas)\n\n📊 Golos esperados: Elche 1.1 – Sevilla 1.8\n📊 Elche: 1 vitória nos últimos 6 jogos, xG 7.1 contra 8.9\n📊 Sevilla: 3 vitórias nos últimos 6 jogos, xG 9.4 contra 5.2\n🚑 Elche sem Buonanotte, Sánchez\n🚑 Sevilla sem Guridi, Carmona, Marcão\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T17:00:00"
+  },
+  {
+   "pid": "1103504087",
+   "origem": "dicas",
+   "data": "2026-12-11",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261211-D1-hamburg-schalke04|1",
+    "match_id": "20261211-D1-hamburg-schalke04",
+    "key": "1",
+    "texto": "Vitória Hamburg",
+    "jogo": "Hamburg x Schalke 04",
+    "prob": 0.5614,
+    "odd_casa": 2.25,
+    "data": "2026-12-11",
+    "resultado": null,
+    "tipo": "odd_alta"
+   },
+   "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇩🇪 <b>BUNDESLIGA – SEXTA 11/12</b>\nHamburg x Schalke 04 | 19h30\n\n✅ <b>Dica: Vitória Hamburg</b>\n💰 Odd: <b>2.25</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Hamburg 1.8 – Schalke 04 1.0\n📊 Hamburg: 2 vitórias nos últimos 6 jogos, xG 9.4 contra 9.8\n📊 Schalke 04: 0 vitórias nos últimos 6 jogos, xG 8.2 contra 16.4\n🚑 Hamburg sem Omari, Remberg, Muheim\n🚑 Schalke 04 sem Wober, Schallenberg, Ebimbe\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T16:30:00"
+  },
+  {
+   "pid": "1103504088",
+   "origem": "dicas",
+   "data": "2026-12-11",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-11",
+    "tipo": "segura",
+    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+    "partes": [
+     "20261211-I1-udinese-frosinone|cantos_over_9.5",
+     "20261211-SP1-elche-sevilla|cantos_under_9.5"
+    ],
+    "pernas": [
+     {
+      "id": "20261211-I1-udinese-frosinone|cantos_over_9.5",
+      "match_id": "20261211-I1-udinese-frosinone",
+      "key": "cantos_over_9.5",
+      "prob": 0.6759,
+      "odd_casa": null,
+      "jogo": "Udinese x Frosinone",
+      "texto": "Mais de 9.5 cantos"
+     },
+     {
+      "id": "20261211-SP1-elche-sevilla|cantos_under_9.5",
+      "match_id": "20261211-SP1-elche-sevilla",
+      "key": "cantos_under_9.5",
+      "prob": 0.6336,
+      "odd_casa": null,
+      "jogo": "Elche x Sevilla",
+      "texto": "Menos de 9.5 cantos"
+     }
+    ],
+    "prob": 0.4283,
+    "resultado": null
+   },
+   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Udinese x Frosinone: Mais de 9.5 cantos (@1.36)\n• Elche x Sevilla: Menos de 9.5 cantos (@1.45)\n\n💰 Odd total: <b>1.97</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T16:45:00"
+  },
+  {
+   "pid": "1103504089",
+   "origem": "dicas",
+   "data": "2026-12-11",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261211-F1-auxerre-toulouse|btts_sim",
+    "match_id": "20261211-F1-auxerre-toulouse",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Auxerre x Toulouse",
+    "prob": 0.5528,
+    "odd_casa": null,
+    "data": "2026-12-11",
+    "resultado": null,
+    "extra": true
+   },
+   "texto": "🇫🇷 <b>LIGUE 1 – SEXTA 11/12</b>\nAuxerre x Toulouse | 19h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Auxerre 1.1 – Toulouse 1.7\n📊 Auxerre: 0 vitórias nos últimos 6 jogos, xG 5.1 contra 14.0\n📊 Toulouse: 2 vitórias nos últimos 6 jogos, xG 7.7 contra 8.1\n🚑 Auxerre sem Tuanzebe, Faivre, Namaso\n🚑 Toulouse sem Nicolaisen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T16:45:00",
+   "extra": true
+  },
+  {
+   "pid": "1103504090",
+   "origem": "dicas",
+   "data": "2026-12-11",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261211-P1-academicoviseu-arouca|cantos_under_9.5",
+    "match_id": "20261211-P1-academicoviseu-arouca",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Academico Viseu x Arouca",
+    "prob": 0.5596,
+    "odd_casa": null,
+    "data": "2026-12-11",
+    "resultado": null,
+    "extra": true
+   },
+   "texto": "🇵🇹 <b>LIGA PORTUGAL – SEXTA 11/12</b>\nAcademico Viseu x Arouca | 20h15\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.64</b> (estimativa nas casas)\n\n📊 Golos esperados: Academico Viseu 1.2 – Arouca 1.2\n📊 Academico Viseu: 3 vitórias nos últimos 6 jogos, xG 6.5 contra 10.1\n📊 Arouca: 3 vitórias nos últimos 6 jogos, xG 7.0 contra 5.5\n🚑 Arouca sem Puche, Galovic, Santos\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T17:15:00",
+   "extra": true
   }
  ],
  "ultimo_resumo": 500,
