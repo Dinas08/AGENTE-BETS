@@ -2669,7 +2669,7 @@
    "prob": 0.5614,
    "odd_casa": 2.25,
    "data": "2026-12-11",
-   "resultado": null,
+   "resultado": false,
    "tipo": "odd_alta",
    "message_id": 507
   },
@@ -6544,9 +6544,28 @@
     "5728356568": 2834
    },
    "admin_msg": 2833
+  },
+  {
+   "pid": "1121305893",
+   "origem": "resultado",
+   "data": "2026-12-11",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 507,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Vitória Hamburg\nHamburg 1-3 Schalke 04",
+   "expira": "2026-12-12T21:30:58.472397",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2838,
+    "5728356568": 2839
+   },
+   "admin_msg": 2838
   }
  ],
  "ultimo_resumo": 505,
- "offset_admin": 820374033,
+ "offset_admin": 820374034,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }

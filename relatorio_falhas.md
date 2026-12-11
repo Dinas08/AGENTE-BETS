@@ -1,23 +1,24 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 11/12/2026 00:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 11/12/2026 21:31. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 7 dias:** 14 Green · 14 Red → **50%** de acerto (o modelo esperava 66%).
-- **Últimos 30 dias:** 94 Green · 58 Red → **62%** de acerto (o modelo esperava 65%).
-- **Desde o início:** 130 Green · 74 Red → **64%** de acerto (o modelo esperava 65%).
+- **Últimos 7 dias:** 14 Green · 15 Red → **48%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 94 Green · 59 Red → **61%** de acerto (o modelo esperava 65%).
+- **Desde o início:** 130 Green · 75 Red → **63%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 29.
 
 ## Alertas
 - ⚠️ **Cantos** (mercado): acerto 50% em 8 dicas, o modelo esperava 63%.
+- ⚠️ **Bundesliga** (liga): acerto 54% em 13 dicas, o modelo esperava 65%.
 - ⚠️ **Liga Europa** (liga): acerto 43% em 14 dicas, o modelo esperava 65%.
 - ⚠️ **Liga Portugal** (liga): acerto 44% em 9 dicas, o modelo esperava 62%.
 - ⚠️ **< 55%** (faixa): acerto 41% em 22 dicas, o modelo esperava 52%.
-- ⚠️ **💎 Odd alta** (tipo): acerto 38% em 13 dicas, o modelo esperava 58%.
+- ⚠️ **💎 Odd alta** (tipo): acerto 36% em 14 dicas, o modelo esperava 58%.
 
 ## Por mercado
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| Resultado 1X2 | 69 | 65% | 66% | ✅ bem |
+| Resultado 1X2 | 70 | 64% | 66% | ✅ bem |
 | Golos +/- | 68 | 69% | 67% | ✅ bem |
 | Ambas marcam | 47 | 57% | 60% | ✅ bem |
 | Cantos | 8 | 50% | 63% | ⬇️ confiança a mais |
@@ -34,7 +35,7 @@ _Atualizado automaticamente a 11/12/2026 00:09. Só dicas publicadas e já decid
 | Serie A | 19 | 74% | 65% | ⬆️ confiança a menos |
 | Liga Europa | 14 | 43% | 65% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
-| Bundesliga | 12 | 58% | 65% | ✅ bem |
+| Bundesliga | 13 | 54% | 65% | ⬇️ confiança a mais |
 | LaLiga | 11 | 73% | 67% | ✅ bem |
 | Liga Portugal | 9 | 44% | 62% | ⬇️ confiança a mais |
 | Eredivisie | 8 | 88% | 69% | ⬆️ confiança a menos |
@@ -50,7 +51,7 @@ _Atualizado automaticamente a 11/12/2026 00:09. Só dicas publicadas e já decid
 ## Por probabilidade
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| 55-65% | 86 | 58% | 60% | ✅ bem |
+| 55-65% | 87 | 57% | 60% | ✅ bem |
 | 65-75% | 74 | 70% | 70% | ✅ bem |
 | < 55% | 22 | 41% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 22 | 86% | 78% | ⬆️ confiança a menos |
@@ -61,12 +62,13 @@ _Atualizado automaticamente a 11/12/2026 00:09. Só dicas publicadas e já decid
 | ☀️ Manhã | 154 | 64% | 65% | ✅ bem |
 | 🌎 Américas | 20 | 65% | 62% | ✅ bem |
 | 🌙 Tardia | 17 | 76% | 65% | ⬆️ confiança a menos |
-| 💎 Odd alta | 13 | 38% | 58% | ⬇️ confiança a mais |
+| 💎 Odd alta | 14 | 36% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 38 apostas extra que ficaram por publicar, 26 teriam dado Green (**68%**), contra 64% das publicadas.
+Das 38 apostas extra que ficaram por publicar, 26 teriam dado Green (**68%**), contra 63% das publicadas.
 
 ## Últimos Reds
+- 11/12 · Hamburg x Schalke 04 **1-3** · Vitória Hamburg (56%, Resultado 1X2)
 - 10/12 · St Truiden x Ajax **2-0** · Ambas marcam (56%, Ambas marcam)
 - 09/12 · Stuttgart x Lille **0-1** · Ambas marcam (59%, Ambas marcam)
 - 09/12 · Lens x Bodo/Glimt **4-0** · Ambas marcam (61%, Ambas marcam)
@@ -76,4 +78,3 @@ Das 38 apostas extra que ficaram por publicar, 26 teriam dado Green (**68%**), c
 - 08/12 · Roma x Sp Lisbon **0-0** · Mais de 2.5 golos (70%, Golos +/-)
 - 08/12 · Aston Villa x Paris SG **1-1** · Mais de 2.5 golos (64%, Golos +/-)
 - 06/12 · Getafe x Valencia **0-3** · xG 1.3-2.1 · Menos de 2.5 golos (67%, Golos +/-)
-- 05/12 · Paris FC x Le Mans **0-0** · xG 1.7-0.1 · Mais de 2.5 golos (61%, Golos +/-)
