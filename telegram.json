@@ -2694,7 +2694,7 @@
    "prob": 0.4754,
    "odd_casa": 1.95,
    "data": "2026-12-11",
-   "resultado": null,
+   "resultado": false,
    "tipo": "tardia",
    "message_id": 509
   }
@@ -6601,9 +6601,28 @@
     "5728356568": 2843
    },
    "admin_msg": 2842
+  },
+  {
+   "pid": "1122205296",
+   "origem": "resultado",
+   "data": "2026-12-11",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 509,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED: Mais de 2.5 golos\nAcademico Viseu 1-1 Arouca",
+   "expira": "2026-12-12T22:20:52.620762",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2844,
+    "5728356568": 2845
+   },
+   "admin_msg": 2844
   }
  ],
  "ultimo_resumo": 505,
- "offset_admin": 820374036,
+ "offset_admin": 820374037,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
