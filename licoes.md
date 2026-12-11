@@ -15,7 +15,7 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
   aos golos do outsider. Mas "Menos de 2.5" também falhou 3 vezes (Lazio, Lecce–Genoa, Braga) por vermelhos ou favoritos que marcaram 2+: não compensar demais. Não escolher "Ambas marcam" ou "Mais 2.5" como mercado principal sem confiança acima de 60%.
 - **2026-11-03 · "Ambas marcam" sobrestimado na Champions/provas europeias com favorito claro.** Evidência: S45, 8 de 13 jogos europeus falharam o BTTS "Sim" a 59-70% (Galatasaray–Stuttgart, Shakhtar–Sporting, Atlético–Bayern, Barcelona–Villa, Feyenoord–Inter, LASK–Slovan, Villarreal–PSG, Atalanta–Parma); mercado total 43% contra 60% previsto. O que fazer: com favorito acima de 60%, descontar −3 a −5 nos golos do outsider e não usar "Ambas marcam" como mercado principal nem em combinadas.
 - **2026-10-30 · "Não há empate" demasiado confiante em jogos equilibrados.** Evidência (12/11: Arménia 1-1 Chipre a 71%; 09/11 León–Chivas 73%): Fiorentina–Atalanta (74%) e Hull–Ipswich (72%), ambos
-  empatados. O que fazer: com o favorito abaixo de 50%, evitar a dupla "12" nas combinadas. REFORÇADA a 29/11: 4 empates em 7 jogos (Cambuur–Sparta, Feyenoord–Ajax, Freiburg–Leipzig, Zwolle–AZ) com "não há empate" a 76-79%; evitar "12" e "não há empate" com favorito ≤ 60%.
+  empatados. O que fazer: com o favorito abaixo de 50%, evitar a dupla "12" nas combinadas. REFORÇADA a 11/12 (Viseu 1-1 Arouca a 70%) e 29/11: 4 empates em 7 jogos (Cambuur–Sparta, Feyenoord–Ajax, Freiburg–Leipzig, Zwolle–AZ) com "não há empate" a 76-79%; evitar "12" e "não há empate" com favorito ≤ 60%.
 
 - **2026-11-07 · Quebra de forma de grandes equipas não captada pelo modelo.** Evidência: Man City (2 derrotas seguidas, perdeu 3-1 em Forest como favorito a 53%, sem Semenyo). O que fazer: com grande equipa em 2+ derrotas seguidas ou com baixa de peso, aplicar −3 a −5 nos golos marcados e não dar mais de 50% de vitória fora.
 
@@ -54,6 +54,9 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - 2026-12-10 · **"Menos 4.5 cartões" a 55-66% falhou 16/36 na quinta europeia** (e 3/5 a 07/12; 14/31 a 26/11): 3 ocorrências, ativa. O que fazer: teto de 58% nesse mercado e não usar como dica principal; com vermelho possível (rivalidade, equipa desfalcada) preferir nenhuma dica de cartões.
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
+
+- 2026-12-11 · Hamburg 1-3 Schalke (57%, desfecho a 19%): o ajuste 'não marca em casa' do Schalke contaminou o jogo fora, onde marcou 3 em 45'; e Hamburg com 2+ defesas fora a 57% em casa. 1 caso; não aplicar ficha de casa ao jogo fora.
+- 2026-12-11 · Jogo a porta fechada (Rayo 0-5 Athletic, jogo adiado): o modelo manteve vantagem de casa. 1 caso; anular a vantagem de casa nesses jogos.
 
 - 2026-12-06 · Grandes visitantes a 43-64% empataram 3 vezes no dia (Real Madrid em Bilbao, Arsenal em Tottenham, Atalanta em Lazio) e casas pequenas marcaram 3-5 (Go Ahead 3-2 Twente, Elversberg 5-2 Stuttgart, Rennes 4-3 Brest): observar; se repetir, descontar 3-4 pts ao visitante favorito fora e +5 golos à casa pequena.
 - 2026-12-06 · Sunderland perdeu o rótulo de 'em descida': ganhou ao Chelsea e ao Newcastle (06/12, Newcastle com vermelho e penálti 45+): não aplicar 'crise' a Sunderland.

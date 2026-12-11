@@ -13,3 +13,5 @@
 
 
 - 2026-11-28 · Arouca 0-0 Rio Ave (55%): ataque do Arouca fraco (aprendizagem -12), casa sobrestimada.
+
+- 2026-12-11 · Viseu 1-1 Arouca: marcou de penálti (Barbero 20'), defendeu 70 minutos; 'vitória Arouca' a 36% falhou, mas 'ou empate' acertou. Visitante sólido, ataque fraco: confirma a ficha.
