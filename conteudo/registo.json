@@ -372,6 +372,17 @@
    "duracao": 59.9,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261211_sociedad_torreense": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-11T23:23",
+   "tipo": "jogo",
+   "tema": "Sociedad 3-2 Torreense: 0-2 aos 67 minutos e três golos em 19",
+   "match_id": "20261210-UEL-sociedad-torreense",
+   "hora": "12:30",
+   "duracao": 61.4,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
