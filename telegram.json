@@ -2647,6 +2647,31 @@
    "resultado": false,
    "extra": true,
    "message_id": 502
+  },
+  {
+   "id": "20261211-I1-udinese-frosinone|X2",
+   "match_id": "20261211-I1-udinese-frosinone",
+   "key": "X2",
+   "texto": "Frosinone ou empate",
+   "jogo": "Udinese x Frosinone",
+   "prob": 0.7426,
+   "odd_casa": null,
+   "data": "2026-12-11",
+   "resultado": null,
+   "message_id": 506
+  },
+  {
+   "id": "20261211-D1-hamburg-schalke04|1",
+   "match_id": "20261211-D1-hamburg-schalke04",
+   "key": "1",
+   "texto": "Vitória Hamburg",
+   "jogo": "Hamburg x Schalke 04",
+   "prob": 0.5614,
+   "odd_casa": 2.25,
+   "data": "2026-12-11",
+   "resultado": null,
+   "tipo": "odd_alta",
+   "message_id": 507
   }
  ],
  "multiplas": [
@@ -6253,7 +6278,7 @@
    },
    "texto": "📊 <b>RESUMO DE 10/12</b>\n\n🟢 1 Green · 🔴 1 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T00:01:17.702177",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2788,
     "5728356568": 2789
@@ -6266,20 +6291,25 @@
    "data": "2026-12-11",
    "lista": "dicas",
    "registo": {
-    "id": "20261211-I1-udinese-frosinone|cantos_over_9.5",
+    "id": "20261211-I1-udinese-frosinone|X2",
     "match_id": "20261211-I1-udinese-frosinone",
-    "key": "cantos_over_9.5",
-    "texto": "Mais de 9.5 cantos",
+    "key": "X2",
+    "texto": "Frosinone ou empate",
     "jogo": "Udinese x Frosinone",
-    "prob": 0.6759,
+    "prob": 0.7426,
     "odd_casa": null,
     "data": "2026-12-11",
     "resultado": null
    },
-   "texto": "🇮🇹 <b>SERIE A – SEXTA 11/12</b>\nUdinese x Frosinone | 19h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.36</b> (estimativa nas casas)\n\n📊 Golos esperados: Udinese 1.4 – Frosinone 2.1\n📊 Udinese: 1 vitória nos últimos 6 jogos, xG 7.4 contra 8.9\n📊 Frosinone: 3 vitórias nos últimos 6 jogos, xG 12.4 contra 8.9\n🚑 Udinese sem Davis, Zanoli, Ebosse\n🚑 Frosinone sem Birligea, Kvernadze\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "texto": "🇮🇹 <b>SERIE A – SEXTA 11/12</b>\nUdinese x Frosinone | 19h45\n\n✅ <b>Dica: Frosinone ou empate</b>\n💰 Odd: <b>1.27</b> (estimativa nas casas)\n\n📊 Golos esperados: Udinese 1.4 – Frosinone 2.1\n📊 Udinese: 1 vitória nos últimos 6 jogos, xG 7.4 contra 8.9\n📊 Frosinone: 3 vitórias nos últimos 6 jogos, xG 12.4 contra 8.9\n🚑 Udinese sem Davis, Zanoli, Ebosse\n🚑 Frosinone sem Birligea, Kvernadze\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-11T19:45:00",
-   "estado": "pendente",
-   "enviar_a": "2026-12-11T16:45:00"
+   "estado": "publicada",
+   "enviar_a": "2026-12-11T16:45:00",
+   "admin_msgs": {
+    "5575304800": 2812,
+    "5728356568": 2813
+   },
+   "admin_msg": 2812
   },
   {
    "pid": "1103504086",
@@ -6321,7 +6351,7 @@
    },
    "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇩🇪 <b>BUNDESLIGA – SEXTA 11/12</b>\nHamburg x Schalke 04 | 19h30\n\n✅ <b>Dica: Vitória Hamburg</b>\n💰 Odd: <b>2.25</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Hamburg 1.8 – Schalke 04 1.0\n📊 Hamburg: 2 vitórias nos últimos 6 jogos, xG 9.4 contra 9.8\n📊 Schalke 04: 0 vitórias nos últimos 6 jogos, xG 8.2 contra 16.4\n🚑 Hamburg sem Omari, Remberg, Muheim\n🚑 Schalke 04 sem Wober, Schallenberg, Ebimbe\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-11T19:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-11T16:30:00",
    "admin_msgs": {
     "5575304800": 2810,
@@ -6368,7 +6398,12 @@
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Udinese x Frosinone: Mais de 9.5 cantos (@1.36)\n• Elche x Sevilla: Menos de 9.5 cantos (@1.45)\n\n💰 Odd total: <b>1.97</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-11T19:45:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-11T16:45:00"
+   "enviar_a": "2026-12-11T16:45:00",
+   "admin_msgs": {
+    "5575304800": 2814,
+    "5728356568": 2815
+   },
+   "admin_msg": 2814
   },
   {
    "pid": "1103504089",
@@ -6391,7 +6426,12 @@
    "expira": "2026-12-11T19:45:00",
    "estado": "pendente",
    "enviar_a": "2026-12-11T16:45:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2816,
+    "5728356568": 2817
+   },
+   "admin_msg": 2816
   },
   {
    "pid": "1103504090",
@@ -6417,7 +6457,7 @@
    "extra": true
   }
  ],
- "ultimo_resumo": 500,
- "offset_admin": 820374020,
+ "ultimo_resumo": 505,
+ "offset_admin": 820374025,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
