@@ -2682,7 +2682,7 @@
    "prob": 0.7948,
    "odd_casa": null,
    "data": "2026-12-11",
-   "resultado": null,
+   "resultado": true,
    "message_id": 508
   },
   {
@@ -6582,9 +6582,28 @@
     "5728356568": 2841
    },
    "admin_msg": 2840
+  },
+  {
+   "pid": "1122011795",
+   "origem": "resultado",
+   "data": "2026-12-11",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 508,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Sevilla ou empate\nElche 0-0 Sevilla",
+   "expira": "2026-12-12T22:01:17.373339",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 2842,
+    "5728356568": 2843
+   },
+   "admin_msg": 2842
   }
  ],
  "ultimo_resumo": 505,
- "offset_admin": 820374035,
+ "offset_admin": 820374036,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
