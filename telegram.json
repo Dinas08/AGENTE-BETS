@@ -6441,7 +6441,7 @@
    },
    "texto": "🇫🇷 <b>LIGUE 1 – SEXTA 11/12</b>\nAuxerre x Toulouse | 19h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Auxerre 1.1 – Toulouse 1.7\n📊 Auxerre: 0 vitórias nos últimos 6 jogos, xG 5.1 contra 14.0\n📊 Toulouse: 2 vitórias nos últimos 6 jogos, xG 7.7 contra 8.1\n🚑 Auxerre sem Tuanzebe, Faivre, Namaso\n🚑 Toulouse sem Nicolaisen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-11T19:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-11T16:45:00",
    "extra": true,
    "admin_msgs": {
@@ -6477,6 +6477,33 @@
     "5728356568": 2830
    },
    "admin_msg": 2829
+  },
+  {
+   "pid": "1119105191",
+   "origem": "tardia",
+   "data": "2026-12-11",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261211-F1-auxerre-toulouse|btts_sim",
+    "match_id": "20261211-F1-auxerre-toulouse",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Auxerre x Toulouse",
+    "prob": 0.5528,
+    "odd_casa": null,
+    "data": "2026-12-11",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SEXTA 11/12</b>\nAuxerre x Toulouse | 19h45\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Auxerre 1.1 – Toulouse 1.7\n📊 Auxerre: 0 vitórias nos últimos 6 jogos, xG 5.1 contra 14.0\n📊 Toulouse: 2 vitórias nos últimos 6 jogos, xG 7.7 contra 8.1\n🚑 Auxerre sem Tuanzebe, Faivre, Namaso\n🚑 Toulouse sem Nicolaisen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-11T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-11T16:45:00",
+   "admin_msgs": {
+    "5575304800": 2831,
+    "5728356568": 2832
+   },
+   "admin_msg": 2831
   }
  ],
  "ultimo_resumo": 505,
