@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 11/12/2026 21:31. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 11/12/2026 21:40. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 14 Green · 15 Red → **48%** de acerto (o modelo esperava 66%).
 - **Últimos 30 dias:** 94 Green · 59 Red → **61%** de acerto (o modelo esperava 65%).
@@ -65,7 +65,7 @@ _Atualizado automaticamente a 11/12/2026 21:31. Só dicas publicadas e já decid
 | 💎 Odd alta | 14 | 36% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 38 apostas extra que ficaram por publicar, 26 teriam dado Green (**68%**), contra 63% das publicadas.
+Das 39 apostas extra que ficaram por publicar, 27 teriam dado Green (**69%**), contra 63% das publicadas.
 
 ## Últimos Reds
 - 11/12 · Hamburg x Schalke 04 **1-3** · Vitória Hamburg (56%, Resultado 1X2)
