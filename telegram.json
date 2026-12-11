@@ -3879,180 +3879,12 @@
   "2026-12-05",
   "2026-12-06",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "offset": 892007170,
  "ignorados": [],
  "pendentes": [
-  {
-   "pid": "0701405089",
-   "origem": "resultado",
-   "data": "2026-12-07",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": 468,
-    "resumo": false,
-    "animacao": false
-   },
-   "texto": "✅ <b>GREEN</b>: Vitória Vancouver Whitecaps\nVancouver Whitecaps 4-2 San Jose Earthquakes",
-   "expira": "2026-12-08T01:40:50.078512",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 2340,
-    "5728356568": 2341
-   },
-   "admin_msg": 2340
-  },
-  {
-   "pid": "0701405090",
-   "origem": "resumo",
-   "data": "2026-12-07",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": null,
-    "resumo": true,
-    "animacao": false
-   },
-   "texto": "📊 <b>RESUMO DE 06/12</b>\n\n🟢 2 Green · 🔴 1 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-08T01:40:50.700417",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 2342,
-    "5728356568": 2343
-   },
-   "admin_msg": 2342
-  },
-  {
-   "pid": "0717012891",
-   "origem": "tardia",
-   "data": "2026-12-07",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261207-I1-venezia-sassuolo|cantos_under_9.5",
-    "match_id": "20261207-I1-venezia-sassuolo",
-    "key": "cantos_under_9.5",
-    "texto": "Menos de 9.5 cantos",
-    "jogo": "Venezia x Sassuolo",
-    "prob": 0.5442,
-    "odd_casa": null,
-    "data": "2026-12-07",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SEGUNDA 07/12</b>\nVenezia x Sassuolo | 17h30\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Venezia 1.3 – Sassuolo 1.1\n📊 Venezia: 1 vitória nos últimos 6 jogos, xG 7.4 contra 8.1\n📊 Sassuolo: 0 vitórias nos últimos 6 jogos, xG 4.8 contra 15.5\n🚑 Venezia sem Sverko, Moreno\n🚑 Sassuolo sem Leysen, Koné\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-07T17:30:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-07T14:30:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2372,
-    "5728356568": 2373
-   },
-   "admin_msg": 2372
-  },
-  {
-   "pid": "0719110492",
-   "origem": "tardia",
-   "data": "2026-12-07",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261207-I1-fiorentina-cagliari|cantos_under_9.5",
-    "match_id": "20261207-I1-fiorentina-cagliari",
-    "key": "cantos_under_9.5",
-    "texto": "Menos de 9.5 cantos",
-    "jogo": "Fiorentina x Cagliari",
-    "prob": 0.5363,
-    "odd_casa": null,
-    "data": "2026-12-07",
-    "resultado": null,
-    "tipo": "tardia",
-    "extra": true
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SEGUNDA 07/12</b>\nFiorentina x Cagliari | 19h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.71</b> (estimativa nas casas)\n\n📊 Golos esperados: Fiorentina 1.6 – Cagliari 1.0\n📊 Fiorentina: 1 vitória nos últimos 6 jogos, xG 8.8 contra 10.0\n📊 Cagliari: 1 vitória nos últimos 6 jogos, xG 6.3 contra 9.6\n🚑 Fiorentina sem Gea, Parisi, Viery, Pongracic\n🚑 Cagliari sem Mina, Kofler\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-07T19:45:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-07T16:45:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 2374,
-    "5728356568": 2375
-   },
-   "admin_msg": 2374
-  },
-  {
-   "pid": "0719333793",
-   "origem": "tardia",
-   "data": "2026-12-07",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261207-SP1-sevilla-malaga|1",
-    "match_id": "20261207-SP1-sevilla-malaga",
-    "key": "1",
-    "texto": "Vitória Sevilla",
-    "jogo": "Sevilla x Malaga",
-    "prob": 0.7352,
-    "odd_casa": 1.42,
-    "data": "2026-12-07",
-    "resultado": null,
-    "tipo": "tardia"
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – SEGUNDA 07/12</b>\nSevilla x Malaga | 20h00\n\n✅ <b>Dica: Vitória Sevilla</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Sevilla 2.4 – Malaga 0.9\n📊 Sevilla: 2 vitórias nos últimos 6 jogos, xG 7.9 contra 7.1\n📊 Malaga: 0 vitórias nos últimos 6 jogos, xG 7.7 contra 13.0\n🚑 Sevilla sem Carmona, González\n🚑 Malaga sem Dotor\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-07T20:00:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-07T17:00:00",
-   "admin_msgs": {
-    "5575304800": 2376,
-    "5728356568": 2377
-   },
-   "admin_msg": 2376
-  },
-  {
-   "pid": "0719404994",
-   "origem": "tardia",
-   "data": "2026-12-07",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261207-P1-alverca-moreirense|cantos_under_9.5",
-    "match_id": "20261207-P1-alverca-moreirense",
-    "key": "cantos_under_9.5",
-    "texto": "Menos de 9.5 cantos",
-    "jogo": "Alverca x Moreirense",
-    "prob": 0.5986,
-    "odd_casa": null,
-    "data": "2026-12-07",
-    "resultado": null,
-    "tipo": "tardia"
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SEGUNDA 07/12</b>\nAlverca x Moreirense | 20h15\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.53</b> (estimativa nas casas)\n\n📊 Golos esperados: Alverca 1.3 – Moreirense 0.9\n📊 Alverca: 3 vitórias nos últimos 6 jogos, xG 9.8 contra 7.5\n📊 Moreirense: 2 vitórias nos últimos 6 jogos, xG 4.8 contra 7.7\n🚑 Alverca sem Bojang, Chiquinho, Rafael, Lucas\n🚑 Moreirense sem Batista, Bondoso, Kiko\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-07T20:15:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-07T17:15:00",
-   "admin_msgs": {
-    "5575304800": 2378,
-    "5728356568": 2379
-   },
-   "admin_msg": 2378
-  },
-  {
-   "pid": "0723570295",
-   "origem": "balanco",
-   "data": "2026-12-07",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": null,
-    "resumo": true,
-    "animacao": false
-   },
-   "texto": "📋 <b>BALANÇO DA SEMANA</b> (30/11 – 06/12)\n\n🟢 12 Green · 🔴 6 Red\n🎯 Múltiplas: 0 Green em 2\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-08T23:57:02.659457",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 2398,
-    "5728356568": 2399
-   },
-   "admin_msg": 2398
-  },
   {
    "pid": "0805450490",
    "origem": "dicas",
@@ -6408,6 +6240,25 @@
     "5728356568": 2769
    },
    "admin_msg": 2768
+  },
+  {
+   "pid": "1100011791",
+   "origem": "resumo",
+   "data": "2026-12-11",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": null,
+    "resumo": true,
+    "animacao": false
+   },
+   "texto": "📊 <b>RESUMO DE 10/12</b>\n\n🟢 1 Green · 🔴 1 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-12T00:01:17.702177",
+   "estado": "pendente",
+   "admin_msgs": {
+    "5575304800": 2788,
+    "5728356568": 2789
+   },
+   "admin_msg": 2788
   }
  ],
  "ultimo_resumo": 500,
