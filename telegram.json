@@ -6167,7 +6167,12 @@
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nFC Koln x RB Leipzig | 14h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.37</b>\n\n📊 Golos esperados: FC Koln 1.7 – RB Leipzig 2.3\n📊 FC Koln: 1 vitória nos últimos 6 jogos, xG 10.1 contra 7.6\n📊 RB Leipzig: 4 vitórias nos últimos 6 jogos, xG 17.7 contra 8.4\n🚑 FC Koln sem Dallinga, Skhiri, Hübers, Schmied\n🚑 RB Leipzig sem Ouedraogo, Seiwald, Esteve\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-12T11:30:00"
+   "enviar_a": "2026-12-12T11:30:00",
+   "admin_msgs": {
+    "5575304800": 2890,
+    "5728356568": 2891
+   },
+   "admin_msg": 2890
   },
   {
    "pid": "1209001082",
@@ -6252,7 +6257,12 @@
    "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nDortmund x Augsburg | 14h30\n\n✅ <b>Dica: Menos de 3.5 golos</b>\n💰 Odd: <b>1.87</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Dortmund 2.0 – Augsburg 1.4\n📊 Dortmund: 4 vitórias nos últimos 6 jogos, xG 8.6 contra 11.3\n📊 Augsburg: 3 vitórias nos últimos 6 jogos, xG 12.4 contra 8.2\n🚑 Dortmund sem Kobel, Can, Inácio, Lerma\n🚑 Augsburg sem Mounié, Gouweleeuw, Matsima\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-12T11:30:00"
+   "enviar_a": "2026-12-12T11:30:00",
+   "admin_msgs": {
+    "5575304800": 2892,
+    "5728356568": 2893
+   },
+   "admin_msg": 2892
   },
   {
    "pid": "1209001086",
@@ -6303,7 +6313,12 @@
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Malaga x Barcelona: Mais de 2.5 golos (@1.20)\n• FC Koln x RB Leipzig: Mais de 2.5 golos (@1.37)\n• Betis x Santander: Mais de 2.5 golos (@1.26)\n\n💰 Odd total: <b>2.07</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-12T11:30:00"
+   "enviar_a": "2026-12-12T11:30:00",
+   "admin_msgs": {
+    "5575304800": 2894,
+    "5728356568": 2895
+   },
+   "admin_msg": 2894
   },
   {
    "pid": "1209001087",
@@ -6368,7 +6383,12 @@
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Paris SG x Paris FC: Menos de 3.5 golos (@1.69)\n   <i>↳ golos esperados 2.1 – 0.9</i>\n• M&#x27;gladbach x Ein Frankfurt: Mais de 2.5 golos (@1.36)\n   <i>↳ golos esperados 1.6 – 2.2</i>\n• Paderborn x Elversberg: Mais de 2.5 golos (@1.49)\n   <i>↳ golos esperados 2.1 – 1.7</i>\n• Stuttgart x Union Berlin: Vitória Stuttgart (@1.38)\n   <i>↳ golos esperados 2.4 – 1.0 · Stuttgart 2V em 6</i>\n\n💰 Odd total: <b>4.73</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-12T11:30:00"
+   "enviar_a": "2026-12-12T11:30:00",
+   "admin_msgs": {
+    "5575304800": 2896,
+    "5728356568": 2897
+   },
+   "admin_msg": 2896
   },
   {
    "pid": "1209001088",
@@ -6447,7 +6467,12 @@
    "expira": "2026-12-12T14:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-12T11:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2898,
+    "5728356568": 2899
+   },
+   "admin_msg": 2898
   },
   {
    "pid": "1209001091",
@@ -6470,7 +6495,12 @@
    "expira": "2026-12-12T14:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-12T11:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2900,
+    "5728356568": 2901
+   },
+   "admin_msg": 2900
   },
   {
    "pid": "1209001092",
