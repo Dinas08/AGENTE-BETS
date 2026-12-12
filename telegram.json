@@ -2697,6 +2697,96 @@
    "resultado": false,
    "tipo": "tardia",
    "message_id": 509
+  },
+  {
+   "id": "20261212-D1-fckoln-rbleipzig|over_2.5",
+   "match_id": "20261212-D1-fckoln-rbleipzig",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "FC Koln x RB Leipzig",
+   "prob": 0.7418,
+   "odd_casa": 1.37,
+   "data": "2026-12-12",
+   "resultado": null,
+   "message_id": 515
+  },
+  {
+   "id": "20261212-D1-dortmund-augsburg|under_3.5",
+   "match_id": "20261212-D1-dortmund-augsburg",
+   "key": "under_3.5",
+   "texto": "Menos de 3.5 golos",
+   "jogo": "Dortmund x Augsburg",
+   "prob": 0.5682,
+   "odd_casa": 1.87,
+   "data": "2026-12-12",
+   "resultado": null,
+   "tipo": "odd_alta",
+   "message_id": 516
+  },
+  {
+   "id": "20261212-D1-paderborn-elversberg|over_2.5",
+   "match_id": "20261212-D1-paderborn-elversberg",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Paderborn x Elversberg",
+   "prob": 0.715,
+   "odd_casa": 1.49,
+   "data": "2026-12-12",
+   "resultado": null,
+   "extra": true,
+   "message_id": 518
+  },
+  {
+   "id": "20261212-E0-fulham-brentford|btts_sim",
+   "match_id": "20261212-E0-fulham-brentford",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Fulham x Brentford",
+   "prob": 0.5927,
+   "odd_casa": null,
+   "data": "2026-12-12",
+   "resultado": null,
+   "extra": true,
+   "message_id": 519
+  },
+  {
+   "id": "20261212-E0-liverpool-leeds|btts_sim",
+   "match_id": "20261212-E0-liverpool-leeds",
+   "key": "btts_sim",
+   "texto": "Ambas marcam",
+   "jogo": "Liverpool x Leeds",
+   "prob": 0.5493,
+   "odd_casa": null,
+   "data": "2026-12-12",
+   "resultado": null,
+   "extra": true,
+   "message_id": 520
+  },
+  {
+   "id": "20261212-SP1-villarreal-vallecano|1",
+   "match_id": "20261212-SP1-villarreal-vallecano",
+   "key": "1",
+   "texto": "Vitória Villarreal",
+   "jogo": "Villarreal x Vallecano",
+   "prob": 0.6579,
+   "odd_casa": 1.63,
+   "data": "2026-12-12",
+   "resultado": null,
+   "extra": true,
+   "message_id": 521
+  },
+  {
+   "id": "20261212-F1-parissg-parisfc|1",
+   "match_id": "20261212-F1-parissg-parisfc",
+   "key": "1",
+   "texto": "Vitória Paris SG",
+   "jogo": "Paris SG x Paris FC",
+   "prob": 0.6751,
+   "odd_casa": 1.42,
+   "data": "2026-12-12",
+   "resultado": null,
+   "extra": true,
+   "message_id": 522
   }
  ],
  "multiplas": [
@@ -3886,6 +3976,48 @@
    "prob": 0.365,
    "resultado": false,
    "message_id": 477
+  },
+  {
+   "data": "2026-12-12",
+   "tipo": "segura",
+   "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+   "partes": [
+    "20261212-SP1-malaga-barcelona|over_2.5",
+    "20261212-D1-fckoln-rbleipzig|over_2.5",
+    "20261212-SP1-betis-santander|over_2.5"
+   ],
+   "pernas": [
+    {
+     "id": "20261212-SP1-malaga-barcelona|over_2.5",
+     "match_id": "20261212-SP1-malaga-barcelona",
+     "key": "over_2.5",
+     "prob": 0.8013,
+     "odd_casa": 1.2,
+     "jogo": "Malaga x Barcelona",
+     "texto": "Mais de 2.5 golos"
+    },
+    {
+     "id": "20261212-D1-fckoln-rbleipzig|over_2.5",
+     "match_id": "20261212-D1-fckoln-rbleipzig",
+     "key": "over_2.5",
+     "prob": 0.7418,
+     "odd_casa": 1.37,
+     "jogo": "FC Koln x RB Leipzig",
+     "texto": "Mais de 2.5 golos"
+    },
+    {
+     "id": "20261212-SP1-betis-santander|over_2.5",
+     "match_id": "20261212-SP1-betis-santander",
+     "key": "over_2.5",
+     "prob": 0.7411,
+     "odd_casa": 1.26,
+     "jogo": "Betis x Santander",
+     "texto": "Mais de 2.5 golos"
+    }
+   ],
+   "prob": 0.4405,
+   "resultado": null,
+   "message_id": 517
   }
  ],
  "balancos": [
@@ -6141,7 +6273,7 @@
    },
    "texto": "📊 <b>RESUMO DE 11/12</b>\n\n🟢 2 Green · 🔴 2 Red\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-13T00:01:15.012035",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 2864,
     "5728356568": 2865
@@ -6166,7 +6298,7 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nFC Koln x RB Leipzig | 14h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.37</b>\n\n📊 Golos esperados: FC Koln 1.7 – RB Leipzig 2.3\n📊 FC Koln: 1 vitória nos últimos 6 jogos, xG 10.1 contra 7.6\n📊 RB Leipzig: 4 vitórias nos últimos 6 jogos, xG 17.7 contra 8.4\n🚑 FC Koln sem Dallinga, Skhiri, Hübers, Schmied\n🚑 RB Leipzig sem Ouedraogo, Seiwald, Esteve\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T11:30:00",
    "admin_msgs": {
     "5575304800": 2890,
@@ -6256,7 +6388,7 @@
    },
    "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nDortmund x Augsburg | 14h30\n\n✅ <b>Dica: Menos de 3.5 golos</b>\n💰 Odd: <b>1.87</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Dortmund 2.0 – Augsburg 1.4\n📊 Dortmund: 4 vitórias nos últimos 6 jogos, xG 8.6 contra 11.3\n📊 Augsburg: 3 vitórias nos últimos 6 jogos, xG 12.4 contra 8.2\n🚑 Dortmund sem Kobel, Can, Inácio, Lerma\n🚑 Augsburg sem Mounié, Gouweleeuw, Matsima\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T11:30:00",
    "admin_msgs": {
     "5575304800": 2892,
@@ -6312,7 +6444,7 @@
    },
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Malaga x Barcelona: Mais de 2.5 golos (@1.20)\n• FC Koln x RB Leipzig: Mais de 2.5 golos (@1.37)\n• Betis x Santander: Mais de 2.5 golos (@1.26)\n\n💰 Odd total: <b>2.07</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T11:30:00",
    "admin_msgs": {
     "5575304800": 2894,
@@ -6382,7 +6514,7 @@
    },
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Paris SG x Paris FC: Menos de 3.5 golos (@1.69)\n   <i>↳ golos esperados 2.1 – 0.9</i>\n• M&#x27;gladbach x Ein Frankfurt: Mais de 2.5 golos (@1.36)\n   <i>↳ golos esperados 1.6 – 2.2</i>\n• Paderborn x Elversberg: Mais de 2.5 golos (@1.49)\n   <i>↳ golos esperados 2.1 – 1.7</i>\n• Stuttgart x Union Berlin: Vitória Stuttgart (@1.38)\n   <i>↳ golos esperados 2.4 – 1.0 · Stuttgart 2V em 6</i>\n\n💰 Odd total: <b>4.73</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-12T11:30:00",
    "admin_msgs": {
     "5575304800": 2896,
@@ -6465,7 +6597,7 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nPaderborn x Elversberg | 14h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.49</b>\n\n📊 Golos esperados: Paderborn 2.1 – Elversberg 1.7\n📊 Paderborn: 2 vitórias nos últimos 6 jogos, xG 12.4 contra 12.1\n📊 Elversberg: 2 vitórias nos últimos 6 jogos, xG 10.8 contra 12.6\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T11:30:00",
    "extra": true,
    "admin_msgs": {
@@ -6493,7 +6625,7 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nStuttgart x Union Berlin | 14h30\n\n✅ <b>Dica: Vitória Stuttgart</b>\n💰 Odd: <b>1.38</b>\n\n📊 Golos esperados: Stuttgart 2.4 – Union Berlin 1.0\n📊 Stuttgart: 2 vitórias nos últimos 6 jogos, xG 12.8 contra 13.3\n📊 Union Berlin: 0 vitórias nos últimos 6 jogos, xG 6.1 contra 16.8\n🚑 Stuttgart sem Chabot, Zagadou, Jaquez, Nartey\n🚑 Union Berlin sem Uduokhai, N&#x27;Soki, Markgraf, Khedira\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-12T11:30:00",
    "extra": true,
    "admin_msgs": {
@@ -6521,7 +6653,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 12/12</b>\nFulham x Brentford | 15h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.58</b> (estimativa nas casas)\n\n📊 Golos esperados: Fulham 1.3 – Brentford 1.6\n📊 Fulham: 0 vitórias nos últimos 6 jogos, xG 7.8 contra 9.8\n📊 Brentford: 3 vitórias nos últimos 6 jogos, xG 9.9 contra 10.9\n🚑 Fulham sem Bassey, Andersen, Rowe\n🚑 Brentford sem Wilson, Collins, Henry\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T15:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T12:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6549,7 +6681,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 12/12</b>\nIpswich x Newcastle | 15h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.69</b> (estimativa nas casas)\n\n📊 Golos esperados: Ipswich 1.1 – Newcastle 1.7\n📊 Ipswich: 0 vitórias nos últimos 6 jogos, xG 5.2 contra 11.1\n📊 Newcastle: 2 vitórias nos últimos 6 jogos, xG 8.6 contra 8.5\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T15:00:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-12T12:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6577,7 +6709,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 12/12</b>\nLiverpool x Leeds | 15h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.70</b> (estimativa nas casas)\n\n📊 Golos esperados: Liverpool 1.4 – Leeds 1.2\n📊 Liverpool: 3 vitórias nos últimos 6 jogos, xG 13.0 contra 8.4\n📊 Leeds: 4 vitórias nos últimos 6 jogos, xG 9.9 contra 4.7\n🚑 Liverpool sem Ekitike, Bradley, Dijk, Gravenberch\n🚑 Leeds sem James, Joseph, Okafor\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T15:00:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T12:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6605,7 +6737,7 @@
    },
    "texto": "🇪🇸 <b>LALIGA – SÁBADO 12/12</b>\nVillarreal x Vallecano | 15h15\n\n✅ <b>Dica: Vitória Villarreal</b>\n💰 Odd: <b>1.63</b>\n\n📊 Golos esperados: Villarreal 2.3 – Vallecano 1.1\n📊 Villarreal: 4 vitórias nos últimos 6 jogos, xG 8.3 contra 7.0\n📊 Vallecano: 3 vitórias nos últimos 6 jogos, xG 8.5 contra 7.8\n🚑 Villarreal sem Veiga, Saliba, Buchanan\n🚑 Vallecano sem Batalla, Felipe, López\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T15:15:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T12:15:00",
    "extra": true,
    "admin_msgs": {
@@ -6633,7 +6765,7 @@
    },
    "texto": "🇳🇱 <b>EREDIVISIE – SÁBADO 12/12</b>\nUtrecht x For Sittard | 15h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.54</b> (estimativa nas casas)\n\n📊 Golos esperados: Utrecht 1.8 – For Sittard 1.3\n📊 Utrecht: 1 vitória nos últimos 6 jogos, xG 8.7 contra 12.1\n📊 For Sittard: 2 vitórias nos últimos 6 jogos, xG 7.6 contra 8.3\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T15:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-12T12:30:00",
    "extra": true,
    "admin_msgs": {
@@ -6661,7 +6793,7 @@
    },
    "texto": "🇵🇹 <b>LIGA PORTUGAL – SÁBADO 12/12</b>\nEstoril x Santa Clara | 15h30\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.63</b> (estimativa nas casas)\n\n📊 Golos esperados: Estoril 1.1 – Santa Clara 1.6\n📊 Estoril: 0 vitórias nos últimos 6 jogos, xG 7.0 contra 10.4\n📊 Santa Clara: 3 vitórias nos últimos 6 jogos, xG 4.9 contra 7.4\n🚑 Estoril sem Salazar\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T15:30:00",
-   "estado": "pendente",
+   "estado": "descartada",
    "enviar_a": "2026-12-12T12:30:00",
    "extra": true,
    "admin_msgs": {
@@ -6689,9 +6821,14 @@
    },
    "texto": "🇫🇷 <b>LIGUE 1 – SÁBADO 12/12</b>\nParis SG x Paris FC | 16h15\n\n✅ <b>Dica: Vitória Paris SG</b>\n💰 Odd: <b>1.42</b>\n\n📊 Golos esperados: Paris SG 2.1 – Paris FC 0.9\n📊 Paris SG: 6 vitórias nos últimos 6 jogos, xG 13.2 contra 5.9\n📊 Paris FC: 3 vitórias nos últimos 6 jogos, xG 10.5 contra 5.4\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T16:15:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T13:15:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2920,
+    "5728356568": 2921
+   },
+   "admin_msg": 2920
   },
   {
    "pid": "1209001099",
@@ -6947,7 +7084,7 @@
    "extra": true
   }
  ],
- "ultimo_resumo": 505,
- "offset_admin": 820374037,
+ "ultimo_resumo": 514,
+ "offset_admin": 820374051,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
