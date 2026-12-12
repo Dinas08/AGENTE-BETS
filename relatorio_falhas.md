@@ -1,6 +1,6 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 12/12/2026 00:09. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 12/12/2026 15:18. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 16 Green · 16 Red → **50%** de acerto (o modelo esperava 66%).
 - **Últimos 30 dias:** 96 Green · 60 Red → **62%** de acerto (o modelo esperava 65%).
@@ -65,7 +65,7 @@ _Atualizado automaticamente a 12/12/2026 00:09. Só dicas publicadas e já decid
 | 💎 Odd alta | 14 | 36% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 35 apostas extra que ficaram por publicar, 23 teriam dado Green (**66%**), contra 63% das publicadas.
+Das 36 apostas extra que ficaram por publicar, 24 teriam dado Green (**67%**), contra 63% das publicadas.
 
 ## Últimos Reds
 - 11/12 · Academico Viseu x Arouca **1-1** · Mais de 2.5 golos (48%, Golos +/-)
