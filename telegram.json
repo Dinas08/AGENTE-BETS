@@ -6569,7 +6569,7 @@
    },
    "texto": "🇮🇹 <b>SERIE A – SÁBADO 12/12</b>\nCagliari x Venezia | 14h00\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.74</b>\n\n📊 Golos esperados: Cagliari 1.1 – Venezia 1.1\n📊 Cagliari: 1 vitória nos últimos 6 jogos, xG 6.1 contra 11.2\n📊 Venezia: 2 vitórias nos últimos 6 jogos, xG 9.2 contra 8.5\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T14:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-12T11:00:00",
    "extra": true,
    "admin_msgs": {
@@ -6851,7 +6851,12 @@
    "expira": "2026-12-12T17:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-12T14:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2922,
+    "5728356568": 2923
+   },
+   "admin_msg": 2922
   },
   {
    "pid": "12090010100",
