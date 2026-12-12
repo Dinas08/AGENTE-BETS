@@ -2787,6 +2787,31 @@
    "resultado": null,
    "extra": true,
    "message_id": 522
+  },
+  {
+   "id": "20261212-SP1-malaga-barcelona|over_2.5",
+   "match_id": "20261212-SP1-malaga-barcelona",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Malaga x Barcelona",
+   "prob": 0.8013,
+   "odd_casa": 1.2,
+   "data": "2026-12-12",
+   "resultado": null,
+   "message_id": 523
+  },
+  {
+   "id": "20261212-E0-mancity-chelsea|over_2.5",
+   "match_id": "20261212-E0-mancity-chelsea",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Man City x Chelsea",
+   "prob": 0.65,
+   "odd_casa": 1.41,
+   "data": "2026-12-12",
+   "resultado": null,
+   "extra": true,
+   "message_id": 524
   }
  ],
  "multiplas": [
@@ -6324,7 +6349,7 @@
    },
    "texto": "🇪🇸 <b>LALIGA – SÁBADO 12/12</b>\nMalaga x Barcelona | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.20</b>\n\n📊 Golos esperados: Malaga 0.8 – Barcelona 3.7\n📊 Malaga: 0 vitórias nos últimos 6 jogos, xG 6.8 contra 12.9\n📊 Barcelona: 6 vitórias nos últimos 6 jogos, xG 17.3 contra 5.8\n🚑 Malaga sem Dotor, Aznou\n🚑 Barcelona sem Yamal, Pedri, Jong\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T17:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T14:30:00",
    "admin_msgs": {
     "5575304800": 2924,
@@ -6887,7 +6912,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 12/12</b>\nMan City x Chelsea | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.41</b>\n\n📊 Golos esperados: Man City 2.1 – Chelsea 1.2\n📊 Man City: 1 vitória nos últimos 6 jogos, xG 9.8 contra 7.4\n📊 Chelsea: 3 vitórias nos últimos 6 jogos, xG 10.1 contra 9.6\n🚑 Man City sem Kovacic, Cherki\n🚑 Chelsea sem James, Pedro, Lacroix, Hato\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T17:30:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-12T14:30:00",
    "extra": true,
    "admin_msgs": {
@@ -6945,7 +6970,12 @@
    "expira": "2026-12-12T18:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-12T15:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2934,
+    "5728356568": 2935
+   },
+   "admin_msg": 2934
   },
   {
    "pid": "12090010103",
@@ -7110,6 +7140,6 @@
   }
  ],
  "ultimo_resumo": 514,
- "offset_admin": 820374051,
+ "offset_admin": 820374053,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAIBvWsQsVTnE4eixL8vJ0HWyYvUDjM7AALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
