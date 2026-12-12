@@ -6325,7 +6325,12 @@
    "texto": "🇪🇸 <b>LALIGA – SÁBADO 12/12</b>\nMalaga x Barcelona | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.20</b>\n\n📊 Golos esperados: Malaga 0.8 – Barcelona 3.7\n📊 Malaga: 0 vitórias nos últimos 6 jogos, xG 6.8 contra 12.9\n📊 Barcelona: 6 vitórias nos últimos 6 jogos, xG 17.3 contra 5.8\n🚑 Malaga sem Dotor, Aznou\n🚑 Barcelona sem Yamal, Pedri, Jong\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T17:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-12T14:30:00"
+   "enviar_a": "2026-12-12T14:30:00",
+   "admin_msgs": {
+    "5575304800": 2924,
+    "5728356568": 2925
+   },
+   "admin_msg": 2924
   },
   {
    "pid": "1209001083",
@@ -6346,7 +6351,12 @@
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 12/12</b>\nM&#x27;gladbach x Ein Frankfurt | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.36</b>\n\n📊 Golos esperados: M&#x27;gladbach 1.6 – Ein Frankfurt 2.2\n📊 M&#x27;gladbach: 1 vitória nos últimos 6 jogos, xG 10.4 contra 12.5\n📊 Ein Frankfurt: 3 vitórias nos últimos 6 jogos, xG 10.3 contra 10.2\n🚑 M&#x27;gladbach sem Leopold, Ullrich, Hashioka, Honorat\n🚑 Ein Frankfurt sem Koch, Højlund, Doan\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-12T17:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-12T14:30:00"
+   "enviar_a": "2026-12-12T14:30:00",
+   "admin_msgs": {
+    "5575304800": 2926,
+    "5728356568": 2927
+   },
+   "admin_msg": 2926
   },
   {
    "pid": "1209001084",
@@ -6879,7 +6889,12 @@
    "expira": "2026-12-12T17:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-12T14:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 2928,
+    "5728356568": 2929
+   },
+   "admin_msg": 2928
   },
   {
    "pid": "12090010101",
