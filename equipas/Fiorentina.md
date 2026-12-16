@@ -13,3 +13,5 @@
 
 ## Erros do modelo (23/11/2026)
 - Monza 3-0 Fiorentina (fora, 56%, o desfecho dava 22%): sem Parisi e Pongračić (central); erro de leitura. Fora de casa e com a defesa desfalcada, não dar mais de ~45%.
+
+- 2026-12-16: Fiorentina — Napoli 1-1 Fiorentina (Coppa, vermelhos nos dois lados) / Palace 1-0 Sunderland (Carabao, rotação, poucos golos): em taças com rotação, golos e BTTS ficam abaixo do modelo; azar parcial, sem correção própria.

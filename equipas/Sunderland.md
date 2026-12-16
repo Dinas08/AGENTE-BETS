@@ -18,3 +18,5 @@
 - 26/11/2026: 1-1 com Jagiellonia (69%): equipa em zona baixa como favorita volta a não ganhar (lição de descida).
 
 - 06/12 Newcastle 0-1 Sunderland (fora, Newcastle 61%): ganhou com 5 remates e 0 cantos, penálti 45+ e vermelho a Dedic (azar do Newcastle). 3.ª vitória seguida no derby. Não descontar Sunderland por estar em baixo na tabela, sobretudo fora.
+
+- 2026-12-16: Sunderland — Napoli 1-1 Fiorentina (Coppa, vermelhos nos dois lados) / Palace 1-0 Sunderland (Carabao, rotação, poucos golos): em taças com rotação, golos e BTTS ficam abaixo do modelo; azar parcial, sem correção própria.

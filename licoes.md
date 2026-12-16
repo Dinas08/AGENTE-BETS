@@ -55,6 +55,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-12-13 · 1X2 em jogos com favorito <50% falhou 11/17 (S50, domingo 13/12: Sunderland, Lorient, Moreirense, Willem II, Gent...). Reforça a lição de evitar 1X2 seco e dupla "12" com favorito ≤ 55%. 7.º caso de grande desfalcado (Bayern 1-3 Hoffenheim). Ativa.
 
+- 2026-12-16 · Taças (Bologna 1-1 Palermo, Napoli 1-1 Fiorentina, Palace 1-0 Sunderland, Man City 5-0 Bradford): rotação em ambos os lados faz falhar Mais 2.5/BTTS (5 de 6) e cantos. Com rotação anunciada nas duas equipas: −5 a −8 nos golos de ambas, Mais 2.5/BTTS ≤55%. Ativa (3+ casos).
+
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
 - 2026-12-15 · Taças com rotação e favorito esmagador (Man City 5-0 Bradford, Bologna 1-1 Palermo): BTTS a 53-64% e cantos Mais 9.5 a 50-79% falharam 4/4. Teto de 58% em cantos e não usar BTTS como principal; junta-se à lição de rotação em taças.

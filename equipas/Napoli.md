@@ -13,3 +13,5 @@
 - 2026-11-24 · 2-2 fora com Man City (Di Lorenzo e vários defesas fora): resistiu bem; subestimado como visitante nos grandes jogos.
 
 - 2026-12-05: 0-1 em casa com Lecce (72%, esperado 2.1-0.7, cantos 12-3): domínio sem golos, jogo fechado; dupla 91% foi excessiva.
+
+- 2026-12-16: Napoli — Napoli 1-1 Fiorentina (Coppa, vermelhos nos dois lados) / Palace 1-0 Sunderland (Carabao, rotação, poucos golos): em taças com rotação, golos e BTTS ficam abaixo do modelo; azar parcial, sem correção própria.
