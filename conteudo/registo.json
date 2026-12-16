@@ -482,6 +482,17 @@
    "duracao": 61.0,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261216_sporting_atletico": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-16T23:23",
+   "tipo": "jogo",
+   "tema": "Sporting 7-1 Atlético: 1-1 aos 22 minutos e sete golos de sete marcadores diferentes",
+   "match_id": "20261216-TP-splisbon-athleticopr",
+   "hora": "21:30",
+   "duracao": 62.9,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
