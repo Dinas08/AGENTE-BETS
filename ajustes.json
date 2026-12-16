@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "equipas": {
     "Dortmund": {
       "golos_marcados": -4,
@@ -296,7 +296,7 @@
     "Liverpool": {
       "golos_marcados": -5,
       "golos_sofridos": 4,
-      "motivo": "Ekitike e Bradley fora; Van Dijk (joelho inchado) e Gravenberch dúvida; fontes divergem sobre suspensões (11/12)",
+      "motivo": "Ekitike, Bradley, Leoni fora; Van Dijk poupado, Gravenberch ainda recupera; Mac Allister e Barcola regressam de castigo; rotação (15-16/12)",
       "ausentes": [
         {
           "jogador": "Ekitike",
@@ -639,7 +639,7 @@
     "Napoli": {
       "golos_marcados": -6,
       "golos_sofridos": 5,
-      "motivo": "Meret, Buongiorno, Neres, Vergara fora; Beukema e De Bruyne dúvida; Allegri faz turnover (15/12)",
+      "motivo": "Meret, Buongiorno, Vergara, De Bruyne, Beukema fora; turnover parcial (Lucca por Højlund) (15/12)",
       "ausentes": [
         {
           "jogador": "Meret",
@@ -738,7 +738,7 @@
     "Crystal Palace": {
       "golos_marcados": -5,
       "golos_sofridos": 3,
-      "motivo": "Sarr e Riad fora; Strand Larsen, Mitchell e Chilwell dúvida (12/12); Mateta pode descansar, Ellborg na baliza (15/12)",
+      "motivo": "Mitchell (joelho) e Riad fora; Sarr sem confirmação; Mateta pode descansar (15-16/12)",
       "ausentes": [
         {
           "jogador": "Ismaïla Sarr",
@@ -1080,34 +1080,28 @@
       "valido_ate": "2026-12-20"
     },
     "Benfica": {
-      "golos_marcados": -5,
-      "golos_sofridos": 3,
-      "motivo": "Tomás Araújo (central, 5.º amarelo) e Durán fora; Barreiro longa duração; Lenglet dúvida (12/12); Bah e Lenglet dúvida até ao fim (Marco Silva 13/12)",
+      "golos_marcados": -4,
+      "golos_sofridos": 2,
+      "motivo": "Taça vs Tondela: Tomás Araújo e Durán cumpriram o castigo (só falharam o Braga); Barreiro longa duração; Lenglet/Bah dúvida; rotação provável (16/12)",
       "ausentes": [
         {
-          "jogador": "Tomás Araújo",
-          "motivo": "castigo (5 amarelos)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Jhon Durán",
-          "motivo": "castigo/lesão (fontes divergem)",
-          "importancia": "titular"
-        },
-        {
           "jogador": "Barreiro",
-          "motivo": "cruzado",
+          "motivo": "rotura de ligamento cruzado",
           "importancia": "titular"
         },
         {
           "jogador": "Lenglet",
+          "motivo": "sobrecarga muscular (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Bah",
           "motivo": "dúvida",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://diadejogo.pt/noticias/benfica-sem-tomas-araujo-e-duran-com-o-braga-2026-12-11",
-        "https://abola.pt/noticias/marco-silva-afdiz-irma-que-lenglet-e-bah-sao-duvida-para-o-sc-braga-ate-ao-fim-2026121313192974059"
+        "https://observador.pt/2026/12/13/marco-silva-deixa-duvidas-sobre-bah-e-lenglet-e-critica-castigo-de-duran/"
       ],
       "valido_ate": "2026-12-20"
     },
@@ -1262,56 +1256,61 @@
       "valido_ate": "2026-12-20"
     },
     "Brighton": {
-      "golos_marcados": -3,
+      "golos_marcados": -5,
       "golos_sofridos": 4,
-      "motivo": "Dunk (anca) e Chema Andrés (castigo) fora; Ferguson, Mitoma lesionados (13/12)",
+      "motivo": "Dunk (anca), Ferguson, Mitoma, Yalcouye fora; Hürzeler deve rodar na Conferência com Ipswich a seguir (15/12)",
       "ausentes": [
         {
-          "jogador": "Dunk",
+          "jogador": "Lewis Dunk",
           "motivo": "anca",
           "importancia": "titular"
         },
         {
-          "jogador": "Chema Andrés",
-          "motivo": "castigo (5 amarelos)",
+          "jogador": "Evan Ferguson",
+          "motivo": "lesão longa",
           "importancia": "titular"
         },
         {
-          "jogador": "Ferguson",
-          "motivo": "lesão",
+          "jogador": "Kaoru Mitoma",
+          "motivo": "lesão longa",
           "importancia": "titular"
         },
         {
-          "jogador": "Mitoma",
+          "jogador": "Malick Yalcouye",
           "motivo": "lesão",
-          "importancia": "titular"
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://thefalse9.com/2026/12/brighton-vs-everton-lineups-team-news-tarkowski-dunk-13-december.html"
+        "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/mitoma-dunk-ferguson-brighton-injury-list-in-full-and-return-dates-ahead-of-panathinaikos-and-ipswich-9507101"
       ],
       "valido_ate": "2026-12-20"
     },
     "Everton": {
-      "golos_marcados": 0,
+      "golos_marcados": -3,
       "golos_sofridos": 0,
-      "motivo": "Nørgaard fora (Aquiles); Tarkowski regressa (13/12)",
+      "motivo": "Barry (tornozelo) dúvida; Nørgaard fora; Moyes castigado na linha lateral; rotação em Fleetwood (15-16/12)",
       "ausentes": [
         {
           "jogador": "Nørgaard",
-          "motivo": "cirurgia Aquiles",
+          "motivo": "cirurgia ao Aquiles",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Thierno Barry",
+          "motivo": "tornozelo (dúvida)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.goal.com/en-gb/news/brighton--hove-albion-v-everton-preview-team-news-injury-latest/bltf3dcbbe97dd8b715"
+        "https://thefalse9.com/2026/12/fleetwood-town-vs-everton-lineups-team-news-barry-moyes-17-december.html"
       ],
       "valido_ate": "2026-12-20"
     },
     "Sunderland": {
       "golos_marcados": -6,
       "golos_sofridos": 4,
-      "motivo": "Xhaka e Le Fée fora; Ballard, Meunier, Mundle; Isidor e Talbi à espera de exames (isquiotibiais); joga com Palace de novo 4 dias depois (15/12)",
+      "motivo": "Xhaka, Le Fée, Browne fora; Isidor e Talbi à espera de exames (isquiotibiais); Sadiki dúvida; Meunier regressa; liga domingo condiciona rotação (15-16/12)",
       "ausentes": [
         {
           "jogador": "Ballard",
@@ -1478,7 +1477,7 @@
     "Atalanta": {
       "golos_marcados": -2,
       "golos_sofridos": 6,
-      "motivo": "Carnesecchi (GK, menisco), Hien (central), Raspadori fora; Kessié dúvida (13/12)",
+      "motivo": "Carnesecchi (menisco, até final de janeiro), Hien fora; Raspadori dúvida; Kessié provável fora (15/12)",
       "ausentes": [
         {
           "jogador": "Carnesecchi",
@@ -1669,23 +1668,34 @@
       "valido_ate": "2026-12-20"
     },
     "Porto": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "Giménez e Vasco Sousa em treino condicionado (13/12)",
+      "golos_marcados": -5,
+      "golos_sofridos": 4,
+      "motivo": "Farioli prepara dupla rotação para Leiria: Diogo Costa e Kiwior poupados, Cláudio Ramos na baliza; Vasco Sousa fora, Giménez limitado (15/12)",
       "ausentes": [
-        {
-          "jogador": "Giménez",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
         {
           "jogador": "Vasco Sousa",
           "motivo": "lesão",
           "importancia": "rotação"
+        },
+        {
+          "jogador": "Giménez",
+          "motivo": "treino condicionado (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Diogo Costa",
+          "motivo": "poupado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Kiwior",
+          "motivo": "poupado",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://diadejogo.pt/noticias/antevisao-fc-porto-cf-estrela-da-amadora-2026-12-09"
+        "https://www.abola.pt/noticias/espelho-de-diogo-costa-e-kiwior-farioli-prepara-dupla-rotacao-para-leiria-2026121515575899410",
+        "https://www.ojogo.pt/futebol/artigo/fc-porto-inicia-preparacao-para-a-taca-de-portugal-com-dois-nomes-no-boletim-clinico/18158794"
       ],
       "valido_ate": "2026-12-20"
     },
@@ -1776,6 +1786,89 @@
         "https://www.palermotoday.it/sport/calcio/coppa-italia-bologna-palermo-probabili-formazioni.html"
       ],
       "valido_ate": "2026-12-19"
+    },
+    "Gent": {
+      "golos_marcados": -3,
+      "golos_sofridos": 3,
+      "motivo": "Burgess (tíbia), De Vlieger, Balikwisha fora; Cooman e Vandenberghe castigados (fontes divergem) (16/12)",
+      "ausentes": [
+        {
+          "jogador": "Christian Burgess",
+          "motivo": "tíbia partida",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Tibe De Vlieger",
+          "motivo": "isquiotibiais",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Michel Balikwisha",
+          "motivo": "muscular",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://sports.yahoo.com/soccer/articles/preview-gent-vs-brann-team-195000812.html"
+      ],
+      "valido_ate": "2026-12-20"
+    },
+    "Ajax": {
+      "golos_marcados": -4,
+      "golos_sofridos": 0,
+      "motivo": "Dolberg, Marcos Leonardo, Wijndal e Berghuis indisponíveis (fontes divergem) (16/12)",
+      "ausentes": [
+        {
+          "jogador": "Kasper Dolberg",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Marcos Leonardo",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Owen Wijndal",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Steven Berghuis",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://soccernet.ng/2026/12/ajax-vs-getafe-preview-team-news-arokodare.html"
+      ],
+      "valido_ate": "2026-12-20"
+    },
+    "Monaco": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Brunner fora (isquiotibiais); Golovin dúvida; Vanderson fora/dúvida (fontes divergem) (16/12)",
+      "ausentes": [
+        {
+          "jogador": "Paris Brunner",
+          "motivo": "isquiotibiais",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Golovin",
+          "motivo": "gémeo (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Vanderson",
+          "motivo": "castigo/gémeo (fontes divergem)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
+      ],
+      "valido_ate": "2026-12-18"
     }
   },
   "jogos": {
