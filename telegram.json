@@ -5940,7 +5940,12 @@
    "texto": "🏆 <b>CARABAO CUP – QUARTA 16/12</b>\nLiverpool x Bournemouth | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.47</b> (estimativa nas casas)\n\n📊 Golos esperados: Liverpool 1.9 – Bournemouth 1.4\n📊 Liverpool: 3 vitórias nos últimos 6 jogos, xG 14.3 contra 8.6\n📊 Bournemouth: 3 vitórias nos últimos 6 jogos, xG 11.6 contra 10.6\n🚑 Liverpool sem Ekitike, Bradley, Dijk, Gravenberch\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-16T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-16T17:00:00"
+   "enviar_a": "2026-12-16T17:00:00",
+   "admin_msgs": {
+    "5575304800": 3326,
+    "5728356568": 3327
+   },
+   "admin_msg": 3326
   },
   {
    "pid": "1604495262",
@@ -6029,7 +6034,12 @@
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Sp Lisbon x Athletico-PR: Mais de 2.5 golos (@1.31)\n• Liverpool x Bournemouth: Ambas marcam (@1.47)\n\n💰 Odd total: <b>1.93</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-16T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-16T17:00:00"
+   "enviar_a": "2026-12-16T17:00:00",
+   "admin_msgs": {
+    "5575304800": 3328,
+    "5728356568": 3329
+   },
+   "admin_msg": 3328
   },
   {
    "pid": "1604495265",
@@ -6072,7 +6082,12 @@
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Napoli x Fiorentina: Ambas marcam (@1.69)\n   <i>↳ golos esperados 1.6 – 1.1</i>\n• Liverpool x Bournemouth: Mais de 2.5 golos (@1.59)\n   <i>↳ golos esperados 1.9 – 1.4</i>\n\n💰 Odd total: <b>2.69</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-16T20:00:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-16T17:00:00"
+   "enviar_a": "2026-12-16T17:00:00",
+   "admin_msgs": {
+    "5575304800": 3330,
+    "5728356568": 3331
+   },
+   "admin_msg": 3330
   },
   {
    "pid": "1604495266",
@@ -6151,7 +6166,12 @@
    "expira": "2026-12-16T20:00:00",
    "estado": "pendente",
    "enviar_a": "2026-12-16T17:00:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 3332,
+    "5728356568": 3333
+   },
+   "admin_msg": 3332
   }
  ],
  "ultimo_resumo": 549,
