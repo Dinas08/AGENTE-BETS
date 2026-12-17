@@ -59,6 +59,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
+- 2026-12-17 · Conferência/Liga Europa (quinta 17/12): casa a 50-55% com dados limitados 0/3 (Borac 0-6 Riga, Craiova 0-3 København, Midtjylland 0-0 Hajduk) e favoritos a 69% com domínio sem golos (AGF 0-0 em Andorra, Ajax 1-2 Getafe com 4 baixas e vermelho). BTTS 8/18. Se se repetir na próxima quinta: casa com dados limitados ≤50% e Mais 2.5/BTTS ≤55%.
+
 - 2026-12-15 · Taças com rotação e favorito esmagador (Man City 5-0 Bradford, Bologna 1-1 Palermo): BTTS a 53-64% e cantos Mais 9.5 a 50-79% falharam 4/4. Teto de 58% em cantos e não usar BTTS como principal; junta-se à lição de rotação em taças.
 
 - 2026-12-12 · Treinador novo (Marítimo 1-2 Rio Ave, estreia de J. Pereira; Estoril, último, 2-0 ao 4.º Santa Clara): o jogo do treinador novo e as equipas de fundo da tabela dão reação imprevisível. 2 casos; ainda sem ação, observar se se repete.
