@@ -493,6 +493,17 @@
    "duracao": 62.9,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261217_taca_porto_benfica_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-17T10:24",
+   "tipo": "antevisao",
+   "tema": "Taça: o Porto de Liga 3 aos penáltis e o treinador campeão que o espera em Leiria (e o Benfica na Luz)",
+   "match_id": "20261217-TP-uniaoleiria-porto",
+   "hora": "18:00",
+   "duracao": 61.4,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
