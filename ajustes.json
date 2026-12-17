@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "equipas": {
     "Dortmund": {
       "golos_marcados": -4,
@@ -806,11 +806,16 @@
     "Bayern Munich": {
       "golos_marcados": -12,
       "golos_sofridos": 10,
-      "motivo": "Kane, Musiala, Saibari, Laimer, Neuer, Gnabry fora; Kimmich castigado; Olise dúvida (6º grande desfalcado) (12/12)",
+      "motivo": "Kane (até meados de fev.), Musiala, Neuer, Saibari, Laimer fora; Kimmich 3 jogos de castigo (recurso rejeitado); Olise dúvida (pé) (17/12)",
       "ausentes": [
         {
           "jogador": "Harry Kane",
           "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Musiala",
+          "motivo": "lesão muscular (5 jogos fora)",
           "importancia": "titular"
         },
         {
@@ -819,18 +824,18 @@
           "importancia": "titular"
         },
         {
-          "jogador": "Musiala",
+          "jogador": "Saibari",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Laimer",
           "motivo": "lesão",
           "importancia": "titular"
         },
         {
           "jogador": "Kimmich",
-          "motivo": "castigo (vermelho)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Laimer",
-          "motivo": "lesão",
+          "motivo": "castigo (3 jogos, recurso rejeitado)",
           "importancia": "titular"
         },
         {
@@ -840,6 +845,8 @@
         }
       ],
       "fontes": [
+        "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-werder-bremen-prediction-team-news-lineups_611321.html",
+        "https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612",
         "https://www.goal.com/de/sportwetten/tipps/hoffenheim-bayern-munich-tipp-13-12-2026/A%3Abltc3e78c8730de119a"
       ],
       "valido_ate": "2026-12-20"
@@ -883,7 +890,7 @@
     "Werder Bremen": {
       "golos_marcados": -3,
       "golos_sofridos": 4,
-      "motivo": "7 baixas: Deman, Weiser, Stage, Musah, Alvero, Ndiaye, Agu; Stark doente (12/12)",
+      "motivo": "7 baixas (Deman, Weiser, Stage, Agu...); Friedl (capitão) castigado; Stark doente (17/12)",
       "ausentes": [
         {
           "jogador": "Jens Stage",
@@ -909,9 +916,15 @@
           "jogador": "Niklas Stark",
           "motivo": "doente (dúvida)",
           "importancia": "titular"
+        },
+        {
+          "jogador": "Marco Friedl",
+          "motivo": "castigo (capitão)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
+        "https://khelnow.com/football/bayern-munich-vs-werder-bremen-preview-bundesliga-202612",
         "https://www.werder.de/news/maenner/2026-2027/personal-leverkusen-11122026",
         "https://www.sportsmole.co.uk/football/werder-bremen/preview/werder-bremen-vs-b-leverkusen-prediction-team-news-lineups_611055.html"
       ],
@@ -1041,9 +1054,15 @@
           "jogador": "Sutalo",
           "motivo": "lesão",
           "importancia": "rotação"
+        },
+        {
+          "jogador": "Zaccagni",
+          "motivo": "dúvida (avaliado até ao fim)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
+        "https://www.sportintvoggi.it/calcio/frosinone-lazio-probabili-formazioni/17/12/2026/",
         "https://sport.sky.it/calcio/serie-a/2026/12/11/lazio-roma-probabili-formazioni-15-giornata"
       ],
       "valido_ate": "2026-12-20"
@@ -1080,9 +1099,9 @@
       "valido_ate": "2026-12-20"
     },
     "Benfica": {
-      "golos_marcados": -4,
+      "golos_marcados": -6,
       "golos_sofridos": 2,
-      "motivo": "Taça vs Tondela: Tomás Araújo e Durán cumpriram o castigo (só falharam o Braga); Barreiro longa duração; Lenglet/Bah dúvida; rotação provável (16/12)",
+      "motivo": "Marco Silva assume rotação vs Tondela; Barreiro (cruzado) fora; Lenglet/Bah dúvida; Durán e T. Araújo disponíveis (17/12)",
       "ausentes": [
         {
           "jogador": "Barreiro",
@@ -1101,6 +1120,8 @@
         }
       ],
       "fontes": [
+        "https://www.tsf.pt/desporto/artigo/marco-silva-assume-rotacao-no-onze-do-benfica-frente-ao-tondela/18159580",
+        "https://observador.pt/prognosticos/onde-assistir-benfica-tondela-17-12/",
         "https://observador.pt/2026/12/13/marco-silva-deixa-duvidas-sobre-bah-e-lenglet-e-critica-castigo-de-duran/"
       ],
       "valido_ate": "2026-12-20"
@@ -1215,42 +1236,39 @@
       "valido_ate": "2026-12-20"
     },
     "Inter": {
-      "golos_marcados": -5,
-      "golos_sofridos": 4,
-      "motivo": "Bastoni, Carlos Augusto, Calhanoglu, Zielinski fora; Thuram dúvida; Bisseck fora da convocatória (13/12)",
+      "golos_marcados": -4,
+      "golos_sofridos": 3,
+      "motivo": "Calhanoglu, Carlos Augusto, Zielinski fora; Barella castigado; Bastoni e Thuram recuperados (Thuram talvez suplente) (17/12)",
       "ausentes": [
         {
-          "jogador": "Bastoni",
-          "motivo": "lesão",
+          "jogador": "Calhanoglu",
+          "motivo": "lesão muscular",
           "importancia": "titular"
         },
         {
           "jogador": "Carlos Augusto",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Calhanoglu",
-          "motivo": "lesão",
+          "motivo": "gémeo",
           "importancia": "titular"
         },
         {
           "jogador": "Zielinski",
-          "motivo": "lesão",
+          "motivo": "esporão calcâneo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Barella",
+          "motivo": "castigo",
           "importancia": "titular"
         },
         {
           "jogador": "Thuram",
-          "motivo": "fadiga (dúvida)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Bisseck",
-          "motivo": "fora da convocatória (acidente)",
-          "importancia": "titular"
+          "motivo": "fadiga, deve ir ao banco",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
+        "https://tuttosport.com/news/calcio/serie-a/inter/2026/12/16-153345306/inter_chivu_recupera_due_titolari_ma_non_avr_tre_big_contro_il_lecce",
+        "https://www.tuttosport.com/news/calcio/serie-a/2026/12/17-153358099/lecce-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a",
         "https://sport.sky.it/calcio/serie-a/2026/12/12/inter-torino-probabili-formazioni-15-giornata"
       ],
       "valido_ate": "2026-12-20"
@@ -1258,7 +1276,7 @@
     "Brighton": {
       "golos_marcados": -5,
       "golos_sofridos": 4,
-      "motivo": "Dunk (anca), Ferguson, Mitoma, Yalcouye fora; Hürzeler deve rodar na Conferência com Ipswich a seguir (15/12)",
+      "motivo": "Dunk (anca, recaída), Ferguson, Mitoma, Yalcouye, Yohanna fora; rotação provável com Ipswich a seguir (17/12)",
       "ausentes": [
         {
           "jogador": "Lewis Dunk",
@@ -1279,9 +1297,16 @@
           "jogador": "Malick Yalcouye",
           "motivo": "lesão",
           "importancia": "rotação"
+        },
+        {
+          "jogador": "Zadok Yohanna",
+          "motivo": "lesão",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
+        "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-confirms-re-injury-blow-for-brighton-star-ahead-of-panathinaikos-and-ipswich-9511703",
+        "https://dave.sport/news/panathinaikos-v-brighton-injury-news/",
         "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/mitoma-dunk-ferguson-brighton-injury-list-in-full-and-return-dates-ahead-of-panathinaikos-and-ipswich-9507101"
       ],
       "valido_ate": "2026-12-20"
@@ -1289,7 +1314,7 @@
     "Everton": {
       "golos_marcados": -3,
       "golos_sofridos": 0,
-      "motivo": "Barry (tornozelo) dúvida; Nørgaard fora; Moyes castigado na linha lateral; rotação em Fleetwood (15-16/12)",
+      "motivo": "Barry (tornozelo) dúvida; Nørgaard fora; Moyes castigado na linha lateral; rotação em Fleetwood (15-16/12); Irvine no banco (Moyes suspenso), só 17 jogadores de campo aptos (17/12)",
       "ausentes": [
         {
           "jogador": "Nørgaard",
@@ -1303,6 +1328,7 @@
         }
       ],
       "fontes": [
+        "https://particle.news/story/david-moyes-barred-from-dugout-for-evertons-carabao-cup-trip-to-fleetwood",
         "https://thefalse9.com/2026/12/fleetwood-town-vs-everton-lineups-team-news-barry-moyes-17-december.html"
       ],
       "valido_ate": "2026-12-20"
@@ -1670,17 +1696,17 @@
     "Porto": {
       "golos_marcados": -5,
       "golos_sofridos": 4,
-      "motivo": "Farioli prepara dupla rotação para Leiria: Diogo Costa e Kiwior poupados, Cláudio Ramos na baliza; Vasco Sousa fora, Giménez limitado (15/12)",
+      "motivo": "Rotação em Leiria (Cláudio Ramos na baliza, Kiwior poupado); Giménez fora (tornozelo); Smalling e Moura regressam (17/12)",
       "ausentes": [
+        {
+          "jogador": "Giménez",
+          "motivo": "tornozelo esquerdo (fora)",
+          "importancia": "titular"
+        },
         {
           "jogador": "Vasco Sousa",
           "motivo": "lesão",
           "importancia": "rotação"
-        },
-        {
-          "jogador": "Giménez",
-          "motivo": "treino condicionado (dúvida)",
-          "importancia": "titular"
         },
         {
           "jogador": "Diogo Costa",
@@ -1694,6 +1720,7 @@
         }
       ],
       "fontes": [
+        "https://www.ojogo.pt/futebol/artigo/leiria-fc-porto-gimenez-de-fora-moura-e-smalling-convocados/18159551",
         "https://www.abola.pt/noticias/espelho-de-diogo-costa-e-kiwior-farioli-prepara-dupla-rotacao-para-leiria-2026121515575899410",
         "https://www.ojogo.pt/futebol/artigo/fc-porto-inicia-preparacao-para-a-taca-de-portugal-com-dois-nomes-no-boletim-clinico/18158794"
       ],
@@ -1806,9 +1833,15 @@
           "jogador": "Michel Balikwisha",
           "motivo": "muscular",
           "importancia": "titular"
+        },
+        {
+          "jogador": "Siebe Van der Heyden",
+          "motivo": "lesão muscular (teste de aptidão)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
+        "https://www.newsminimalist.com/articles/aa-gent-defender-siebe-van-der-heyden-faces-fitness-test-for-sk-brann-clash-2e612170",
         "https://sports.yahoo.com/soccer/articles/preview-gent-vs-brann-team-195000812.html"
       ],
       "valido_ate": "2026-12-20"
@@ -1869,6 +1902,53 @@
         "https://www.sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
       ],
       "valido_ate": "2026-12-18"
+    },
+    "Willem II": {
+      "golos_marcados": 0,
+      "golos_sofridos": 2,
+      "motivo": "Hoogma (joelho) e Lachkar (virilha) fora; Didillon-Hödl, Stam, Van Aalst dúvida (17/12)",
+      "ausentes": [
+        {
+          "jogador": "Justin Hoogma",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Amine Lachkar",
+          "motivo": "virilha",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Delanghe",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
+      ],
+      "valido_ate": "2026-12-19"
+    },
+    "Telstar": {
+      "golos_marcados": -2,
+      "golos_sofridos": 0,
+      "motivo": "Owusu e Caschili fora; Valk, Seedorf, Demircan a regressar (17/12)",
+      "ausentes": [
+        {
+          "jogador": "Tyrone Owusu",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Gabi Caschili",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://news.bet365.nl/nl-nl/article/telstar-willem-ii-opstellingen-voorspellingen-en-tv-zender/2026121523525154427"
+      ],
+      "valido_ate": "2026-12-19"
     }
   },
   "jogos": {
