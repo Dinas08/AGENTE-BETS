@@ -17,3 +17,5 @@
 - 08/12/2026 (Champions): 3-5 em casa com Slavia (79%, desfecho a 8%). Sem Kane, Musiala, Neuer, Laimer, Gnabry e Davies; 13-1 em cantos mas sofreu 5. Erro de leitura: com 5+ titulares fora, favorito ≤55-60% e +10 a +15% nos golos sofridos sem Neuer. 5.º caso de grande desfalcado.
 
 - 13/12/2026 (Bundesliga): 1-3 em Hoffenheim (49% fora, Mais 2.5 72% acertou). 7.º caso de grande desfalcado: mesmo a ≤50% perdeu. Sem Kane/Neuer/etc., tratar como ≤45% fora e +10 a +15% nos sofridos.
+
+- 18/12: 2-0 Werder (67%). Falhou Mais 2.5 (71%), BTTS e cantos (8-1) com Kane, Musiala, Neuer, Laimer e Kimmich fora: jogo gerido. Descontar Mais 2.5 quando o plantel está desfalcado.

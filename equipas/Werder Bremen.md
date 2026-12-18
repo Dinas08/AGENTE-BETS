@@ -14,3 +14,5 @@
 
 ## 2026-11-27
 - 3-3 M'gladbach com 7 ausentes e 63% previsto: ajuste curto para tantas baixas. Erro de leitura.
+
+- 18/12: 0-2 Bayern com 7 baixas e Friedl castigado; BTTS falhou. Equipa desfalcada marca pouco fora.

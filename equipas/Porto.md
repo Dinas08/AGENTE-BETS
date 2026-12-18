@@ -12,3 +12,5 @@
 - 2026-12-05: 2-2 em Santa Clara (66%, cantos 5-12): jogo aberto, defesa a ceder golos; Menos 2.5 não usar.
 
 - 2026-12-09 (Champions): Porto 2-1 Liverpool: 1.ª vitória em Inglaterra, golos aos 80 e 89 (xG 1.44); defesa sólida (-8% sofridos).
+
+- 18/12: 2-0 em Leiria (Taça, 77%) com rotação: Mais 2.5 (67%) e BTTS falharam. Em taça com rotação o Porto vence curto.
