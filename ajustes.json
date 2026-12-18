@@ -1,14 +1,19 @@
 {
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "equipas": {
     "Dortmund": {
-      "golos_marcados": -4,
-      "golos_sofridos": 6,
-      "motivo": "Defesa e meio-campo desfalcados (Kobel GK, Can, Inácio, Lerma, Konstantelias, Reggiani, Sabitzer); Anton doente (11/12)",
+      "golos_marcados": -6,
+      "golos_sofridos": 7,
+      "motivo": "Nmecha castigado (5.º amarelo) + Kobel, Can, Inácio, Reggiani, Konstantelias fora; Sabitzer e Svensson dúvida (18/12)",
       "ausentes": [
         {
+          "jogador": "Nmecha",
+          "motivo": "castigo (5 amarelos)",
+          "importancia": "titular"
+        },
+        {
           "jogador": "Kobel",
-          "motivo": "artroscopia ao joelho",
+          "motivo": "operação ao joelho (GR)",
           "importancia": "titular"
         },
         {
@@ -18,119 +23,78 @@
         },
         {
           "jogador": "Inácio",
-          "motivo": "menisco",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Lerma",
-          "motivo": "muscular",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Konstantelias",
-          "motivo": "ligamento cruzado",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Reggiani",
-          "motivo": "pé",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Sabitzer",
-          "motivo": "gémeo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Anton",
-          "motivo": "doente",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.augsburg-journal.de/sport/fca/fc-augsburg-vor-dortmund-spiel-bvb-plagen-verletzungs-und-personalsorgen-115858256",
-        "https://www.kicker.de/dortmund-gegen-augsburg-2026-bundesliga-5226917/aufstellung"
-      ],
-      "valido_ate": "2026-12-18"
-    },
-    "Augsburg": {
-      "golos_marcados": -4,
-      "golos_sofridos": 4,
-      "motivo": "Mounié (avançado), Gouweleeuw e Matsima (defesas) fora; aprendizagem já soma +11% ataque (11/12)",
-      "ausentes": [
-        {
-          "jogador": "Mounié",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Gouweleeuw",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Matsima",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Banks",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://sports.yahoo.com/soccer/articles/baum-tight-lipped-squad-health-151600145.html"
-      ],
-      "valido_ate": "2026-12-18"
-    },
-    "FC Koln": {
-      "golos_marcados": -6,
-      "golos_sofridos": 6,
-      "motivo": "Dallinga (avançado, cruzado), Skhiri, Hübers, Schmied e Castro-Montes fora (11/12)",
-      "ausentes": [
-        {
-          "jogador": "Dallinga",
-          "motivo": "ligamento cruzado",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Skhiri",
-          "motivo": "tornozelo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Hübers",
           "motivo": "joelho",
           "importancia": "titular"
         },
         {
-          "jogador": "Schmied",
-          "motivo": "muscular",
+          "jogador": "Reggiani",
+          "motivo": "lesão",
           "importancia": "titular"
         },
         {
-          "jogador": "Castro-Montes",
-          "motivo": "gémeo",
+          "jogador": "Konstantelias",
+          "motivo": "joelho",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Sabitzer",
+          "motivo": "dúvida",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.sportsmole.co.uk/football/fc-koln/preview/fc-koln-vs-rb-leipzig-prediction-team-news-lineups_610963.html",
-        "https://rblive.de/news/bundesliga-am-sonntag-koeln-gegen-rb-leipzig-mit-xxl-personalsorgen-4194035"
+        "https://www.sportsmole.co.uk/football/rb-leipzig/bundesliga-title-race/preview/rb-leipzig-vs-dortmund-prediction-team-news-lineups_611414.html",
+        "https://www.fussballnationalmannschaft.net/aufstellung-leipzig-bvb-bundesliga-123357757.html"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
-    "RB Leipzig": {
-      "golos_marcados": -4,
-      "golos_sofridos": 2,
-      "motivo": "Ouedraogo, Seiwald e Guiu fora; Esteve dúvida (11/12)",
+    "Augsburg": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Matsima dúvida (dentista), Mounié, Banks fora; Kömür/Seol gripe (18/12)",
       "ausentes": [
         {
-          "jogador": "Ouedraogo",
-          "motivo": "ombro",
+          "jogador": "Banks",
+          "motivo": "joelho",
           "importancia": "titular"
         },
+        {
+          "jogador": "Mounié",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-sc-paderborn-prediction-team-news-lineups_611420.html"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "FC Koln": {
+      "golos_marcados": 0,
+      "golos_sofridos": 4,
+      "motivo": "Schwäbe (GR) fora, Zieler no golo; Skhiri (sindesmose) fora; Ache pode regressar (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Schwäbe",
+          "motivo": "costas (GR)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Skhiri",
+          "motivo": "sindesmose",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.bundle.app/de/sport/vorsichtsmanahme-nach-ruckenproblemen-schwabe-fehlt-koln-auch-gegen-mainz-567E5B67-9012-580C-83B0-D6D1BAE0B87A"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "RB Leipzig": {
+      "golos_marcados": -3,
+      "golos_sofridos": 1,
+      "motivo": "Seiwald (até fim do ano), Guiu e Ouédraogo fora; Lukeba e Estève regressam (18/12)",
+      "ausentes": [
         {
           "jogador": "Seiwald",
           "motivo": "gémeo",
@@ -138,19 +102,19 @@
         },
         {
           "jogador": "Guiu",
-          "motivo": "coxa",
+          "motivo": "isquiotibiais",
           "importancia": "rotação"
         },
         {
-          "jogador": "Esteve",
-          "motivo": "cabeça (dúvida)",
-          "importancia": "titular"
+          "jogador": "Ouédraogo",
+          "motivo": "ombro (operado)",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.kicker.de/koeln-gegen-leipzig-2026-bundesliga-5226923/aufstellung"
+        "https://www.sportsmole.co.uk/football/rb-leipzig/bundesliga-title-race/preview/rb-leipzig-vs-dortmund-prediction-team-news-lineups_611414.html"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Stuttgart": {
       "golos_marcados": -5,
@@ -273,44 +237,29 @@
       "valido_ate": "2026-12-18"
     },
     "Man City": {
-      "golos_marcados": -8,
+      "golos_marcados": 0,
       "golos_sofridos": 0,
-      "motivo": "Maresca anuncia rotação total vs League One (Foden, Cherki, Semenyo entram); Kovacic fora (15/12)",
+      "motivo": "Só Kovacic fora (muscular); plantel quase completo (treinador Maresca) (18/12)",
       "ausentes": [
         {
           "jogador": "Kovacic",
           "motivo": "muscular",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Cherki",
-          "motivo": "dúvida",
-          "importancia": "titular"
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.dazn.com/en-US/news/soccer/manchester-city-vs-bradford-city-team-news-enzo-maresca-phil-foden-rayan-cherki/139mo3pfoui5v12hcmpdb0t5u0"
+        "https://www.mancity.com/news/mens/city-v-hull-match-preview-pl-19-dec-63932956"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Liverpool": {
       "golos_marcados": -5,
       "golos_sofridos": 4,
-      "motivo": "Ekitike, Bradley, Leoni fora; Van Dijk poupado, Gravenberch ainda recupera; Mac Allister e Barcola regressam de castigo; rotação (15-16/12)",
+      "motivo": "Ekitike (Aquiles), Gravenberch (calcanhar) e Endo fora; Van Dijk dúvida (joelho); Mac Allister regressa (18/12)",
       "ausentes": [
         {
           "jogador": "Ekitike",
           "motivo": "Aquiles",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Bradley",
-          "motivo": "joelho",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Van Dijk",
-          "motivo": "joelho (dúvida)",
           "importancia": "titular"
         },
         {
@@ -319,74 +268,95 @@
           "importancia": "titular"
         },
         {
-          "jogador": "Leoni",
-          "motivo": "lesão",
-          "importancia": "suplente"
+          "jogador": "Endo",
+          "motivo": "lesão (até janeiro)",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Van Dijk",
+          "motivo": "joelho (dúvida)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://sports.yahoo.com/soccer/articles/liverpool-suffer-major-injury-scare-155000926.html",
-        "https://m.dongqiudi.com/en/news/388819"
+        "https://uk.sports.yahoo.com/news/eleven-players-miss-liverpool-vs-070000693.html",
+        "https://www.squawka.com/en/news/liverpool-vs-tottenham-team-news-predicted-lineups-19-12-26/"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Leeds": {
-      "golos_marcados": -5,
+      "golos_marcados": -3,
       "golos_sofridos": 0,
-      "motivo": "Daniel James e Mateo Joseph fora; Okafor dúvida (11/12)",
+      "motivo": "Aaronson (pé) fora; Joseph só em janeiro; Stach regressa; Calvert-Lewin e Okafor a avaliar (18/12)",
       "ausentes": [
         {
-          "jogador": "Daniel James",
-          "motivo": "isquiotibiais",
+          "jogador": "Aaronson",
+          "motivo": "pé",
           "importancia": "titular"
         },
         {
           "jogador": "Mateo Joseph",
-          "motivo": "lesão",
-          "importancia": "titular"
+          "motivo": "lesão (até final do ano)",
+          "importancia": "rotação"
         },
         {
-          "jogador": "Okafor",
-          "motivo": "gémeo (dúvida)",
+          "jogador": "Calvert-Lewin",
+          "motivo": "dúvida",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://tribuna.com/en/blogs/liverpool-vs-leeds-what-andoni-iraola-needs-to-fix-by-saturd"
+        "https://creativezone.whoscored.com/matches/1983706/preview/england-premier-league-2026-2027-leeds-fulham"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Fulham": {
-      "golos_marcados": 0,
-      "golos_sofridos": 4,
-      "motivo": "Bassey suspenso; Andersen e Smith Rowe dúvida (10/12)",
+      "golos_marcados": -4,
+      "golos_sofridos": 2,
+      "motivo": "Joshua King fora (4-6 semanas); Smith Rowe dúvida (anca); Bassey de volta; Sessegnon e Bobb fora (18/12)",
       "ausentes": [
         {
-          "jogador": "Bassey",
-          "motivo": "castigo (amarelos)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Andersen",
-          "motivo": "dúvida",
+          "jogador": "Joshua King",
+          "motivo": "tornozelo (4-6 semanas)",
           "importancia": "titular"
         },
         {
           "jogador": "Smith Rowe",
-          "motivo": "dúvida",
+          "motivo": "anca (dúvida)",
           "importancia": "titular"
+        },
+        {
+          "jogador": "Sessegnon",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Bobb",
+          "motivo": "lesão",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://lastwordonsports.com/football/2026/12/10/fpl-gameweek-15-injury-tracker/"
+        "https://creativezone.whoscored.com/matches/1983706/preview/england-premier-league-2026-2027-leeds-fulham",
+        "https://thefalse9.com/2026/12/leeds-vs-fulham-lineups-team-news-calvert-lewin-stach-19-december.html"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Brentford": {
       "golos_marcados": -3,
-      "golos_sofridos": 3,
-      "motivo": "Callum Wilson e Nathan Collins fora; Henry e Furo dúvida (10/12)",
+      "golos_sofridos": 4,
+      "motivo": "Yarmoliuk (cabeça) e Ajer (doente) dúvida; Wilson, Collins e outros fora (18/12)",
       "ausentes": [
+        {
+          "jogador": "Yarmoliuk",
+          "motivo": "traumatismo craniano (dúvida)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Ajer",
+          "motivo": "doente (dúvida)",
+          "importancia": "titular"
+        },
         {
           "jogador": "Callum Wilson",
           "motivo": "lesão",
@@ -396,17 +366,13 @@
           "jogador": "Nathan Collins",
           "motivo": "lesão",
           "importancia": "titular"
-        },
-        {
-          "jogador": "Rico Henry",
-          "motivo": "dúvida",
-          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://lastwordonsports.com/football/2026/12/10/fpl-gameweek-15-injury-tracker/"
+        "https://www.brentfordfc.com/en/news/match-previews-brentford-v-newcastle-united-premier-league-19-12-2026",
+        "https://dave.sport/news/brentford-v-newcastle-injury-news/"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Sp Lisbon": {
       "golos_marcados": -4,
@@ -433,50 +399,66 @@
     "Gil Vicente": {
       "golos_marcados": 0,
       "golos_sofridos": 3,
-      "motivo": "Elimbi (defesa) e Tchaptchet fora",
+      "motivo": "Esgaio castigado (5.º amarelo); Tchaptchet e Elimbi fora; Lausen dúvida (18/12)",
       "ausentes": [
         {
-          "jogador": "Elimbi",
-          "motivo": "muscular",
+          "jogador": "Esgaio",
+          "motivo": "castigo (5 amarelos)",
           "importancia": "titular"
         },
         {
           "jogador": "Tchaptchet",
           "motivo": "lesão",
           "importancia": "rotação"
+        },
+        {
+          "jogador": "Elimbi",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Lausen",
+          "motivo": "ombro (dúvida)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://creativezone.whoscored.com/matches/1997689/preview/portugal-liga-portugal-2026-2027-gil-vicente-sporting-cp"
+        "https://diadejogo.pt/noticias/gil-vicente-reavalia-lausen-a-pensar-no-alverca-2026-12-15",
+        "https://sapo.pt/artigo/gil-vicente-x-fc-alverca-antevisao-ausencias-e-onzes-provaveis-69b4a18de4b4028ed2188816"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Barcelona": {
-      "golos_marcados": -7,
+      "golos_marcados": -10,
       "golos_sofridos": 0,
-      "motivo": "Yamal, Pedri e De Jong fora (Yamal e De Jong até final de 2026); Bernal e Cancelo de volta (11/12)",
+      "motivo": "Yamal (rotura muscular), Christensen, Bardghji fora; De Jong e Pedri a recuperar; favorito a 93% com baixas (lição ≥90%) (18/12)",
       "ausentes": [
         {
           "jogador": "Lamine Yamal",
-          "motivo": "lesão",
+          "motivo": "rotura muscular",
           "importancia": "titular"
+        },
+        {
+          "jogador": "Christensen",
+          "motivo": "muscular",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Bardghji",
+          "motivo": "ligamento cruzado",
+          "importancia": "rotação"
         },
         {
           "jogador": "Pedri",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Frenkie de Jong",
-          "motivo": "lesão",
+          "motivo": "virilha (perto de regressar)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.futbolfantasy.com/laliga/noticias/156972-posibles-alineaciones-y-previa-fantasy-del-malaga-barcelona",
-        "https://khelnow.com/football/malaga-vs-barcelona-preview-laliga-202612"
+        "https://sports.yahoo.com/soccer/articles/preview-barcelona-vs-real-sociedad-190000875.html",
+        "https://100noticias.tv/deportes/142495-barcelona-lesiones-previa-real-sociedad/"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Malaga": {
       "golos_marcados": -3,
@@ -505,31 +487,35 @@
       "valido_ate": "2026-12-18"
     },
     "Villarreal": {
-      "golos_marcados": 0,
-      "golos_sofridos": 4,
-      "motivo": "Renato Veiga e Saliba (defesas) fora; Buchanan dúvida (11/12; fontes divergem)",
+      "golos_marcados": -2,
+      "golos_sofridos": 0,
+      "motivo": "Buchanan, Saliba, Diatta fora; Renato Veiga dúvida (18/12)",
       "ausentes": [
         {
-          "jogador": "Renato Veiga",
+          "jogador": "Buchanan",
           "motivo": "lesão",
           "importancia": "titular"
         },
         {
           "jogador": "Saliba",
           "motivo": "lesão",
-          "importancia": "titular"
+          "importancia": "rotação"
         },
         {
-          "jogador": "Buchanan",
-          "motivo": "muscular (dúvida)",
+          "jogador": "Diatta",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Renato Veiga",
+          "motivo": "joelho (dúvida)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://legalbet.es/centro-apuestas/villarreal-rayo-vallecano-13-12-2026/",
-        "https://asesoriasfantasy.com/previa-fantasy-jornada-16-villarreal-vs-rayo-vallecano/"
+        "https://www.futbolfantasy.com/laliga/noticias/157720-posibles-alineaciones-y-previa-fantasy-del-osasuna-villarreal"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Vallecano": {
       "golos_marcados": 0,
@@ -591,29 +577,19 @@
     },
     "Ein Frankfurt": {
       "golos_marcados": 0,
-      "golos_sofridos": 5,
-      "motivo": "Robin Koch (central, operado) e Højlund fora; Doan dúvida (11/12)",
+      "golos_sofridos": 3,
+      "motivo": "Capitão Koch fora (lesão/operação); Atubolu (vírus) deve jogar (18/12)",
       "ausentes": [
         {
           "jogador": "Robin Koch",
-          "motivo": "coxa (cirurgia)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Højlund",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Doan",
-          "motivo": "tornozelo (dúvida)",
+          "motivo": "operação",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://bmg-news.de/gladbach-honorat-ausfall-frankfurt/"
+        "https://hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--eintracht-mit-horror-bilanz-in-leverkusen,bundesliga-ticker-104.html"
       ],
-      "valido_ate": "2026-12-18"
+      "valido_ate": "2026-12-21"
     },
     "Estoril": {
       "golos_marcados": 0,
@@ -933,23 +909,28 @@
     "Leverkusen": {
       "golos_marcados": 0,
       "golos_sofridos": 4,
-      "motivo": "Medina castigado (6 jogos) e Andrich lesionado (12/12)",
+      "motivo": "Medina disponível de novo; Andrich (gémeo), Eichhorn e Terrier fora (18/12)",
       "ausentes": [
         {
-          "jogador": "Facundo Medina",
-          "motivo": "castigo (conduta violenta)",
+          "jogador": "Andrich",
+          "motivo": "gémeo",
           "importancia": "titular"
         },
         {
-          "jogador": "Robert Andrich",
-          "motivo": "gémeo",
-          "importancia": "titular"
+          "jogador": "Eichhorn",
+          "motivo": "em recuperação",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Terrier",
+          "motivo": "coxa",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.sportsmole.co.uk/football/werder-bremen/preview/werder-bremen-vs-b-leverkusen-prediction-team-news-lineups_611055.html"
+        "https://www.fussballnationalmannschaft.net/aufstellung-leverkusen-frankfurt-bundesliga-123357776.html"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Lyon": {
       "golos_marcados": -10,
@@ -1038,39 +1019,29 @@
     "Lazio": {
       "golos_marcados": -3,
       "golos_sofridos": 2,
-      "motivo": "Dele-Bashiru castigado; Marusic e Sutalo fora (12/12)",
+      "motivo": "Sutalo fora; Zaccagni (joelho) dúvida mas deve jogar; fontes recentes não dão castigados (treinador Gattuso) (18/12)",
       "ausentes": [
-        {
-          "jogador": "Dele-Bashiru",
-          "motivo": "castigo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Marusic",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
         {
           "jogador": "Sutalo",
           "motivo": "lesão",
-          "importancia": "rotação"
+          "importancia": "titular"
         },
         {
           "jogador": "Zaccagni",
-          "motivo": "dúvida (avaliado até ao fim)",
+          "motivo": "joelho (deve jogar)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.sportintvoggi.it/calcio/frosinone-lazio-probabili-formazioni/17/12/2026/",
-        "https://sport.sky.it/calcio/serie-a/2026/12/11/lazio-roma-probabili-formazioni-15-giornata"
+        "https://www.lazionews.eu/notizie/probabili-formazioni-frosinone-lazio/",
+        "https://www.radiosei.it/articolo/lazio-frosinone-probabili-formazioni"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-19"
     },
     "Roma": {
       "golos_marcados": -2,
       "golos_sofridos": 4,
-      "motivo": "Mancini (central, ligamentos) fora; Wesley, Rensch e Pellegrini fora (12/12)",
+      "motivo": "Gasperini castigado (banco com Gritti); Mancini, Wesley, Pellegrini, Molina fora; Rensch dúvida (18/12)",
       "ausentes": [
         {
           "jogador": "Mancini",
@@ -1083,20 +1054,31 @@
           "importancia": "titular"
         },
         {
-          "jogador": "Rensch",
-          "motivo": "longa duração",
+          "jogador": "Pellegrini",
+          "motivo": "lesão longa",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Molina",
+          "motivo": "lesão",
           "importancia": "rotação"
         },
         {
-          "jogador": "Pellegrini",
-          "motivo": "longa duração",
+          "jogador": "Rensch",
+          "motivo": "coxa (dúvida)",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Gasperini",
+          "motivo": "castigo (treinador, 2 jogos)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://sport.sky.it/calcio/serie-a/2026/12/11/lazio-roma-probabili-formazioni-15-giornata"
+        "https://www.vocegiallorossa.it/le-probabili-formazioni/probabili-formazioni-roma-juventus-288117",
+        "https://www.romanews.eu/roma-juventus-probabili-formazioni-dove-vederla/"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Benfica": {
       "golos_marcados": -6,
@@ -1205,10 +1187,15 @@
       "valido_ate": "2026-12-20"
     },
     "Valencia": {
-      "golos_marcados": -3,
-      "golos_sofridos": 3,
-      "motivo": "Dieng, Diego López, Canós e Jesús Vázquez fora (12/12)",
+      "golos_marcados": -5,
+      "golos_sofridos": 0,
+      "motivo": "Hugo Duro castigado (vermelho); Dieng e Diego López fora; Jesús Vázquez regressa (18/12)",
       "ausentes": [
+        {
+          "jogador": "Hugo Duro",
+          "motivo": "castigo (vermelho)",
+          "importancia": "titular"
+        },
         {
           "jogador": "Dieng",
           "motivo": "isquiotibiais",
@@ -1218,22 +1205,12 @@
           "jogador": "Diego López",
           "motivo": "joelho",
           "importancia": "titular"
-        },
-        {
-          "jogador": "Sergi Canós",
-          "motivo": "joelho",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Jesús Vázquez",
-          "motivo": "muscular",
-          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.futbolfantasy.com/laliga/noticias/156976-posibles-alineaciones-y-previa-fantasy-del-atletico-valencia"
+        "https://www.futbolfantasy.com/laliga/noticias/157701-posibles-alineaciones-y-previa-fantasy-del-valencia-espanyol"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Inter": {
       "golos_marcados": -4,
@@ -1407,9 +1384,9 @@
       "valido_ate": "2026-12-20"
     },
     "Coventry": {
-      "golos_marcados": -3,
+      "golos_marcados": -5,
       "golos_sofridos": 0,
-      "motivo": "Awoniyi fora (tornozelo); Wright e Eccles dúvida (13/12)",
+      "motivo": "Awoniyi, Eccles e Haji Wright fora (Wright já treina mas não está pronto) (18/12)",
       "ausentes": [
         {
           "jogador": "Awoniyi",
@@ -1417,15 +1394,21 @@
           "importancia": "titular"
         },
         {
+          "jogador": "Eccles",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
           "jogador": "Haji Wright",
-          "motivo": "dúvida",
+          "motivo": "lesão (a treinar)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.sportsmole.co.uk/football/coventry-city/injury-news/team-news/coventry-vs-aston-villa-injury-suspension-list-predicted-xis_611000.html"
+        "https://www.afcb.co.uk/news/2026/december/17/marco-rose-provides-injury-update-and-coventry-preview",
+        "https://thefalse9.com/2026/12/bournemouth-vs-coventry-lineups-team-news-kroupi-awoniyi-19-december.html"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Aston Villa": {
       "golos_marcados": 0,
@@ -1444,15 +1427,10 @@
       "valido_ate": "2026-12-20"
     },
     "Juventus": {
-      "golos_marcados": -4,
+      "golos_marcados": -3,
       "golos_sofridos": 3,
-      "motivo": "Kolo Muani castigado; Locatelli, Thuram, Cabal e Grabara fora (13/12)",
+      "motivo": "Kolo Muani regressa do castigo; Locatelli, Thuram, Grabara, Cabal, Milik fora (18/12)",
       "ausentes": [
-        {
-          "jogador": "Kolo Muani",
-          "motivo": "castigo",
-          "importancia": "titular"
-        },
         {
           "jogador": "Locatelli",
           "motivo": "lesão",
@@ -1465,14 +1443,24 @@
         },
         {
           "jogador": "Grabara",
+          "motivo": "lesão (GR)",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Cabal",
           "motivo": "lesão",
-          "importancia": "suplente"
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Milik",
+          "motivo": "lesão",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.tifojuventus.it/2026/12/12/juventus-monza-le-probabili-formazioni-spalletti-sceglie-conceicao-e-alajbegovic-dietro-woltemade-juric-punta-su-varela/"
+        "https://williamhillnews.it/calcio/serie-a-le-probabili-formazioni-della-16a-giornata-linter-senza-diouf-a-lecce-torna-kolo-muani-il-bologna-perde-ferguson/"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Monza": {
       "golos_marcados": -4,
@@ -1585,34 +1573,34 @@
     },
     "Espanol": {
       "golos_marcados": 0,
-      "golos_sofridos": 3,
-      "motivo": "El Hilali castigado; Moscardo e Calatrava lesão longa; dúvidas Urko e Hinojo (13/12)",
+      "golos_sofridos": 0,
+      "motivo": "El Hilali regressa; Moscardo e Calatrava (cruzado) fora; Kike García dúvida (18/12)",
       "ausentes": [
         {
-          "jogador": "El Hilali",
-          "motivo": "castigo (vermelho)",
-          "importancia": "titular"
-        },
-        {
           "jogador": "Moscardo",
-          "motivo": "cruzado",
+          "motivo": "ligamento cruzado",
           "importancia": "titular"
         },
         {
           "jogador": "Calatrava",
-          "motivo": "lesão longa",
-          "importancia": "rotação"
+          "motivo": "ligamento cruzado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Kike García",
+          "motivo": "dúvida",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.futbolfantasy.com/partidos/22603-espanyol-celta"
+        "https://www.futbolfantasy.com/laliga/noticias/157701-posibles-alineaciones-y-previa-fantasy-del-valencia-espanyol"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Mainz": {
-      "golos_marcados": 0,
+      "golos_marcados": -3,
       "golos_sofridos": 0,
-      "motivo": "Kohr e Katompa fora; Ruoppi dúvida (13/12)",
+      "motivo": "Kohr, Katompa e Potulski fora (18/12)",
       "ausentes": [
         {
           "jogador": "Kohr",
@@ -1623,12 +1611,17 @@
           "jogador": "Katompa",
           "motivo": "perna partida",
           "importancia": "rotação"
+        },
+        {
+          "jogador": "Potulski",
+          "motivo": "coxa",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/aufstellung"
+        "https://magazin.comunio.de/1-fsv-mainz-05-1-fc-koeln-voraussichtliche-aufstellungen-3/"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Freiburg": {
       "golos_marcados": 0,
@@ -1652,26 +1645,56 @@
       "valido_ate": "2026-12-20"
     },
     "Tottenham": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "Van de Ven, Maddison, Tonali disponíveis; Tel regressa; Udogie em recuperação (13/12)",
+      "golos_marcados": -3,
+      "golos_sofridos": 2,
+      "motivo": "Simons, Odobert, Savio e Mudryk fora; Adarabioyo (gémeo) dúvida; Tonali disponível (18/12)",
       "ausentes": [
         {
-          "jogador": "Udogie",
-          "motivo": "recuperação",
+          "jogador": "Xavi Simons",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Odobert",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Savio",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Mudryk",
+          "motivo": "indisponível",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Adarabioyo",
+          "motivo": "gémeo (dúvida)",
           "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.livescore.com/en/news/football/premier-league/de-zerbi-clears-van-de-ven-maddison-tonali-and-williams-barnett-for-hull-the-boy-hotspur/"
+        "https://www.squawka.com/en/news/liverpool-vs-tottenham-team-news-predicted-lineups-19-12-26/"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Hull": {
-      "golos_marcados": 0,
+      "golos_marcados": -4,
       "golos_sofridos": 0,
-      "motivo": "Stroud, Targett, Morita fora; Gelhardt/McBurnie regressam (13/12)",
+      "motivo": "McBurnie fora (~5 semanas); Stroud, Targett, Morita fora (18/12)",
       "ausentes": [
+        {
+          "jogador": "McBurnie",
+          "motivo": "lesão (5 semanas)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Stroud",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
         {
           "jogador": "Targett",
           "motivo": "lesão",
@@ -1681,17 +1704,12 @@
           "jogador": "Morita",
           "motivo": "lesão",
           "importancia": "titular"
-        },
-        {
-          "jogador": "Stroud",
-          "motivo": "lesão",
-          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://www.livescore.com/en/news/football/team/hull-city/daily/friday-hull-city-daily-news-20261211/"
+        "https://cityxtra.co.uk/match-coverage/manchester-city-vs-hull-city-premier-league-match-preview-team-news-head-to-head-how-to-watch"
       ],
-      "valido_ate": "2026-12-20"
+      "valido_ate": "2026-12-21"
     },
     "Porto": {
       "golos_marcados": -5,
@@ -1949,16 +1967,393 @@
         "https://news.bet365.nl/nl-nl/article/telstar-willem-ii-opstellingen-voorspellingen-en-tv-zender/2026121523525154427"
       ],
       "valido_ate": "2026-12-19"
+    },
+    "Newcastle": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Elanga e Willock regressam; Livramento fora (só 2027) (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Livramento",
+          "motivo": "lesão (2027)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.brentfordfc.com/en/news/match-previews-brentford-v-newcastle-united-premier-league-19-12-2026"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Sociedad": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Barrenetxea e Odriozola fora; Guedes dúvida (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Barrenetxea",
+          "motivo": "isquiotibiais",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Odriozola",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Guedes",
+          "motivo": "joelho (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://sports.yahoo.com/soccer/articles/preview-barcelona-vs-real-sociedad-190000875.html"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Frosinone": {
+      "golos_marcados": 0,
+      "golos_sofridos": 3,
+      "motivo": "Monterisi castigado; Birligea/Kvernadze incerto (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Monterisi",
+          "motivo": "castigo",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.lazionews.eu/notizie/probabili-formazioni-frosinone-lazio/"
+      ],
+      "valido_ate": "2026-12-19"
+    },
+    "Sevilla": {
+      "golos_marcados": 0,
+      "golos_sofridos": 3,
+      "motivo": "Carmona (fratura) e Alfon González (cruzado) fora; Isaac Romero, Marcão, Sangante dúvida (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Carmona",
+          "motivo": "fratura tíbia/perónio",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Alfon González",
+          "motivo": "ligamento cruzado",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Peque Fernández",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.sportsmole.co.uk/football/sevilla/preview/sevilla-vs-racing-prediction-team-news-lineups_611385.html"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Santander": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Mantilla, Gueye, Andrés Martín, Pablo García fora (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Mantilla",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Maguette Gueye",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Andrés Martín",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Pablo García",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.eurosport.es/apuestas/pronosticos/sevilla-vs-racing-de-santander-pronostico-cuotas-y-alineaciones-posibles-laliga-19-12-26/"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Alverca": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Meupiyou e Abdulai fora; Spencer recuperável (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Meupiyou",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Abdulai",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://diadejogo.pt/noticias/spencer-com-queixas-mas-apontado-ao-gil-vicente-2026-12-14"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Sassuolo": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Leysen e Adzic fora; Koné/Boloca incerto; Berardi em risco de castigo (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Leysen",
+          "motivo": "lesão (época)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Adzic",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Koné",
+          "motivo": "lesão (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.dazn.com/it-IT/news/calcio/probabili-formazioni-serie-a-chi-gioca-indisponibili-e-squalificati/n7xdzcbuno6l1pzsf52p6y1cw"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Parma": {
+      "golos_marcados": 0,
+      "golos_sofridos": 3,
+      "motivo": "Fabbian castigado; Diego Carlos fora/dúvida (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Fabbian",
+          "motivo": "castigo",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Diego Carlos",
+          "motivo": "lesão (dúvida)",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://calciodangolo.com/sassuolo-parma-anteprima-probabili-formazioni-consigli-fantacalcio/"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Milan": {
+      "golos_marcados": -3,
+      "golos_sofridos": 2,
+      "motivo": "Rabiot, Gabbia, Saelemaekers, Chukwueze fora; Estupiñán dúvida (treinador Amorim) (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Rabiot",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Gabbia",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Saelemaekers",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Chukwueze",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Estupiñán",
+          "motivo": "dúvida",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.sportintvoggi.it/calcio/milan-como-probabili-formazioni/18/12/2026/"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Como": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Kean e Jesús Rodríguez fora; Milla regressa ao grupo (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Kean",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jesús Rodríguez",
+          "motivo": "lesão",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.sportintvoggi.it/calcio/milan-como-probabili-formazioni/18/12/2026/"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Elversberg": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Campbell fora; Zimmerschied regressa (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Cole Campbell",
+          "motivo": "tornozelo",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://www.fussballnationalmannschaft.net/aufstellung-elversberg-hsv-bundesliga-123357790.html"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Hamburg": {
+      "golos_marcados": -3,
+      "golos_sofridos": 0,
+      "motivo": "Nadir, Muheim, Remberg (cruzado), Omari (até fev.) e Amoako fora (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Remberg",
+          "motivo": "ligamento cruzado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Omari",
+          "motivo": "tornozelo (fev.)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Muheim",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Nadir",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        },
+        {
+          "jogador": "Amoako",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://sports.yahoo.com/soccer/articles/preview-sv-07-elversberg-vs-133000061.html"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Paderborn": {
+      "golos_marcados": 0,
+      "golos_sofridos": 3,
+      "motivo": "Curda (fratura), Hansen (traumatismo) fora (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Curda",
+          "motivo": "fratura",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Mattes Hansen",
+          "motivo": "traumatismo craniano",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://onefootball.com/de/news/vorschau-fc-augsburgsc-paderborn-07-infos-elf-tipp-bundesliga-1912-43978601"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Charleroi": {
+      "golos_marcados": -2,
+      "golos_sofridos": 0,
+      "motivo": "Nkuba e Palacios fora (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Ken Nkuba",
+          "motivo": "lesão",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Adrian Palacios",
+          "motivo": "lesão",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://pensebet.com/pronostic-charleroi-genk-pro-league-17-12-2026/"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "Utrecht": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Jensen, Jonathans, Ohio (cruzado) fora (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Ohio",
+          "motivo": "ligamento cruzado",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jonathans",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Jensen",
+          "motivo": "joelho",
+          "importancia": "rotação"
+        }
+      ],
+      "fontes": [
+        "https://sportsmole.co.uk/football/fc-utrecht/preview/utrecht-vs-heerenveen-prediction-team-news-lineups_611425.html"
+      ],
+      "valido_ate": "2026-12-21"
+    },
+    "AZ Alkmaar": {
+      "golos_marcados": 0,
+      "golos_sofridos": 0,
+      "motivo": "Kees Smit fora (virilha) (18/12)",
+      "ausentes": [
+        {
+          "jogador": "Kees Smit",
+          "motivo": "virilha",
+          "importancia": "titular"
+        }
+      ],
+      "fontes": [
+        "https://www.whoscored.com/matches/1982349/preview/netherlands-eredivisie-2026-2027-excelsior-az-alkmaar"
+      ],
+      "valido_ate": "2026-12-21"
     }
   },
   "jogos": {
-    "20261215-EFL-mancity-bradfordcity": {
-      "golos_casa": -8,
-      "nota": "Maresca admite rotação, Haaland pode descansar, Kovacic fora (Goal/Yahoo 14/12); taça vs League One, lição rotação"
+    "20261219-SP1-barcelona-sociedad": {
+      "golos_casa": 0,
+      "golos_fora": 0,
+      "nota": "Favorito 93% com Yamal/Christensen fora: lição ≥90% (teto ~80%); Mais 2.5 não usar como principal"
     },
-    "20261215-CI-bologna-palermo": {
-      "golos_casa": -4,
-      "nota": "Piccoli dúvida (costas), Dovbyk não está a 100%, Palladino vai 'ridisegnare' o onze (Resto del Carlino 14/12)"
+    "20261219-I1-roma-juventus": {
+      "cartoes": 5,
+      "nota": "Gasperini castigado, jogo de rivalidade; Gritti no banco"
     }
   }
 }
