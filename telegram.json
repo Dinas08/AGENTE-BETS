@@ -5168,6 +5168,157 @@
     "5728356568": 3456
    },
    "admin_msg": 3455
+  },
+  {
+   "pid": "1816265333",
+   "origem": "dicas",
+   "data": "2026-12-18",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261218-I1-frosinone-lazio|over_2.5",
+    "match_id": "20261218-I1-frosinone-lazio",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Frosinone x Lazio",
+    "prob": 0.7343,
+    "odd_casa": 1.36,
+    "data": "2026-12-18",
+    "resultado": null
+   },
+   "texto": "🇮🇹 <b>SERIE A – SEXTA 18/12</b>\nFrosinone x Lazio | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.36</b>\n\n📊 Golos esperados: Frosinone 1.9 – Lazio 2.0\n📊 Frosinone: 3 vitórias nos últimos 6 jogos, xG 11.4 contra 8.6\n📊 Lazio: 4 vitórias nos últimos 6 jogos, xG 8.7 contra 8.9\n🚑 Frosinone sem Monterisi\n🚑 Lazio sem Sutalo, Zaccagni\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-18T17:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-18T14:30:00",
+   "admin_msgs": {
+    "5575304800": 3493,
+    "5728356568": 3494
+   },
+   "admin_msg": 3493
+  },
+  {
+   "pid": "1816265334",
+   "origem": "dicas",
+   "data": "2026-12-18",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261218-D1-bayernmunich-werderbremen|over_2.5",
+    "match_id": "20261218-D1-bayernmunich-werderbremen",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Bayern Munich x Werder Bremen",
+    "prob": 0.7078,
+    "odd_casa": 1.24,
+    "data": "2026-12-18",
+    "resultado": null
+   },
+   "texto": "🇩🇪 <b>BUNDESLIGA – SEXTA 18/12</b>\nBayern Munich x Werder Bremen | 19h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.24</b>\n\n📊 Golos esperados: Bayern Munich 2.5 – Werder Bremen 1.2\n📊 Bayern Munich: 2 vitórias nos últimos 6 jogos, xG 12.8 contra 10.5\n📊 Werder Bremen: 2 vitórias nos últimos 6 jogos, xG 7.7 contra 10.8\n🚑 Bayern Munich sem Kane, Musiala, Neuer, Laimer\n🚑 Werder Bremen sem Stage, Weiser, Deman, Agu\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-18T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-18T16:30:00"
+  },
+  {
+   "pid": "1816265335",
+   "origem": "dicas",
+   "data": "2026-12-18",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261218-I1-lecce-inter|2",
+    "match_id": "20261218-I1-lecce-inter",
+    "key": "2",
+    "texto": "Vitória Inter",
+    "jogo": "Lecce x Inter",
+    "prob": 0.7549,
+    "odd_casa": 1.28,
+    "data": "2026-12-18",
+    "resultado": null
+   },
+   "texto": "🇮🇹 <b>SERIE A – SEXTA 18/12</b>\nLecce x Inter | 19h45\n\n✅ <b>Dica: Vitória Inter</b>\n💰 Odd: <b>1.28</b>\n\n📊 Golos esperados: Lecce 0.8 – Inter 2.5\n📊 Lecce: 1 vitória nos últimos 6 jogos, xG 6.0 contra 9.4\n📊 Inter: 2 vitórias nos últimos 6 jogos, xG 14.5 contra 8.2\n🚑 Inter sem Calhanoglu, Augusto, Zielinski, Barella\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-18T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-18T16:45:00"
+  },
+  {
+   "pid": "1816265336",
+   "origem": "dicas",
+   "data": "2026-12-18",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261218-N1-telstar-willemii|under_2.5",
+    "match_id": "20261218-N1-telstar-willemii",
+    "key": "under_2.5",
+    "texto": "Menos de 2.5 golos",
+    "jogo": "Telstar x Willem II",
+    "prob": 0.5096,
+    "odd_casa": 2.15,
+    "data": "2026-12-18",
+    "resultado": null,
+    "tipo": "odd_alta"
+   },
+   "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇳🇱 <b>EREDIVISIE – SEXTA 18/12</b>\nTelstar x Willem II | 19h00\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>2.15</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Telstar 1.6 – Willem II 0.9\n📊 Telstar: 1 vitória nos últimos 6 jogos, xG 7.6 contra 11.8\n📊 Willem II: 1 vitória nos últimos 6 jogos, xG 3.9 contra 12.3\n🚑 Telstar sem Owusu\n🚑 Willem II sem Hoogma\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-18T19:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-18T16:00:00",
+   "admin_msgs": {
+    "5575304800": 3497,
+    "5728356568": 3498
+   },
+   "admin_msg": 3497
+  },
+  {
+   "pid": "1816265337",
+   "origem": "dicas",
+   "data": "2026-12-18",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-18",
+    "tipo": "segura",
+    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+    "partes": [
+     "20261218-I1-lecce-inter|2",
+     "20261218-I1-frosinone-lazio|over_2.5",
+     "20261218-D1-bayernmunich-werderbremen|over_2.5"
+    ],
+    "pernas": [
+     {
+      "id": "20261218-I1-lecce-inter|2",
+      "match_id": "20261218-I1-lecce-inter",
+      "key": "2",
+      "prob": 0.7549,
+      "odd_casa": 1.28,
+      "jogo": "Lecce x Inter",
+      "texto": "Vitória Inter"
+     },
+     {
+      "id": "20261218-I1-frosinone-lazio|over_2.5",
+      "match_id": "20261218-I1-frosinone-lazio",
+      "key": "over_2.5",
+      "prob": 0.7343,
+      "odd_casa": 1.36,
+      "jogo": "Frosinone x Lazio",
+      "texto": "Mais de 2.5 golos"
+     },
+     {
+      "id": "20261218-D1-bayernmunich-werderbremen|over_2.5",
+      "match_id": "20261218-D1-bayernmunich-werderbremen",
+      "key": "over_2.5",
+      "prob": 0.7078,
+      "odd_casa": 1.24,
+      "jogo": "Bayern Munich x Werder Bremen",
+      "texto": "Mais de 2.5 golos"
+     }
+    ],
+    "prob": 0.3923,
+    "resultado": null
+   },
+   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Lecce x Inter: Vitória Inter (@1.28)\n• Frosinone x Lazio: Mais de 2.5 golos (@1.36)\n• Bayern Munich x Werder Bremen: Mais de 2.5 golos (@1.24)\n\n💰 Odd total: <b>2.16</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-18T17:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-18T14:30:00",
+   "admin_msgs": {
+    "5575304800": 3495,
+    "5728356568": 3496
+   },
+   "admin_msg": 3495
   }
  ],
  "ultimo_resumo": 549,
