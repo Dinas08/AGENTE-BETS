@@ -5214,7 +5214,12 @@
    "texto": "🇩🇪 <b>BUNDESLIGA – SEXTA 18/12</b>\nBayern Munich x Werder Bremen | 19h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.24</b>\n\n📊 Golos esperados: Bayern Munich 2.5 – Werder Bremen 1.2\n📊 Bayern Munich: 2 vitórias nos últimos 6 jogos, xG 12.8 contra 10.5\n📊 Werder Bremen: 2 vitórias nos últimos 6 jogos, xG 7.7 contra 10.8\n🚑 Bayern Munich sem Kane, Musiala, Neuer, Laimer\n🚑 Werder Bremen sem Stage, Weiser, Deman, Agu\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-18T19:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-18T16:30:00"
+   "enviar_a": "2026-12-18T16:30:00",
+   "admin_msgs": {
+    "5575304800": 3505,
+    "5728356568": 3506
+   },
+   "admin_msg": 3505
   },
   {
    "pid": "1816265335",
@@ -5235,7 +5240,12 @@
    "texto": "🇮🇹 <b>SERIE A – SEXTA 18/12</b>\nLecce x Inter | 19h45\n\n✅ <b>Dica: Vitória Inter</b>\n💰 Odd: <b>1.28</b>\n\n📊 Golos esperados: Lecce 0.8 – Inter 2.5\n📊 Lecce: 1 vitória nos últimos 6 jogos, xG 6.0 contra 9.4\n📊 Inter: 2 vitórias nos últimos 6 jogos, xG 14.5 contra 8.2\n🚑 Inter sem Calhanoglu, Augusto, Zielinski, Barella\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-18T19:45:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-18T16:45:00"
+   "enviar_a": "2026-12-18T16:45:00",
+   "admin_msgs": {
+    "5575304800": 3507,
+    "5728356568": 3508
+   },
+   "admin_msg": 3507
   },
   {
    "pid": "1816265336",
