@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-19",
   "equipas": {
     "Dortmund": {
       "golos_marcados": -6,
@@ -646,6 +646,11 @@
           "jogador": "De Bruyne",
           "motivo": "tornozelo (dúvida)",
           "importancia": "titular"
+        },
+        {
+          "jogador": "Anguissa",
+          "motivo": "a avaliar (19/12)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
@@ -656,7 +661,7 @@
     },
     "Real Madrid": {
       "golos_marcados": -3,
-      "golos_sofridos": 3,
+      "golos_sofridos": 4,
       "motivo": "Tchouaméni castigado, Valverde dúvida (Aquiles), Asencio fora (12/12)",
       "ausentes": [
         {
@@ -673,10 +678,21 @@
           "jogador": "Asencio",
           "motivo": "fratura de stress",
           "importancia": "rotação"
+        },
+        {
+          "jogador": "Huijsen",
+          "motivo": "joelho",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "Rodrygo",
+          "motivo": "joelho",
+          "importancia": "rotação"
         }
       ],
       "fontes": [
-        "https://es.besoccer.com/noticia/alineaciones-probables-real-madrid-osasuna-onces-bajas-dudas-1446724"
+        "https://es.besoccer.com/noticia/alineaciones-probables-real-madrid-osasuna-onces-bajas-dudas-1446724",
+        "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/huijsen-rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-deportivo_611320.html"
       ],
       "valido_ate": "2026-12-20"
     },
@@ -772,10 +788,21 @@
           "jogador": "Benjamin Sesko",
           "motivo": "tíbia",
           "importancia": "titular"
+        },
+        {
+          "jogador": "Cunha",
+          "motivo": "dúvida (19/12)",
+          "importancia": "titular"
+        },
+        {
+          "jogador": "De Ligt",
+          "motivo": "dúvida (19/12)",
+          "importancia": "titular"
         }
       ],
       "fontes": [
-        "https://www.espn.com/soccer/story/_/id/50751629/crystal-palace-vs-manchester-united-team-news-injury-updates"
+        "https://www.espn.com/soccer/story/_/id/50751629/crystal-palace-vs-manchester-united-team-news-injury-updates",
+        "https://www.caughtoffside.com/2026/12/18/man-united-injury-news-for-arsenal-clash/"
       ],
       "valido_ate": "2026-12-20"
     },
@@ -1353,7 +1380,8 @@
       ],
       "fontes": [
         "https://www.sportsmole.co.uk/football/sunderland/injury-news/team-news/sunderland-vs-nottingham-forest-injury-suspension-list-predicted-xis_611059.html",
-        "https://thefalse9.com/2026/12/crystal-palace-vs-sunderland-lineups-team-news-isidor-talbi-16-december.html"
+        "https://thefalse9.com/2026/12/crystal-palace-vs-sunderland-lineups-team-news-isidor-talbi-16-december.html",
+        "https://thefalse9.com/2026/12/sunderland-vs-crystal-palace-lineups-team-news-isidor-mitchell-20-december.html"
       ],
       "valido_ate": "2026-12-20"
     },
