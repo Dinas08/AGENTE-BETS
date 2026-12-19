@@ -5579,7 +5579,7 @@
    },
    "texto": "🇳🇱 <b>EREDIVISIE – SÁBADO 19/12</b>\nFor Sittard x Sparta Rotterdam | 17h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.62</b> (estimativa nas casas)\n\n📊 Golos esperados: For Sittard 1.4 – Sparta Rotterdam 1.1\n📊 For Sittard: 1 vitória nos últimos 6 jogos, xG 7.0 contra 8.1\n📊 Sparta Rotterdam: 1 vitória nos últimos 6 jogos, xG 8.0 contra 10.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T17:45:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-19T14:45:00",
    "extra": true,
    "admin_msgs": {
@@ -5748,6 +5748,35 @@
     "5728356568": 3581
    },
    "admin_msg": 3580
+  },
+  {
+   "pid": "1917105451",
+   "origem": "tardia",
+   "data": "2026-12-19",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261219-N1-forsittard-spartarotterdam|cantos_over_9.5",
+    "match_id": "20261219-N1-forsittard-spartarotterdam",
+    "key": "cantos_over_9.5",
+    "texto": "Mais de 9.5 cantos",
+    "jogo": "For Sittard x Sparta Rotterdam",
+    "prob": 0.5669,
+    "odd_casa": null,
+    "data": "2026-12-19",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇳🇱 <b>EREDIVISIE – SÁBADO 19/12</b>\nFor Sittard x Sparta Rotterdam | 17h45\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.62</b> (estimativa nas casas)\n\n📊 Golos esperados: For Sittard 1.4 – Sparta Rotterdam 1.1\n📊 For Sittard: 1 vitória nos últimos 6 jogos, xG 7.0 contra 8.1\n📊 Sparta Rotterdam: 1 vitória nos últimos 6 jogos, xG 8.0 contra 10.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-19T17:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-19T14:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 3588,
+    "5728356568": 3589
+   },
+   "admin_msg": 3588
   }
  ],
  "ultimo_resumo": 549,
