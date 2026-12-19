@@ -5302,7 +5302,7 @@
    },
    "texto": "🇩🇪 <b>BUNDESLIGA – SÁBADO 19/12</b>\nRB Leipzig x Dortmund | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.30</b>\n\n📊 Golos esperados: RB Leipzig 2.5 – Dortmund 1.7\n📊 RB Leipzig: 3 vitórias nos últimos 6 jogos, xG 17.6 contra 12.1\n📊 Dortmund: 4 vitórias nos últimos 6 jogos, xG 8.3 contra 12.0\n🚑 RB Leipzig sem Seiwald\n🚑 Dortmund sem Nmecha, Kobel, Can, Inácio\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T17:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-19T14:30:00",
    "admin_msgs": {
     "5575304800": 3554,
@@ -5437,7 +5437,7 @@
    },
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• RB Leipzig x Dortmund: Mais de 2.5 golos (@1.30)\n• Utrecht x Heerenveen: Mais de 2.5 golos (@1.44)\n• Barcelona x Sociedad: Mais de 9.5 cantos (@1.48)\n\n💰 Odd total: <b>2.77</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T17:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-19T14:30:00",
    "admin_msgs": {
     "5575304800": 3556,
@@ -5496,7 +5496,7 @@
    },
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Roma x Juventus: Mais de 2.5 golos (@1.69)\n   <i>↳ golos esperados 1.8 – 1.3</i>\n• RB Leipzig x Dortmund: Ambas marcam (@1.27)\n   <i>↳ golos esperados 2.5 – 1.7</i>\n• Utrecht x Heerenveen: Ambas marcam (@1.42)\n   <i>↳ golos esperados 1.4 – 2.0</i>\n\n💰 Odd total: <b>3.05</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T17:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-19T14:30:00",
    "admin_msgs": {
     "5575304800": 3558,
@@ -5607,7 +5607,7 @@
    },
    "texto": "🇵🇹 <b>LIGA PORTUGAL – SÁBADO 19/12</b>\nAlverca x Gil Vicente | 18h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.59</b> (estimativa nas casas)\n\n📊 Golos esperados: Alverca 1.4 – Gil Vicente 1.1\n📊 Alverca: 2 vitórias nos últimos 6 jogos, xG 6.3 contra 7.9\n📊 Gil Vicente: 2 vitórias nos últimos 6 jogos, xG 6.6 contra 6.4\n🚑 Alverca sem Meupiyou\n🚑 Gil Vicente sem Esgaio, Lausen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T18:00:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-19T15:00:00",
    "extra": true,
    "admin_msgs": {
@@ -5693,7 +5693,12 @@
    "expira": "2026-12-19T20:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-19T17:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 3592,
+    "5728356568": 3593
+   },
+   "admin_msg": 3592
   },
   {
    "pid": "1917010349",
@@ -5714,7 +5719,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 19/12</b>\nLiverpool x Tottenham | 17h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.55</b> (estimativa nas casas)\n\n📊 Golos esperados: Liverpool 1.7 – Tottenham 1.2\n📊 Liverpool: 3 vitórias nos últimos 6 jogos, xG 14.3 contra 8.6\n📊 Tottenham: 2 vitórias nos últimos 6 jogos, xG 8.5 contra 6.2\n🚑 Liverpool sem Ekitike, Gravenberch, Dijk\n🚑 Tottenham sem Simons, Odobert, Adarabioyo\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T17:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-19T14:30:00",
    "admin_msgs": {
     "5575304800": 3578,
@@ -5741,7 +5746,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – SÁBADO 19/12</b>\nOsasuna x Villarreal | 17h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.59</b> (estimativa nas casas)\n\n📊 Golos esperados: Osasuna 1.3 – Villarreal 1.6\n📊 Osasuna: 2 vitórias nos últimos 6 jogos, xG 6.4 contra 11.1\n📊 Villarreal: 4 vitórias nos últimos 6 jogos, xG 8.7 contra 7.4\n🚑 Osasuna sem Fernández, Gómez, Bretones\n🚑 Villarreal sem Buchanan, Veiga\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-19T17:30:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-19T14:30:00",
    "admin_msgs": {
     "5575304800": 3580,
@@ -5777,6 +5782,35 @@
     "5728356568": 3589
    },
    "admin_msg": 3588
+  },
+  {
+   "pid": "1917305552",
+   "origem": "tardia",
+   "data": "2026-12-19",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261219-P1-alverca-gilvicente|cantos_under_9.5",
+    "match_id": "20261219-P1-alverca-gilvicente",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Alverca x Gil Vicente",
+    "prob": 0.5754,
+    "odd_casa": null,
+    "data": "2026-12-19",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SÁBADO 19/12</b>\nAlverca x Gil Vicente | 18h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.59</b> (estimativa nas casas)\n\n📊 Golos esperados: Alverca 1.4 – Gil Vicente 1.1\n📊 Alverca: 2 vitórias nos últimos 6 jogos, xG 6.3 contra 7.9\n📊 Gil Vicente: 2 vitórias nos últimos 6 jogos, xG 6.6 contra 6.4\n🚑 Alverca sem Meupiyou\n🚑 Gil Vicente sem Esgaio, Lausen\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-19T18:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-19T15:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 3590,
+    "5728356568": 3591
+   },
+   "admin_msg": 3590
   }
  ],
  "ultimo_resumo": 549,
