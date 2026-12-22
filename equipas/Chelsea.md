@@ -16,3 +16,5 @@
 
 ## 2026-12-21
 - Chelsea 0-2 Aston Villa (48%, 5 falhas): dois golos anulados (fora de jogo) e Villa com 10 desde os 55'. Azar parcial; mas em casa a equipa continua a não converter (Mais 2.5/BTTS a 66% falharam). Manter desconto nos golos marcados.
+
+- Chelsea 0-2 Aston Villa (22/12, 21/12 jogo): Chelsea 48% perdeu; 2 golos anulados, Villa venceu com 10. Azar parcial, mas Mais 2.5/BTTS a 66% falhou — Chelsea frágil/pouco eficaz em casa.

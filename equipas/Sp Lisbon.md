@@ -10,3 +10,5 @@
 - 25/11/2026: 2-2 com Man United (Sporting 53%): jogo caotico (3 penaltis, 2 golos anulados). Azar; sem lição.
 
 - 08/12/2026 (Champions): 0-0 em Roma sem Quaresma e Ioannidis; xG melhor que a Roma e penálti pedido recusado. 8.º lugar com 11 pts. A lição "grande português fora na Europa" não se aplicou: Sporting europeu aguenta fora de casa (≥ empate a ~35%).
+
+- Sp Lisbon 3-1 Estoril (21/12, 88%): leitura certa; BTTS Não falhou (golo tardio Estoril). Em casa marca 3+ contra equipas médias.

@@ -12,3 +12,5 @@
 
 ## 2026-12-21
 - 0-2 em Stamford Bridge com 10 (João Gomes expulso aos 55'): Alysson 2 golos. Equipa resiliente fora mesmo com baixas (Lindelöf, Goretzka, Onana); não subestimar fora contra o Chelsea.
+
+- Aston Villa 2-0 Chelsea fora (21/12): ganhou com 10 desde os 55'; defesa sólida apesar das baixas (Lindelöf, Goretzka). Tendência: fechado fora, poucos golos sofridos.
