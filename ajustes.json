@@ -1,0 +1,77 @@
+{
+ "atualizado_em": "2026-12-22",
+ "equipas": {
+  "Sp Braga": {
+   "golos_marcados": -3,
+   "golos_sofridos": 5,
+   "motivo": "Lagerbielke, Wind, Marqués e Niakaté fora (21/12)",
+   "ausentes": [
+    {
+     "jogador": "Lagerbielke",
+     "motivo": "muscular",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Jonas Wind",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Tommy Marqués",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Sikou Niakaté",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Adrian Barisic",
+     "motivo": "departamento médico (dúvida)",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.whoscored.com/matches/1997720/preview/portugal-liga-portugal-2026-2027-braga-academico-viseu",
+    "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html",
+    "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
+   ],
+   "valido_ate": "2026-12-22"
+  },
+  "Academico Viseu": {
+   "golos_marcados": -3,
+   "golos_sofridos": 2,
+   "motivo": "Capitão Luís Silva suspenso (5 amarelos) (21/12)",
+   "ausentes": [
+    {
+     "jogador": "Luís Silva",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html"
+   ],
+   "valido_ate": "2026-12-22"
+  },
+  "Sp Lisbon": {
+   "golos_marcados": 0,
+   "golos_sofridos": 0,
+   "motivo": "Maxi Araújo possível castigo (5 amarelos, fonte única DAZN); sem ajuste (21/12)",
+   "ausentes": [
+    {
+     "jogador": "Maxi Araújo",
+     "motivo": "castigo (5 amarelos) – por confirmar",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://observador.pt/prognosticos/onde-assistir-sporting-estoril-22-12/",
+    "https://www.dazn.com/pt-PT/news/futebol/sporting-x-estoril-data-hora-onzes-provaveis-antevisao-e-favorito-no-jogo-da-liga-portuguesa/buydwmjv4iwv1p7dksc4xb0j6"
+   ],
+   "valido_ate": "2026-12-23"
+  }
+ },
+ "jogos": {}
+}
