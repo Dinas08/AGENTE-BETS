@@ -625,6 +625,17 @@
    "duracao": 64.7,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261223_braga_viseu": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-23T10:26",
+   "tipo": "jogo",
+   "tema": "Braga 3-2 Viseu: 2-2 aos 90' e a grande penalidade do Horta aos 90+4'",
+   "match_id": "20261222-P1-spbraga-academicoviseu",
+   "hora": "12:30",
+   "duracao": 66.7,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
