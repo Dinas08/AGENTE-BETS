@@ -1,76 +1,111 @@
 {
- "atualizado_em": "2026-12-22",
+ "atualizado_em": "2026-12-23",
  "equipas": {
-  "Sp Braga": {
-   "golos_marcados": -3,
+  "Liverpool": {
+   "golos_marcados": -2,
    "golos_sofridos": 5,
-   "motivo": "Lagerbielke, Wind, Marqués e Niakaté fora (21/12)",
+   "motivo": "Van Dijk (dúvida), Araújo castigado (5 amarelos), Gravenberch e Bradley lesionados (23/12)",
    "ausentes": [
     {
-     "jogador": "Lagerbielke",
-     "motivo": "muscular",
+     "jogador": "Van Dijk",
+     "motivo": "joelho (dúvida)",
      "importancia": "titular"
     },
     {
-     "jogador": "Jonas Wind",
-     "motivo": "lesão",
-     "importancia": "titular"
-    },
-    {
-     "jogador": "Tommy Marqués",
-     "motivo": "lesão",
-     "importancia": "rotação"
-    },
-    {
-     "jogador": "Sikou Niakaté",
-     "motivo": "lesão",
-     "importancia": "titular"
-    },
-    {
-     "jogador": "Adrian Barisic",
-     "motivo": "departamento médico (dúvida)",
-     "importancia": "rotação"
-    }
-   ],
-   "fontes": [
-    "https://www.whoscored.com/matches/1997720/preview/portugal-liga-portugal-2026-2027-braga-academico-viseu",
-    "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html",
-    "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
-   ],
-   "valido_ate": "2026-12-22"
-  },
-  "Academico Viseu": {
-   "golos_marcados": -3,
-   "golos_sofridos": 2,
-   "motivo": "Capitão Luís Silva suspenso (5 amarelos) (21/12)",
-   "ausentes": [
-    {
-     "jogador": "Luís Silva",
+     "jogador": "Araújo",
      "motivo": "castigo (5 amarelos)",
      "importancia": "titular"
-    }
-   ],
-   "fontes": [
-    "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html"
-   ],
-   "valido_ate": "2026-12-22"
-  },
-  "Sp Lisbon": {
-   "golos_marcados": 0,
-   "golos_sofridos": 0,
-   "motivo": "Maxi Araújo possível castigo (5 amarelos, fonte única DAZN); sem ajuste (21/12)",
-   "ausentes": [
+    },
     {
-     "jogador": "Maxi Araújo",
-     "motivo": "castigo (5 amarelos) – por confirmar",
+     "jogador": "Gravenberch",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Conor Bradley",
+     "motivo": "lesão",
      "importancia": "titular"
     }
    ],
    "fontes": [
-    "https://observador.pt/prognosticos/onde-assistir-sporting-estoril-22-12/",
-    "https://www.dazn.com/pt-PT/news/futebol/sporting-x-estoril-data-hora-onzes-provaveis-antevisao-e-favorito-no-jogo-da-liga-portuguesa/buydwmjv4iwv1p7dksc4xb0j6"
+    "https://www.empireofthekop.com/2026/12/23/liverpool-squad-latest-v-hull-injuries-illness-training/",
+    "https://sportsnewsreport.com/stories/liverpool-options-diminished-ahead-of-boxing-day-match-against-hull-city-mxzvnm6o-chxd"
    ],
-   "valido_ate": "2026-12-23"
+   "valido_ate": "2026-12-27"
+  },
+  "Hull": {
+   "golos_marcados": -3,
+   "golos_sofridos": 0,
+   "motivo": "McBurnie lesionado (23/12)",
+   "ausentes": [
+    {
+     "jogador": "Tyler McBurnie",
+     "motivo": "lesão (jogo com o Tottenham)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://sports.yahoo.com/soccer/articles/liverpool-squad-latest-hull-clash-080100407.html"
+   ],
+   "valido_ate": "2026-12-27"
+  },
+  "Tottenham": {
+   "golos_marcados": 0,
+   "golos_sofridos": 3,
+   "motivo": "Adarabioyo fora ≥10 dias, Savio sem data (23/12)",
+   "ausentes": [
+    {
+     "jogador": "Tosin Adarabioyo",
+     "motivo": "lesão na barriga da perna",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Savio",
+     "motivo": "lesão isquiotibiais",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.newsbreak.com/the-standard-2033851/5085632974161-tottenham-xi-vs-bournemouth-confirmed-team-news-predicted-lineup-and-injury-latest-for-premier-league"
+   ],
+   "valido_ate": "2026-12-27"
+  },
+  "Aston Villa": {
+   "golos_marcados": -2,
+   "golos_sofridos": 3,
+   "motivo": "Goretzka (3-4 sem) e Lindelöf (~2 sem) fora (22/12)",
+   "ausentes": [
+    {
+     "jogador": "Goretzka",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Lindelöf",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+   ],
+   "valido_ate": "2026-12-27"
+  },
+  "Sunderland": {
+   "golos_marcados": -3,
+   "golos_sofridos": 3,
+   "motivo": "9 lesionados, Xhaka com recaída (23/12, fonte única)",
+   "ausentes": [
+    {
+     "jogador": "Granit Xhaka",
+     "motivo": "recaída",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+   ],
+   "valido_ate": "2026-12-27"
   }
  },
  "jogos": {}

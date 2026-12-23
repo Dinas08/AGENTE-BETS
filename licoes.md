@@ -135,3 +135,5 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-12-19 · Casa a 43-47% sem vantagem real perdeu/empatou em Alverca–Gil Vicente, Valencia–Espanyol, Arouca–Casa Pia, For Sittard–Sparta (4/4 ❌ no 1X2 casa): possível sobrestimação da casa em jogos equilibrados de ligas menores; confirmar mais uma semana.
 - 2026-12-22 · Cantos reforçada: S52 0/6 (Mais 9.5 a 54-59% e Menos 9.5 a 51-54% falharam, extremos 0-12 e 10-5). Não publicar cantos como dica principal; só como extra e ≤55%.
+
+- 2026-12-23 · Rotina 1: sem jogos nos próximos 2 dias (pausa de Natal); pesquisadas só as baixas do Boxing Day (Liverpool, Hull, Tottenham, Villa, Sunderland). Restantes jogos de 26/12 sem notícias fiáveis; repetir na rotina de 24/25.
