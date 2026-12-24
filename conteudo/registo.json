@@ -647,6 +647,17 @@
    "duracao": 58.0,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261224_boxingday_top3": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-24T10:23",
+   "tipo": "antevisao",
+   "tema": "Top 3 do Boxing Day: Newcastle vs City, Hull vs Liverpool e Villa vs Leeds (City 47%)",
+   "match_id": "20261226-E0-newcastle-mancity",
+   "hora": "20:00",
+   "duracao": 67.9,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
