@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24",
  "equipas": {
   "Liverpool": {
    "golos_marcados": -2,
@@ -25,6 +25,11 @@
      "jogador": "Conor Bradley",
      "motivo": "lesão",
      "importancia": "titular"
+    },
+    {
+     "jogador": "Munoz/Jacquet/Szoboszlai",
+     "motivo": "doença (dúvidas)",
+     "importancia": "rotação"
     }
    ],
    "fontes": [
@@ -35,12 +40,17 @@
   },
   "Hull": {
    "golos_marcados": -3,
-   "golos_sofridos": 0,
-   "motivo": "McBurnie lesionado (23/12)",
+   "golos_sofridos": 2,
+   "motivo": "McBurnie lesionado, capitão Coyle fora (concussão) (23-24/12)",
    "ausentes": [
     {
      "jogador": "Tyler McBurnie",
      "motivo": "lesão (jogo com o Tottenham)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Lewie Coyle",
+     "motivo": "protocolo de comoção",
      "importancia": "titular"
     }
    ],
@@ -73,7 +83,7 @@
   "Aston Villa": {
    "golos_marcados": -2,
    "golos_sofridos": 3,
-   "motivo": "Goretzka (3-4 sem) e Lindelöf (~2 sem) fora (22/12)",
+   "motivo": "Goretzka, Lindelöf, Gomes (castigo) e Onana fora (24/12)",
    "ausentes": [
     {
      "jogador": "Goretzka",
@@ -84,28 +94,289 @@
      "jogador": "Lindelöf",
      "motivo": "isquiotibiais",
      "importancia": "titular"
-    }
-   ],
-   "fontes": [
-    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
-   ],
-   "valido_ate": "2026-12-27"
-  },
-  "Sunderland": {
-   "golos_marcados": -3,
-   "golos_sofridos": 3,
-   "motivo": "9 lesionados, Xhaka com recaída (23/12, fonte única)",
-   "ausentes": [
+    },
     {
-     "jogador": "Granit Xhaka",
-     "motivo": "recaída",
+     "jogador": "Gomes",
+     "motivo": "castigo (vermelho)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Onana",
+     "motivo": "ligamento cruzado",
      "importancia": "titular"
     }
    ],
    "fontes": [
-    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/",
+    "https://readastonvilla.com/2026/12/24/aston-villa-injury-news-boxing-day-leeds/"
    ],
    "valido_ate": "2026-12-27"
+  },
+  "Sunderland": {
+   "golos_marcados": -6,
+   "golos_sofridos": 4,
+   "motivo": "Brobbey lesionado (recaída), Xhaka, Talbi, Alderete e Browne fora (23-24/12)",
+   "ausentes": [
+    {
+     "jogador": "Brobbey",
+     "motivo": "recaída coxa",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Xhaka",
+     "motivo": "recaída",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Talbi",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Alderete",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Browne",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://britbrief.co.uk/sports/football/sunderland-injury-blow-brobbey-out-several-doubts-for-everton.html",
+    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Leeds": {
+   "golos_marcados": -4,
+   "golos_sofridos": 3,
+   "motivo": "Ampadu castigado, Gudmundsson, Stach e Bahoya lesionados (24/12)",
+   "ausentes": [
+    {
+     "jogador": "Ampadu",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Gudmundsson",
+     "motivo": "adutor",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Stach",
+     "motivo": "costelas",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Bahoya",
+     "motivo": "virilha",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://readastonvilla.com/2026/12/24/aston-villa-injury-news-boxing-day-leeds/"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Everton": {
+   "golos_marcados": -1,
+   "golos_sofridos": 1,
+   "motivo": "Garner castigado, Norgaard fora até abril, Ballard/Mundle dúvidas (23-24/12)",
+   "ausentes": [
+    {
+     "jogador": "Garner",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Norgaard",
+     "motivo": "tendão de Aquiles",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Ballard",
+     "motivo": "isquiotibiais (dúvida)",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Mundle",
+     "motivo": "joelho (dúvida)",
+     "importancia": "suplente"
+    }
+   ],
+   "fontes": [
+    "https://readeverton.com/everton-without-james-garner-for-sunderland-as-suspension-forces-moyes-into-a/",
+    "https://britbrief.co.uk/sports/football/everton-vs-sunderland-12-players-could-miss-boxing-day-clash.html"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Fulham": {
+   "golos_marcados": -2,
+   "golos_sofridos": 3,
+   "motivo": "Robinson e Charles castigados; King, Sessegnon, Bobb lesionados (OG.com, dez)",
+   "ausentes": [
+    {
+     "jogador": "Robinson",
+     "motivo": "castigo",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Charles",
+     "motivo": "castigo",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "King",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Sessegnon",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Bobb",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://og.com/learn/fulham-vs-brighton-prediction"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Brighton": {
+   "golos_marcados": 0,
+   "golos_sofridos": 2,
+   "motivo": "Dunk, Ferguson fora; Mitoma quase recuperado",
+   "ausentes": [
+    {
+     "jogador": "Lewis Dunk",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Evan Ferguson",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://og.com/learn/fulham-vs-brighton-prediction"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Brentford": {
+   "golos_marcados": -2,
+   "golos_sofridos": 5,
+   "motivo": "Kelleher castigado (vermelho), Collins, Hickey, Henry, Wilson, Schuster fora",
+   "ausentes": [
+    {
+     "jogador": "Kelleher",
+     "motivo": "castigo (vermelho)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Nathan Collins",
+     "motivo": "joelho",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Aaron Hickey",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Rico Henry",
+     "motivo": "anca",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Callum Wilson",
+     "motivo": "isquiotibiais",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Jannik Schuster",
+     "motivo": "tornozelo",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Ipswich": {
+   "golos_marcados": -2,
+   "golos_sofridos": 2,
+   "motivo": "Sem treinador permanente após saída de O'Neil",
+   "ausentes": [],
+   "fontes": [
+    "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Newcastle": {
+   "golos_marcados": -4,
+   "golos_sofridos": 3,
+   "motivo": "Wissa castigado, Livramento fora, Burn (dúvida) e Botman (dúvida)",
+   "ausentes": [
+    {
+     "jogador": "Wissa",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Livramento",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Burn",
+     "motivo": "tornozelo (dúvida)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Botman",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Dedic",
+     "motivo": "isquiotibiais (provável regresso)",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://mancitysquare.com/man-city-have-just-one-injury-concern-ahead-boxing-day-newcastle",
+    "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html"
+   ],
+   "valido_ate": "2026-12-28"
+  },
+  "Man City": {
+   "golos_marcados": 0,
+   "golos_sofridos": 0,
+   "motivo": "Kovacic fora até janeiro; Cherki dúvida (doença)",
+   "ausentes": [
+    {
+     "jogador": "Kovacic",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Cherki",
+     "motivo": "doença (dúvida)",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://mancitysquare.com/man-city-have-just-one-injury-concern-ahead-boxing-day-newcastle"
+   ],
+   "valido_ate": "2026-12-28"
   }
  },
  "jogos": {}
