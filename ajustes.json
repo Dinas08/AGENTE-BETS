@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24",
+ "atualizado_em": "2026-12-25",
  "equipas": {
   "Liverpool": {
    "golos_marcados": -2,
@@ -115,7 +115,7 @@
   "Sunderland": {
    "golos_marcados": -6,
    "golos_sofridos": 4,
-   "motivo": "Brobbey lesionado (recaída), Xhaka, Talbi, Alderete e Browne fora (23-24/12)",
+   "motivo": "Brobbey lesionado (recaída), Xhaka, Talbi, Alderete e Browne fora (23-24/12); Isidor e Mundle regressaram ao treino",
    "ausentes": [
     {
      "jogador": "Brobbey",
@@ -251,7 +251,7 @@
   "Brighton": {
    "golos_marcados": 0,
    "golos_sofridos": 2,
-   "motivo": "Dunk, Ferguson fora; Mitoma quase recuperado",
+   "motivo": "Dunk fora até janeiro (hip flexor), Ferguson fora; Mitoma já treina (24/12)",
    "ausentes": [
     {
      "jogador": "Lewis Dunk",
@@ -377,6 +377,131 @@
     "https://mancitysquare.com/man-city-have-just-one-injury-concern-ahead-boxing-day-newcastle"
    ],
    "valido_ate": "2026-12-28"
+  },
+  "Man United": {
+   "golos_marcados": -4,
+   "golos_sofridos": 2,
+   "motivo": "Sesko, Yoro, Baleba e Ugarte fora; De Ligt e Lisandro Martínez dúvidas (25/12)",
+   "ausentes": [
+    {
+     "jogador": "Sesko",
+     "motivo": "lesão (até janeiro)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Yoro",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Baleba",
+     "motivo": "isquiotibiais (até janeiro)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Ugarte",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://sports.yahoo.com/soccer/articles/manchester-united-set-without-least-222220346.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Nott'm Forest": {
+   "golos_marcados": -2,
+   "golos_sofridos": 0,
+   "motivo": "Wood e Savona fora; McAtee e Domínguez regressam (23/12)",
+   "ausentes": [
+    {
+     "jogador": "Chris Wood",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Savona",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.nottinghamforest.co.uk/news/2026/december/23/duo-in-line-for-return-against-manchester-united/"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Chelsea": {
+   "golos_marcados": -3,
+   "golos_sofridos": 3,
+   "motivo": "Reece James, Hato, Emegha fora, Colwill castigado, Gittens dúvida (24-25/12)",
+   "ausentes": [
+    {
+     "jogador": "Reece James",
+     "motivo": "joelho",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Hato",
+     "motivo": "costas",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Colwill",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Emegha",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-pedro-james-hato-injury-updates-ahead-of-coventry-trip_611692.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Coventry": {
+   "golos_marcados": -4,
+   "golos_sofridos": 0,
+   "motivo": "Haji Wright, Eccles e Awoniyi fora; Rudoni dúvida (24/12)",
+   "ausentes": [
+    {
+     "jogador": "Haji Wright",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Awoniyi",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Eccles",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Arsenal": {
+   "golos_marcados": -1,
+   "golos_sofridos": 0,
+   "motivo": "Saka fora (quase de volta, não joga no Palace); Zubimendi regressa (25/12)",
+   "ausentes": [
+    {
+     "jogador": "Saka",
+     "motivo": "lesão na coxa",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-training-update-arsenal-injury-suspension-list-vs-crystal-palace_611727.html"
+   ],
+   "valido_ate": "2026-12-30"
   }
  },
  "jogos": {}
