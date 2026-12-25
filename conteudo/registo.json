@@ -658,6 +658,17 @@
    "duracao": 67.9,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261225_benfica_sporting_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-25T10:23",
+   "tipo": "antevisao",
+   "tema": "Benfica vs Sporting: o dérbi da Luz, 2 dúvidas no ataque encarnado e 0 lesionados no Sporting (Benfica 49%)",
+   "match_id": "20261229-P1-benfica-splisbon",
+   "hora": "20:00",
+   "duracao": 65.1,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
