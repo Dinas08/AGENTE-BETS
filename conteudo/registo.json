@@ -691,6 +691,17 @@
    "duracao": 61.3,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261226_hull_liverpool": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-26T23:23",
+   "tipo": "jogo",
+   "tema": "Hull 1-1 Liverpool: 47 segundos com dez em campo e o golo do empate",
+   "match_id": "20261226-E0-hull-liverpool",
+   "hora": "12:30",
+   "duracao": 64.4,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
