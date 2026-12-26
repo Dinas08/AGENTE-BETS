@@ -4227,7 +4227,118 @@
  ],
  "offset": 892007170,
  "ignorados": [],
- "pendentes": [],
+ "pendentes": [
+  {
+   "pid": "261634180",
+   "origem": "dicas",
+   "data": "2026-12-26",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261226-B1-standard-stgilloise|2",
+    "match_id": "20261226-B1-standard-stgilloise",
+    "key": "2",
+    "texto": "Vitória St. Gilloise",
+    "jogo": "Standard x St. Gilloise",
+    "prob": 0.6668,
+    "odd_casa": 1.49,
+    "data": "2026-12-26",
+    "resultado": null
+   },
+   "texto": "🇧🇪 <b>LIGA BELGA – SÁBADO 26/12</b>\nStandard x St. Gilloise | 19h45\n\n✅ <b>Dica: Vitória St. Gilloise</b>\n💰 Odd: <b>1.49</b>\n\n📊 Golos esperados: Standard 0.8 – St. Gilloise 2.0\n📊 Standard: 3 vitórias nos últimos 6 jogos, xG 9.9 contra 9.5\n📊 St. Gilloise: 5 vitórias nos últimos 6 jogos, xG 9.6 contra 4.1\n🚑 Standard sem Ayensa, Zeqiri, Karamoko\n🚑 St. Gilloise sem Allister\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-26T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-26T16:45:00"
+  },
+  {
+   "pid": "261634181",
+   "origem": "dicas",
+   "data": "2026-12-26",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261226-E0-newcastle-mancity|btts_sim",
+    "match_id": "20261226-E0-newcastle-mancity",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Newcastle x Man City",
+    "prob": 0.6162,
+    "odd_casa": null,
+    "data": "2026-12-26",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 26/12</b>\nNewcastle x Man City | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.52</b> (estimativa nas casas)\n\n📊 Golos esperados: Newcastle 1.3 – Man City 1.8\n📊 Newcastle: 4 vitórias nos últimos 6 jogos, xG 8.7 contra 7.9\n📊 Man City: 2 vitórias nos últimos 6 jogos, xG 11.7 contra 7.3\n🚑 Newcastle sem Wissa, Livramento, Burn, Botman\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-26T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-26T17:00:00"
+  },
+  {
+   "pid": "261634182",
+   "origem": "dicas",
+   "data": "2026-12-26",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261226-E0-hull-liverpool|1X",
+    "match_id": "20261226-E0-hull-liverpool",
+    "key": "1X",
+    "texto": "Hull ou empate",
+    "jogo": "Hull x Liverpool",
+    "prob": 0.5242,
+    "odd_casa": null,
+    "data": "2026-12-26",
+    "resultado": null,
+    "tipo": "odd_alta"
+   },
+   "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 26/12</b>\nHull x Liverpool | 17h30\n\n✅ <b>Dica: Hull ou empate</b>\n💰 Odd: <b>1.80</b> (estimativa nas casas)\n\n📊 Golos esperados: Hull 1.3 – Liverpool 1.7\n📊 Hull: 4 vitórias nos últimos 6 jogos, xG 7.6 contra 9.8\n📊 Liverpool: 3 vitórias nos últimos 6 jogos, xG 13.3 contra 7.3\n🚑 Hull sem McBurnie, Coyle\n🚑 Liverpool sem Dijk, Araújo, Gravenberch, Bradley\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-26T17:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-26T14:30:00",
+   "admin_msgs": {
+    "5575304800": 3908,
+    "5728356568": 3909
+   },
+   "admin_msg": 3908
+  },
+  {
+   "pid": "261634183",
+   "origem": "dicas",
+   "data": "2026-12-26",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-26",
+    "tipo": "segura",
+    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+    "partes": [
+     "20261226-B1-standard-stgilloise|2",
+     "20261226-E0-newcastle-mancity|btts_sim"
+    ],
+    "pernas": [
+     {
+      "id": "20261226-B1-standard-stgilloise|2",
+      "match_id": "20261226-B1-standard-stgilloise",
+      "key": "2",
+      "prob": 0.6668,
+      "odd_casa": 1.49,
+      "jogo": "Standard x St. Gilloise",
+      "texto": "Vitória St. Gilloise"
+     },
+     {
+      "id": "20261226-E0-newcastle-mancity|btts_sim",
+      "match_id": "20261226-E0-newcastle-mancity",
+      "key": "btts_sim",
+      "prob": 0.6162,
+      "odd_casa": null,
+      "jogo": "Newcastle x Man City",
+      "texto": "Ambas marcam"
+     }
+    ],
+    "prob": 0.4109,
+    "resultado": null
+   },
+   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Standard x St. Gilloise: Vitória St. Gilloise (@1.49)\n• Newcastle x Man City: Ambas marcam (@1.52)\n\n💰 Odd total: <b>2.26</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-26T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-26T16:45:00"
+  }
+ ],
  "ultimo_resumo": 549,
  "offset_admin": 820374099,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAICJWsgg143lzOnQveTC4rG9Wm1dmMVAALAHgACmEOJU4kaHY1qYA1QPQQ"
