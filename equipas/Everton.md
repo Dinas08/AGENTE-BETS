@@ -3,3 +3,6 @@
 ## Erros do modelo com esta equipa
 
 - 02/11/2026: 1-0 em Newcastle com 1.3 xG esperado; Grealish com processo disciplinar, sem efeito visível.
+
+## Erros do modelo (26/12)
+- Everton 0-2 Sunderland (54%, desfecho 19%): 7 jogos sem ganhar, boos ao intervalo, Moyes pressionado. Erro de leitura: crise subvalorizada em casa. Remates enquadrados 2-5.

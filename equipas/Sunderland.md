@@ -20,3 +20,6 @@
 - 06/12 Newcastle 0-1 Sunderland (fora, Newcastle 61%): ganhou com 5 remates e 0 cantos, penálti 45+ e vermelho a Dedic (azar do Newcastle). 3.ª vitória seguida no derby. Não descontar Sunderland por estar em baixo na tabela, sobretudo fora.
 
 - 2026-12-16: Sunderland — Napoli 1-1 Fiorentina (Coppa, vermelhos nos dois lados) / Palace 1-0 Sunderland (Carabao, rotação, poucos golos): em taças com rotação, golos e BTTS ficam abaixo do modelo; azar parcial, sem correção própria.
+
+## Erros do modelo (26/12)
+- Ganhou 2-0 em Everton (19%) mesmo com 5 baixas (Angulo 41', Sadiki 70'). Não aplicar crise a Sunderland (reforça a lição de 06/12).

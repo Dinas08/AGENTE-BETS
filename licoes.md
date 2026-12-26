@@ -64,6 +64,7 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
+- 2026-12-26 · Boxing Day: favorito desfalcado e sem ganhar (Ipswich 0-0 Brentford 69%, 6 baixas, Brentford 4 jogos sem vencer) e casa em crise profunda (Everton 7 jogos sem ganhar, 54%, perdeu 0-2 com Sunderland desfalcado): 2 casos; reforça tetos de ≤55% a desfalcados e crise também em casa se 6+ jogos sem ganhar. Cartões 'Menos 4.5' a 65-74% falhou 4/9 no dia (junta-se à lição ativa: teto 62%). Cantos S52: 27% contra 54%.
 - 2026-12-17 · Conferência/Liga Europa (quinta 17/12): casa a 50-55% com dados limitados 0/3 (Borac 0-6 Riga, Craiova 0-3 København, Midtjylland 0-0 Hajduk) e favoritos a 69% com domínio sem golos (AGF 0-0 em Andorra, Ajax 1-2 Getafe com 4 baixas e vermelho). BTTS 8/18. Se se repetir na próxima quinta: casa com dados limitados ≤50% e Mais 2.5/BTTS ≤55%.
 
 - 2026-12-15 · Taças com rotação e favorito esmagador (Man City 5-0 Bradford, Bologna 1-1 Palermo): BTTS a 53-64% e cantos Mais 9.5 a 50-79% falharam 4/4. Teto de 58% em cantos e não usar BTTS como principal; junta-se à lição de rotação em taças.
