@@ -702,6 +702,17 @@
    "duracao": 64.4,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261227_everton_sunderland": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-27T10:26",
+   "tipo": "jogo",
+   "tema": "Everton 0-2 Sunderland: 18 remates, só 2 à baliza e apupos em casa",
+   "match_id": "20261226-E0-everton-sunderland",
+   "hora": "12:30",
+   "duracao": 62.2,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
