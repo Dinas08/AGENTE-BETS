@@ -713,6 +713,17 @@
    "duracao": 62.2,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261227_coventry_chelsea": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-27T23:23",
+   "tipo": "jogo",
+   "tema": "Coventry 1-3 Chelsea: o regresso do João Pedro com três golos",
+   "match_id": "20261227-E0-coventry-chelsea",
+   "hora": "12:30",
+   "duracao": 58.9,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
