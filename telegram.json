@@ -4352,6 +4352,35 @@
     "5728356568": 3915
    },
    "admin_msg": 3914
+  },
+  {
+   "pid": "271701104",
+   "origem": "tardia",
+   "data": "2026-12-27",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261227-B1-gent-antwerp|btts_sim",
+    "match_id": "20261227-B1-gent-antwerp",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Gent x Antwerp",
+    "prob": 0.5303,
+    "odd_casa": null,
+    "data": "2026-12-27",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇧🇪 <b>LIGA BELGA – DOMINGO 27/12</b>\nGent x Antwerp | 17h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.76</b> (estimativa nas casas)\n\n📊 Golos esperados: Gent 1.6 – Antwerp 1.0\n📊 Gent: 1 vitória nos últimos 6 jogos, xG 8.9 contra 9.0\n📊 Antwerp: 1 vitória nos últimos 6 jogos, xG 9.7 contra 10.3\n🚑 Gent sem Heyden, Goore, Vlieger\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-27T17:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-27T14:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 3956,
+    "5728356568": 3957
+   },
+   "admin_msg": 3956
   }
  ],
  "ultimo_resumo": 549,
