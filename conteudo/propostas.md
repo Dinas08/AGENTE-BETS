@@ -33,3 +33,11 @@
   de views/retenção por rede (ou escrever `publicado_em`); (c) se as views forem baixas, o problema é alcance e convém
   pausar 1 semana os recaps e testar só 3 vídeos de ranking/humor; se forem altas com 0 inscritos, o problema é a CTA/link.
 - Contradição com `docs/conteudo_rotina.md`: nenhuma lição ativa ainda. Correlação não é causa.
+
+# Atualização 2026-12-28 (semana 5)
+- **5 semanas, ~60 vídeos, +0 inscritos, canal 42 → 36** (6 saídas, nenhuma entrada). Propostas anteriores sem resposta.
+  O funil continua às cegas: sem views (prints) nem `publicado_em`. Pedido: (a) testar o link da bio nas 4 redes;
+  (b) 1 print semanal por rede; (c) aprovar CTA concreta ("a previsão de hoje está no link da bio") e comentário
+  fixado durante 1 semana; (d) se Instagram pedir, marcar os vídeos como feitos com IA (nova aplicação desde 2/12).
+  Se as views forem altas com 0 inscritos → CTA/link; se forem baixas → alcance (pausar recaps e testar humor/ranking).
+- Nenhuma lição ativa contradiz `docs/`. Correlação não é causa.
