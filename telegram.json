@@ -4427,13 +4427,42 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SEGUNDA 28/12</b>\nMaritimo x Sp Braga | 18h00\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.50</b> (estimativa nas casas)\n\n📊 Golos esperados: Maritimo 1.1 – Sp Braga 1.7\n📊 Maritimo: 0 vitórias nos últimos 6 jogos, xG 7.8 contra 6.8\n📊 Sp Braga: 4 vitórias nos últimos 6 jogos, xG 10.8 contra 8.2\n🚑 Maritimo sem Santiago, Alani, Guzzo\n🚑 Sp Braga sem Wind, Barisic, Lagerbielke, Niakaté\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-28T18:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2026-12-28T15:00:00",
    "admin_msgs": {
     "5575304800": 3998,
     "5728356568": 3999
    },
    "admin_msg": 3998
+  },
+  {
+   "pid": "281810427",
+   "origem": "tardia",
+   "data": "2026-12-28",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261228-P1-gilvicente-arouca|under_2.5",
+    "match_id": "20261228-P1-gilvicente-arouca",
+    "key": "under_2.5",
+    "texto": "Menos de 2.5 golos",
+    "jogo": "Gil Vicente x Arouca",
+    "prob": 0.5379,
+    "odd_casa": 1.7,
+    "data": "2026-12-28",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SEGUNDA 28/12</b>\nGil Vicente x Arouca | 18h45\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.70</b>\n\n📊 Golos esperados: Gil Vicente 1.4 – Arouca 0.9\n📊 Gil Vicente: 3 vitórias nos últimos 6 jogos, xG 6.8 contra 6.3\n📊 Arouca: 1 vitória nos últimos 6 jogos, xG 7.4 contra 8.1\n🚑 Gil Vicente sem Elimbi, Tchaptchet, Espigares\n🚑 Arouca sem Puche, Galović, Santos, Esgaio\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-28T18:45:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-28T15:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4000,
+    "5728356568": 4001
+   },
+   "admin_msg": 4000
   }
  ],
  "ultimo_resumo": 549,
