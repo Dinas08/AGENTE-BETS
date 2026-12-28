@@ -13,3 +13,4 @@
 
 ## 2026-11-27
 - Ganhou 2-1 no Maritimo a 35% com poucos cantos (1): eficaz, sem posse.
+- 2026-12-28 · 1-3 no Porto: marcou fora, defesa ainda sofre mais do que o corrigido (-12%).

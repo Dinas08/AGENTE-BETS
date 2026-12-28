@@ -17,3 +17,4 @@
 
 ## 2026-12-21
 - Famalicão 3-4 Porto (68%): vitória certa, mas BTTS 'Não' falhou; o Porto sofre golos (3 em Famalicão, Aranda hat-trick). Evitar 'Não marcam' e Menos 3.5 com o Porto fora; jogos abertos, cantos 0-12.
+- 2026-12-28 · 3-1 Nacional (82%): ganhou, mas sofreu golo (BTTS-Não a 60% falhou).

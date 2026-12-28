@@ -64,6 +64,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
+- 2026-12-28 · Liga Portugal: BTTS "Não" a 52-60% falhou em Porto 3-1 Nacional e Gil Vicente 1-1 Arouca; Braga (5 baixas) ganhou 2-0 sem sofrer, o +10% de sofridos foi excessivo. Gil Vicente 50% em casa empatou: reforça a lição ativa de casa ≤45%. 1 dia, observar.
+
 - 2026-12-27 · Arsenal 1-1 Palace (70%, desfecho a 18%, Palace com 8 baixas): 9 jogos seguidos sem baliza a zero e 5 empates; reforça "favorito dominante sem golos" e quebra de forma de grandes. Para o Arsenal fora: ≤60% e sem Mais 2.5 acima de 60%. Cantos S52 final 25% (5/20) e cartões Menos 4.5 a 65%+ 1/5: tetos já ativos confirmados.
 
 - 2026-12-26 · Boxing Day: favorito desfalcado e sem ganhar (Ipswich 0-0 Brentford 69%, 6 baixas, Brentford 4 jogos sem vencer) e casa em crise profunda (Everton 7 jogos sem ganhar, 54%, perdeu 0-2 com Sunderland desfalcado): 2 casos; reforça tetos de ≤55% a desfalcados e crise também em casa se 6+ jogos sem ganhar. Cartões 'Menos 4.5' a 65-74% falhou 4/9 no dia (junta-se à lição ativa: teto 62%). Cantos S52: 27% contra 54%.

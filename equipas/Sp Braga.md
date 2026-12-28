@@ -11,3 +11,4 @@
 - 2026-12-10 · Brann 1-0 Braga (Braga 63%, desfecho a 15%, dados limitados): fora na Conferência com rotação (Benfica na segunda) e Lagerbielke fora; erro de leitura. Tendência: Braga fora na Europa ≤55%.
 
 - Sp Braga 3-2 Viseu (21/12): jogos abertos, ambos marcam, mesmo com 4 baixas defensivas.
+- 2026-12-28 · Maritimo 0-2 Sp Braga: Braga sem 5 titulares ganhou sem sofrer; o ajuste de sofridos (+10%) foi exagerado.
