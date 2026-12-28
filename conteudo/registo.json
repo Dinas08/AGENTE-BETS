@@ -724,6 +724,17 @@
    "duracao": 58.9,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261228_santaclara_estrela": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-28T10:23",
+   "tipo": "jogo",
+   "tema": "Santa Clara 4-0 Estrela: zero remates à baliza e a primeira vitória em casa desde setembro",
+   "match_id": "20261227-P1-santaclara-estrela",
+   "hora": "12:30",
+   "duracao": 64.9,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
