@@ -4653,7 +4653,12 @@
    "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Hull x Leeds: Menos de 2.5 golos (@1.77)\n   <i>↳ golos esperados 1.0 – 1.2</i>\n• Benfica x Sp Lisbon: Ambas marcam (@1.42)\n   <i>↳ golos esperados 2.0 – 1.4</i>\n• Everton x Man City: Mais de 2.5 golos (@1.59)\n   <i>↳ golos esperados 1.0 – 2.3</i>\n\n💰 Odd total: <b>4.00</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-29T19:30:00",
    "estado": "pendente",
-   "enviar_a": "2026-12-29T16:30:00"
+   "enviar_a": "2026-12-29T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4044,
+    "5728356568": 4045
+   },
+   "admin_msg": 4044
   },
   {
    "pid": "2901115914",
@@ -4676,7 +4681,12 @@
    "expira": "2026-12-29T19:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-29T16:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4046,
+    "5728356568": 4047
+   },
+   "admin_msg": 4046
   },
   {
    "pid": "2901115915",
@@ -4699,7 +4709,12 @@
    "expira": "2026-12-29T19:30:00",
    "estado": "pendente",
    "enviar_a": "2026-12-29T16:30:00",
-   "extra": true
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4048,
+    "5728356568": 4049
+   },
+   "admin_msg": 4048
   }
  ],
  "ultimo_resumo": 549,
