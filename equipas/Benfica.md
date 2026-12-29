@@ -11,3 +11,5 @@
 
 ## 2026-12-21
 - Rio Ave 2-5 Benfica (83%): leitura boa (Mais 2.5, BTTS); o Benfica sofre mais do que o previsto (+12% da aprendizagem confirma-se). Cantos 4-4 falharam Mais 9.5.
+
+- 2026-12-29 · 3-1 Sporting (29/12, 51%): ataque lido bem (+8%); Mais 2.5 e BTTS certos.

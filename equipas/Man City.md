@@ -22,3 +22,5 @@
 - 2026-12-12 · 3-3 Chelsea (12/12, 59%): autogolo Colwill 84' empata após City estar atrás duas vezes; sofre 3 golos em casa, 4.º jogo sem ganhar. Manter ≤50%.
 
 - 15/12 Carabao: 5-0 Bradford (rotação total); BTTS e cantos Mais 9.5 falharam; favorito esmagador em taça não dá BTTS.
+
+- 2026-12-29 · 0-0 em Everton (29/12, 63% ao City): Maresca rodou (Rulli), equipa "flat" fora; reforça quebra de forma/rotação: teto ≤55%.

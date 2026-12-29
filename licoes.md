@@ -64,6 +64,8 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 ## Em observação (1 ocorrência — confirmar antes de agir)
 
+- 2026-12-29 · Everton 0-0 Man City (63%, desfecho a 21%, rotação anunciada, Rulli no lugar de Donnarumma), Tottenham 1-1 Brighton (xG 2.17-1.24, azar), Casa Pia 2-2 Famalicão (empate aos 90+5'), Hull 0-5 Leeds (Hull com 11 baixas, Menos 2.5 a 55% falhou). "Não há empate" a 71-72% falhou 2/2 e cartões Menos 4.5 4/5 ❌ (reforçam lições ativas). Novo: com 8+ ausentes (Hull) usar +12 a +15% nos sofridos; a aprendizagem não deve anular. 1 ocorrência.
+
 - 2026-12-28 · Liga Portugal: BTTS "Não" a 52-60% falhou em Porto 3-1 Nacional e Gil Vicente 1-1 Arouca; Braga (5 baixas) ganhou 2-0 sem sofrer, o +10% de sofridos foi excessivo. Gil Vicente 50% em casa empatou: reforça a lição ativa de casa ≤45%. 1 dia, observar.
 
 - 2026-12-27 · Arsenal 1-1 Palace (70%, desfecho a 18%, Palace com 8 baixas): 9 jogos seguidos sem baliza a zero e 5 empates; reforça "favorito dominante sem golos" e quebra de forma de grandes. Para o Arsenal fora: ≤60% e sem Mais 2.5 acima de 60%. Cantos S52 final 25% (5/20) e cartões Menos 4.5 a 65%+ 1/5: tetos já ativos confirmados.

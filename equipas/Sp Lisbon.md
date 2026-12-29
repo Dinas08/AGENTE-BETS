@@ -12,3 +12,5 @@
 - 08/12/2026 (Champions): 0-0 em Roma sem Quaresma e Ioannidis; xG melhor que a Roma e penálti pedido recusado. 8.º lugar com 11 pts. A lição "grande português fora na Europa" não se aplicou: Sporting europeu aguenta fora de casa (≥ empate a ~35%).
 
 - Sp Lisbon 3-1 Estoril (21/12, 88%): leitura certa; BTTS Não falhou (golo tardio Estoril). Em casa marca 3+ contra equipas médias.
+
+- 2026-12-29 · 1-3 em Benfica (29/12): sofreu 3 em jogo grande fora, plantel completo; derrota sem justificar crise.
