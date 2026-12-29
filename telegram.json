@@ -2910,7 +2910,7 @@
    "prob": 0.6666,
    "odd_casa": null,
    "data": "2026-12-29",
-   "resultado": null,
+   "resultado": true,
    "message_id": 553
   }
  ],
@@ -4841,15 +4841,34 @@
    },
    "texto": "❌ RED na múltipla (0/2 pernas certas até agora)",
    "expira": "2026-12-30T22:10:45.107948",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 4066,
     "5728356568": 4067
    },
    "admin_msg": 4066
+  },
+  {
+   "pid": "2923101319",
+   "origem": "resultado",
+   "data": "2026-12-29",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 553,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nBenfica 3-1 Sp Lisbon",
+   "expira": "2026-12-30T23:10:13.852690",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 4068,
+    "5728356568": 4069
+   },
+   "admin_msg": 4068
   }
  ],
  "ultimo_resumo": 549,
- "offset_admin": 820374107,
+ "offset_admin": 820374109,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAICJWsgg143lzOnQveTC4rG9Wm1dmMVAALAHgACmEOJU4kaHY1qYA1QPQQ"
 }

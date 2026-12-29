@@ -1,23 +1,24 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 29/12/2026 22:18. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 29/12/2026 23:14. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
-- **Últimos 30 dias:** 39 Green · 28 Red → **58%** de acerto (o modelo esperava 66%).
-- **Desde o início:** 142 Green · 82 Red → **63%** de acerto (o modelo esperava 65%).
+- **Últimos 7 dias:** 1 Green · 0 Red → **100%** de acerto (o modelo esperava 67%).
+- **Últimos 30 dias:** 40 Green · 28 Red → **59%** de acerto (o modelo esperava 66%).
+- **Desde o início:** 143 Green · 82 Red → **64%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 32.
 
 ## Alertas
 - ⚠️ **Cantos** (mercado): acerto 50% em 8 dicas, o modelo esperava 63%.
 - ⚠️ **Bundesliga** (liga): acerto 56% em 16 dicas, o modelo esperava 65%.
 - ⚠️ **Liga Europa** (liga): acerto 43% em 14 dicas, o modelo esperava 65%.
-- ⚠️ **Liga Portugal** (liga): acerto 45% em 11 dicas, o modelo esperava 60%.
+- ⚠️ **Liga Portugal** (liga): acerto 50% em 12 dicas, o modelo esperava 61%.
 - ⚠️ **< 55%** (faixa): acerto 40% em 25 dicas, o modelo esperava 52%.
 - ⚠️ **💎 Odd alta** (tipo): acerto 33% em 15 dicas, o modelo esperava 58%.
 
 ## Por mercado
 | Mercado | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| Golos +/- | 77 | 69% | 67% | ✅ bem |
+| Golos +/- | 78 | 69% | 67% | ✅ bem |
 | Resultado 1X2 | 75 | 64% | 66% | ✅ bem |
 | Ambas marcam | 50 | 56% | 60% | ✅ bem |
 | Cantos | 8 | 50% | 63% | ⬇️ confiança a mais |
@@ -36,7 +37,7 @@ _Atualizado automaticamente a 29/12/2026 22:18. Só dicas publicadas e já decid
 | Bundesliga | 16 | 56% | 65% | ⬇️ confiança a mais |
 | Liga Europa | 14 | 43% | 65% | ⬇️ confiança a mais |
 | Brasileirão | 13 | 77% | 64% | ⬆️ confiança a menos |
-| Liga Portugal | 11 | 45% | 60% | ⬇️ confiança a mais |
+| Liga Portugal | 12 | 50% | 61% | ⬇️ confiança a mais |
 | Eredivisie | 8 | 88% | 69% | ⬆️ confiança a menos |
 | MLS | 7 | 57% | 63% | ⏳ poucos dados |
 | Liga Belga | 5 | 80% | 66% | ⏳ poucos dados |
@@ -51,20 +52,20 @@ _Atualizado automaticamente a 29/12/2026 22:18. Só dicas publicadas e já decid
 | Faixa | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
 | 55-65% | 92 | 58% | 60% | ✅ bem |
-| 65-75% | 82 | 71% | 70% | ✅ bem |
+| 65-75% | 83 | 71% | 70% | ✅ bem |
 | < 55% | 25 | 40% | 52% | ⬇️ confiança a mais |
 | ≥ 75% | 25 | 84% | 78% | ✅ bem |
 
 ## Por tipo de dica
 | Tipo | Dicas | Acerto | Esperado | Leitura |
 |---|---|---|---|---|
-| ☀️ Manhã | 171 | 65% | 66% | ✅ bem |
+| ☀️ Manhã | 172 | 65% | 66% | ✅ bem |
 | 🌎 Américas | 20 | 65% | 62% | ✅ bem |
 | 🌙 Tardia | 18 | 72% | 64% | ⬆️ confiança a menos |
 | 💎 Odd alta | 15 | 33% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 4 apostas extra que ficaram por publicar, 1 teriam dado Green (**25%**), contra 63% das publicadas.
+Das 4 apostas extra que ficaram por publicar, 1 teriam dado Green (**25%**), contra 64% das publicadas.
 
 ## Últimos Reds
 - 13/12 · Inter x Torino **3-3** · xG 2.8-1.1 · Vitória Inter (80%, Resultado 1X2)
