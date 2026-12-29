@@ -746,6 +746,17 @@
    "duracao": 66.5,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261229_benfica_sporting_dia": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-29T10:34",
+   "tipo": "antevisao",
+   "tema": "Dérbi hoje: Durán e Rafa aptos, Sporting completo e Pavlidis (18) contra Suárez (9) (Benfica 52%)",
+   "match_id": "20261229-P1-benfica-splisbon",
+   "hora": "19:00",
+   "duracao": 62.5,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
