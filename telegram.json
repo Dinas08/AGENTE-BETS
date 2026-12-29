@@ -2900,6 +2900,18 @@
    "resultado": true,
    "extra": true,
    "message_id": 546
+  },
+  {
+   "id": "20261229-P1-benfica-splisbon|over_2.5",
+   "match_id": "20261229-P1-benfica-splisbon",
+   "key": "over_2.5",
+   "texto": "Mais de 2.5 golos",
+   "jogo": "Benfica x Sp Lisbon",
+   "prob": 0.6666,
+   "odd_casa": null,
+   "data": "2026-12-29",
+   "resultado": null,
+   "message_id": 553
   }
  ],
  "multiplas": [
@@ -4173,6 +4185,38 @@
    "prob": 0.4263,
    "resultado": false,
    "message_id": 540
+  },
+  {
+   "data": "2026-12-29",
+   "tipo": "segura",
+   "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+   "partes": [
+    "20261229-E0-everton-mancity|2",
+    "20261229-P1-benfica-splisbon|over_2.5"
+   ],
+   "pernas": [
+    {
+     "id": "20261229-E0-everton-mancity|2",
+     "match_id": "20261229-E0-everton-mancity",
+     "key": "2",
+     "prob": 0.6674,
+     "odd_casa": 1.62,
+     "jogo": "Everton x Man City",
+     "texto": "Vitória Man City"
+    },
+    {
+     "id": "20261229-P1-benfica-splisbon|over_2.5",
+     "match_id": "20261229-P1-benfica-splisbon",
+     "key": "over_2.5",
+     "prob": 0.6666,
+     "odd_casa": null,
+     "jogo": "Benfica x Sp Lisbon",
+     "texto": "Mais de 2.5 golos"
+    }
+   ],
+   "prob": 0.4449,
+   "resultado": null,
+   "message_id": 552
   }
  ],
  "balancos": [
@@ -4535,8 +4579,13 @@
    },
    "texto": "🇵🇹 <b>LIGA PORTUGAL – TERÇA 29/12</b>\nBenfica x Sp Lisbon | 20h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.42</b> (estimativa nas casas)\n\n📊 Golos esperados: Benfica 2.0 – Sp Lisbon 1.4\n📊 Benfica: 6 vitórias nos últimos 6 jogos, xG 16.0 contra 4.0\n📊 Sp Lisbon: 5 vitórias nos últimos 6 jogos, xG 11.6 contra 6.7\n🚑 Benfica sem Silva, Durán\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-29T20:45:00",
-   "estado": "pendente",
-   "enviar_a": "2026-12-29T17:45:00"
+   "estado": "publicada",
+   "enviar_a": "2026-12-29T17:45:00",
+   "admin_msgs": {
+    "5575304800": 4058,
+    "5728356568": 4059
+   },
+   "admin_msg": 4058
   },
   {
    "pid": "2901115911",
@@ -4603,7 +4652,7 @@
    },
    "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Everton x Man City: Vitória Man City (@1.62)\n• Benfica x Sp Lisbon: Mais de 2.5 golos (@1.42)\n\n💰 Odd total: <b>2.30</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-29T20:15:00",
-   "estado": "pendente",
+   "estado": "publicada",
    "enviar_a": "2026-12-29T17:15:00",
    "admin_msgs": {
     "5575304800": 4054,
@@ -4728,6 +4777,6 @@
   }
  ],
  "ultimo_resumo": 549,
- "offset_admin": 820374099,
+ "offset_admin": 820374107,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAICJWsgg143lzOnQveTC4rG9Wm1dmMVAALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
