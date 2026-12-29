@@ -4215,7 +4215,7 @@
     }
    ],
    "prob": 0.4449,
-   "resultado": null,
+   "resultado": false,
    "message_id": 552
   }
  ],
@@ -4828,6 +4828,25 @@
     "5728356568": 4063
    },
    "admin_msg": 4062
+  },
+  {
+   "pid": "2922104518",
+   "origem": "resultado",
+   "data": "2026-12-29",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 552,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "❌ RED na múltipla (0/2 pernas certas até agora)",
+   "expira": "2026-12-30T22:10:45.107948",
+   "estado": "pendente",
+   "admin_msgs": {
+    "5575304800": 4066,
+    "5728356568": 4067
+   },
+   "admin_msg": 4066
   }
  ],
  "ultimo_resumo": 549,
