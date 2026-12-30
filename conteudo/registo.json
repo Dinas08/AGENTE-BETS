@@ -768,6 +768,17 @@
    "duracao": 68.1,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261230_hull_leeds": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-30T10:23",
+   "tipo": "jogo",
+   "tema": "Hull 0-5 Leeds: o herói saiu do banco e dúvida por lesão",
+   "match_id": "20261229-E0-hull-leeds",
+   "hora": "12:30",
+   "duracao": 65.3,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
