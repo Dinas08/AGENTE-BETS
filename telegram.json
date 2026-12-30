@@ -4761,6 +4761,336 @@
     "5728356568": 4089
    },
    "admin_msg": 4088
+  },
+  {
+   "pid": "3017532717",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-fulham-arsenal|2",
+    "match_id": "20261230-E0-fulham-arsenal",
+    "key": "2",
+    "texto": "Vitória Arsenal",
+    "jogo": "Fulham x Arsenal",
+    "prob": 0.6882,
+    "odd_casa": 1.47,
+    "data": "2026-12-30",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nFulham x Arsenal | 19h30\n\n✅ <b>Dica: Vitória Arsenal</b>\n💰 Odd: <b>1.47</b>\n\n📊 Golos esperados: Fulham 0.8 – Arsenal 2.1\n📊 Fulham: 0 vitórias nos últimos 6 jogos, xG 6.7 contra 14.1\n📊 Arsenal: 2 vitórias nos últimos 6 jogos, xG 12.0 contra 9.1\n🚑 Fulham sem Bobb\n🚑 Arsenal sem Saka\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4108,
+    "5728356568": 4109
+   },
+   "admin_msg": 4108
+  },
+  {
+   "pid": "3017532718",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-coventry-brentford|over_2.5",
+    "match_id": "20261230-E0-coventry-brentford",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Coventry x Brentford",
+    "prob": 0.6409,
+    "odd_casa": 1.57,
+    "data": "2026-12-30",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nCoventry x Brentford | 19h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.57</b>\n\n📊 Golos esperados: Coventry 1.1 – Brentford 2.2\n📊 Coventry: 1 vitória nos últimos 6 jogos, xG 7.3 contra 13.2\n📊 Brentford: 2 vitórias nos últimos 6 jogos, xG 10.4 contra 12.6\n🚑 Coventry sem Wright, Awoniyi, Eccles, Yirenkyi\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4110,
+    "5728356568": 4111
+   },
+   "admin_msg": 4110
+  },
+  {
+   "pid": "3017532719",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-astonvilla-liverpool|btts_sim",
+    "match_id": "20261230-E0-astonvilla-liverpool",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Aston Villa x Liverpool",
+    "prob": 0.6623,
+    "odd_casa": null,
+    "data": "2026-12-30",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nAston Villa x Liverpool | 20h15\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.41</b> (estimativa nas casas)\n\n📊 Golos esperados: Aston Villa 1.9 – Liverpool 1.5\n📊 Aston Villa: 4 vitórias nos últimos 6 jogos, xG 12.5 contra 6.4\n📊 Liverpool: 2 vitórias nos últimos 6 jogos, xG 11.9 contra 8.2\n🚑 Aston Villa sem Goretzka, Onana, Lindelöf\n🚑 Liverpool sem Kerkez, Dijk, Ekitike, Gravenberch\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T17:15:00",
+   "admin_msgs": {
+    "5575304800": 4122,
+    "5728356568": 4123
+   },
+   "admin_msg": 4122
+  },
+  {
+   "pid": "3017532720",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-ipswich-chelsea|2",
+    "match_id": "20261230-E0-ipswich-chelsea",
+    "key": "2",
+    "texto": "Vitória Chelsea",
+    "jogo": "Ipswich x Chelsea",
+    "prob": 0.6512,
+    "odd_casa": 1.61,
+    "data": "2026-12-30",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nIpswich x Chelsea | 20h15\n\n✅ <b>Dica: Vitória Chelsea</b>\n💰 Odd: <b>1.61</b>\n\n📊 Golos esperados: Ipswich 1.0 – Chelsea 2.2\n📊 Ipswich: 0 vitórias nos últimos 6 jogos, xG 5.5 contra 10.9\n📊 Chelsea: 3 vitórias nos últimos 6 jogos, xG 10.4 contra 9.2\n🚑 Ipswich sem Palacios, Furlong\n🚑 Chelsea sem James, Hato, Pedro\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T17:15:00",
+   "admin_msgs": {
+    "5575304800": 4124,
+    "5728356568": 4125
+   },
+   "admin_msg": 4124
+  },
+  {
+   "pid": "3017532721",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-P1-estoril-alverca|over_2.5",
+    "match_id": "20261230-P1-estoril-alverca",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Estoril x Alverca",
+    "prob": 0.5582,
+    "odd_casa": 1.81,
+    "data": "2026-12-30",
+    "resultado": null,
+    "tipo": "odd_alta"
+   },
+   "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – QUARTA 30/12</b>\nEstoril x Alverca | 20h15\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.81</b>\n\n📊 Golos esperados: Estoril 1.4 – Alverca 1.4\n📊 Estoril: 1 vitória nos últimos 6 jogos, xG 7.4 contra 10.8\n📊 Alverca: 2 vitórias nos últimos 6 jogos, xG 6.9 contra 6.4\n🚑 Estoril sem Ferro, Garcia, Salazar, Xeka\n🚑 Alverca sem Gui, Meupiyou\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T20:15:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T17:15:00",
+   "admin_msgs": {
+    "5575304800": 4126,
+    "5728356568": 4127
+   },
+   "admin_msg": 4126
+  },
+  {
+   "pid": "3017532722",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-30",
+    "tipo": "segura",
+    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
+    "partes": [
+     "20261230-E0-fulham-arsenal|2",
+     "20261230-E0-astonvilla-liverpool|btts_sim",
+     "20261230-E0-ipswich-chelsea|2"
+    ],
+    "pernas": [
+     {
+      "id": "20261230-E0-fulham-arsenal|2",
+      "match_id": "20261230-E0-fulham-arsenal",
+      "key": "2",
+      "prob": 0.6882,
+      "odd_casa": 1.47,
+      "jogo": "Fulham x Arsenal",
+      "texto": "Vitória Arsenal"
+     },
+     {
+      "id": "20261230-E0-astonvilla-liverpool|btts_sim",
+      "match_id": "20261230-E0-astonvilla-liverpool",
+      "key": "btts_sim",
+      "prob": 0.6623,
+      "odd_casa": null,
+      "jogo": "Aston Villa x Liverpool",
+      "texto": "Ambas marcam"
+     },
+     {
+      "id": "20261230-E0-ipswich-chelsea|2",
+      "match_id": "20261230-E0-ipswich-chelsea",
+      "key": "2",
+      "prob": 0.6512,
+      "odd_casa": 1.61,
+      "jogo": "Ipswich x Chelsea",
+      "texto": "Vitória Chelsea"
+     }
+    ],
+    "prob": 0.2968,
+    "resultado": null
+   },
+   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Fulham x Arsenal: Vitória Arsenal (@1.47)\n• Aston Villa x Liverpool: Ambas marcam (@1.41)\n• Ipswich x Chelsea: Vitória Chelsea (@1.61)\n\n💰 Odd total: <b>3.34</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4112,
+    "5728356568": 4113
+   },
+   "admin_msg": 4112
+  },
+  {
+   "pid": "3017532723",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "multiplas",
+   "registo": {
+    "data": "2026-12-30",
+    "tipo": "turbo",
+    "titulo": "🚀 <b>MÚLTIPLA TURBO</b>",
+    "partes": [
+     "20261230-E0-coventry-brentford|2",
+     "20261230-E0-astonvilla-liverpool|over_2.5",
+     "20261230-E0-ipswich-chelsea|over_2.5"
+    ],
+    "pernas": [
+     {
+      "id": "20261230-E0-coventry-brentford|2",
+      "match_id": "20261230-E0-coventry-brentford",
+      "key": "2",
+      "prob": 0.6295,
+      "odd_casa": 1.75,
+      "jogo": "Coventry x Brentford",
+      "texto": "Vitória Brentford",
+      "porque": "golos esperados 1.1 – 2.2 · Brentford 2V em 6"
+     },
+     {
+      "id": "20261230-E0-astonvilla-liverpool|over_2.5",
+      "match_id": "20261230-E0-astonvilla-liverpool",
+      "key": "over_2.5",
+      "prob": 0.6597,
+      "odd_casa": 1.42,
+      "jogo": "Aston Villa x Liverpool",
+      "texto": "Mais de 2.5 golos",
+      "porque": "golos esperados 1.9 – 1.5"
+     },
+     {
+      "id": "20261230-E0-ipswich-chelsea|over_2.5",
+      "match_id": "20261230-E0-ipswich-chelsea",
+      "key": "over_2.5",
+      "prob": 0.6214,
+      "odd_casa": 1.59,
+      "jogo": "Ipswich x Chelsea",
+      "texto": "Mais de 2.5 golos",
+      "porque": "golos esperados 1.0 – 2.2"
+     }
+    ],
+    "prob": 0.2581,
+    "resultado": null
+   },
+   "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Coventry x Brentford: Vitória Brentford (@1.75)\n   <i>↳ golos esperados 1.1 – 2.2 · Brentford 2V em 6</i>\n• Aston Villa x Liverpool: Mais de 2.5 golos (@1.42)\n   <i>↳ golos esperados 1.9 – 1.5</i>\n• Ipswich x Chelsea: Mais de 2.5 golos (@1.59)\n   <i>↳ golos esperados 1.0 – 2.2</i>\n\n💰 Odd total: <b>3.95</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4114,
+    "5728356568": 4115
+   },
+   "admin_msg": 4114
+  },
+  {
+   "pid": "3017532724",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-crystalpalace-bournemouth|btts_sim",
+    "match_id": "20261230-E0-crystalpalace-bournemouth",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Crystal Palace x Bournemouth",
+    "prob": 0.6191,
+    "odd_casa": null,
+    "data": "2026-12-30",
+    "resultado": null,
+    "extra": true
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nCrystal Palace x Bournemouth | 19h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.51</b> (estimativa nas casas)\n\n📊 Golos esperados: Crystal Palace 1.4 – Bournemouth 1.6\n📊 Crystal Palace: 1 vitória nos últimos 6 jogos, xG 6.2 contra 10.4\n📊 Bournemouth: 1 vitória nos últimos 6 jogos, xG 9.3 contra 9.9\n🚑 Crystal Palace sem Mateta, Larsen, Sarr, Chilwell\n🚑 Bournemouth sem Truffert, Evanilson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4116,
+    "5728356568": 4117
+   },
+   "admin_msg": 4116
+  },
+  {
+   "pid": "3017532725",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-manunited-sunderland|1",
+    "match_id": "20261230-E0-manunited-sunderland",
+    "key": "1",
+    "texto": "Vitória Man United",
+    "jogo": "Man United x Sunderland",
+    "prob": 0.5927,
+    "odd_casa": 1.55,
+    "data": "2026-12-30",
+    "resultado": null,
+    "extra": true
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nMan United x Sunderland | 19h30\n\n✅ <b>Dica: Vitória Man United</b>\n💰 Odd: <b>1.55</b>\n\n📊 Golos esperados: Man United 1.9 – Sunderland 1.0\n📊 Man United: 2 vitórias nos últimos 6 jogos, xG 12.2 contra 9.7\n📊 Sunderland: 2 vitórias nos últimos 6 jogos, xG 7.0 contra 9.7\n🚑 Man United sem Sesko, Yoro, Baleba, Ugarte\n🚑 Sunderland sem Brobbey, Xhaka, Talbi, Alderete\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4118,
+    "5728356568": 4119
+   },
+   "admin_msg": 4118
+  },
+  {
+   "pid": "3017532726",
+   "origem": "dicas",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-newcastle-nottmforest|cantos_over_9.5",
+    "match_id": "20261230-E0-newcastle-nottmforest",
+    "key": "cantos_over_9.5",
+    "texto": "Mais de 9.5 cantos",
+    "jogo": "Newcastle x Nott'm Forest",
+    "prob": 0.5508,
+    "odd_casa": null,
+    "data": "2026-12-30",
+    "resultado": null,
+    "extra": true
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nNewcastle x Nott&#x27;m Forest | 19h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.67</b> (estimativa nas casas)\n\n📊 Golos esperados: Newcastle 1.6 – Nott&#x27;m Forest 1.1\n📊 Newcastle: 4 vitórias nos últimos 6 jogos, xG 8.0 contra 8.6\n📊 Nott&#x27;m Forest: 2 vitórias nos últimos 6 jogos, xG 9.9 contra 8.4\n🚑 Newcastle sem Livramento\n🚑 Nott&#x27;m Forest sem Wood, Savona, Schlager, Munoz\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4120,
+    "5728356568": 4121
+   },
+   "admin_msg": 4120
   }
  ],
  "ultimo_resumo": 556,
