@@ -1,1151 +1,928 @@
 {
-  "atualizado_em": "2026-12-29",
-  "equipas": {
-    "Hull": {
-      "golos_marcados": -6,
-      "golos_sofridos": 6,
-      "motivo": "11 fora: Coyle, Targett, Stroud, McBurnie, Iroegbunam, Morita, Matazo; Norton-Cuffy e Gourna-Douath castigados; Giles e Mendy dúvidas (28/12)",
-      "ausentes": [
-        {
-          "jogador": "Norton-Cuffy",
-          "motivo": "castigo (5 amarelos)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Gourna-Douath",
-          "motivo": "castigo (5 amarelos)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Coyle",
-          "motivo": "concussão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Targett",
-          "motivo": "tornozelo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Stroud",
-          "motivo": "gémeo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "McBurnie",
-          "motivo": "coxa",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Iroegbunam",
-          "motivo": "isquiotibiais",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Morita",
-          "motivo": "muscular",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Matazo",
-          "motivo": "joelho",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Giles",
-          "motivo": "gémeo (dúvida)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Mendy",
-          "motivo": "isquiotibiais (dúvida)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.theleedspress.com/hull-city-vs-leeds-united-team-news-as-11-out-4-doubts-55097"
-      ],
-      "valido_ate": "2026-12-30"
+ "atualizado_em": "2026-12-30",
+ "equipas": {
+  "Hull": {
+   "golos_marcados": -6,
+   "golos_sofridos": 6,
+   "motivo": "11 fora: Coyle, Targett, Stroud, McBurnie, Iroegbunam, Morita, Matazo; Norton-Cuffy e Gourna-Douath castigados; Giles e Mendy dúvidas (28/12)",
+   "ausentes": [
+    {
+     "jogador": "Norton-Cuffy",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
     },
-    "Tottenham": {
-      "golos_marcados": -2,
-      "golos_sofridos": 3,
-      "motivo": "Maddison fora/fora do onze (joelho), Dubravka, Savio, Adarabioyo, Mudryk, Odobert e Simons fora; Marmoush dúvida (28/12); Solanke titular, Maddison incerto",
-      "ausentes": [
-        {
-          "jogador": "Maddison",
-          "motivo": "joelho (fora do onze)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Dubravka",
-          "motivo": "joelho",
-          "importancia": "suplente"
-        },
-        {
-          "jogador": "Savio",
-          "motivo": "coxa",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Adarabioyo",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Mudryk",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Odobert",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Simons",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Marmoush",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.thesportsbank.net/football/tottenham/marmoush-dubravka-savio/"
-      ],
-      "valido_ate": "2026-12-30"
+    {
+     "jogador": "Gourna-Douath",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
     },
-    "Aston Villa": {
-      "golos_marcados": -1,
-      "golos_sofridos": 2,
-      "motivo": "Goretzka e Onana fora; Lindelöf pode regressar; 3 vitórias seguidas (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Goretzka",
-          "motivo": "isquiotibiais",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Onana",
-          "motivo": "ligamento cruzado",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Lindelöf",
-          "motivo": "isquiotibiais (pode regressar)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.thestatszone.com/aston-villa-vs-liverpool-preview-team-news-prediction-256673"
-      ],
-      "valido_ate": "2026-12-31"
+    {
+     "jogador": "Coyle",
+     "motivo": "concussão",
+     "importancia": "titular"
     },
-    "Sunderland": {
-      "golos_marcados": -6,
-      "golos_sofridos": 4,
-      "motivo": "Brobbey, Xhaka, Talbi, Meunier, Browne, Mundle fora; Alderete perto (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Brobbey",
-          "motivo": "recaída coxa",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Xhaka",
-          "motivo": "recaída",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Talbi",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Alderete",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Browne",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Meunier",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Mundle",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://britbrief.co.uk/sports/football/sunderland-injury-blow-brobbey-out-several-doubts-for-everton.html",
-        "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
-      ],
-      "valido_ate": "2026-12-31"
+    {
+     "jogador": "Targett",
+     "motivo": "tornozelo",
+     "importancia": "titular"
     },
-    "Leeds": {
-      "golos_marcados": -2,
-      "golos_sofridos": 2,
-      "motivo": "Aaronson e Joseph fora; Stach e Gudmundsson dúvidas; Ampadu regressa de castigo (28/12)",
-      "ausentes": [
-        {
-          "jogador": "Aaronson",
-          "motivo": "pé",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Mateo Joseph",
-          "motivo": "joelho",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Stach",
-          "motivo": "costelas (dúvida)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Gudmundsson",
-          "motivo": "adutor (dúvida)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.theleedspress.com/hull-city-vs-leeds-united-team-news-as-11-out-4-doubts-55097"
-      ],
-      "valido_ate": "2026-12-30"
+    {
+     "jogador": "Stroud",
+     "motivo": "gémeo",
+     "importancia": "titular"
     },
-    "Everton": {
-      "golos_marcados": -1,
-      "golos_sofridos": 1,
-      "motivo": "Norgaard fora (Aquiles); Garner regressa; 7 jogos sem ganhar, Moyes sob pressão; Grealish inelegível (emprestado pelo City) (28/12)",
-      "ausentes": [
-        {
-          "jogador": "Norgaard",
-          "motivo": "tendão de Aquiles",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Grealish",
-          "motivo": "inelegível contra o City (emprestado)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.livescore.com/en/news/football/premier-league/predictions/everton-vs-manchester-city-predictions-29-12-2026/"
-      ],
-      "valido_ate": "2026-12-30"
+    {
+     "jogador": "McBurnie",
+     "motivo": "coxa",
+     "importancia": "titular"
     },
-    "Fulham": {
-      "golos_marcados": -2,
-      "golos_sofridos": 3,
-      "motivo": "Arbeloa sob pressão, 8 jogos sem ganhar; Robinson e Charles regressam; Sessegnon, Bobb, King fora (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Sessegnon",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Bobb",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "King",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.sportsmole.co.uk/football/fulham/predicted-lineups/charles-robinson-return-how-fulham-could-line-up-against-arsenal_611951.html"
-      ],
-      "valido_ate": "2026-12-30"
+    {
+     "jogador": "Iroegbunam",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
     },
-    "Brighton": {
-      "golos_marcados": 0,
-      "golos_sofridos": 2,
-      "motivo": "Dunk, Ferguson, Mitoma, Yalcouye fora; Tzimas dúvida (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Lewis Dunk",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Evan Ferguson",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Mitoma",
-          "motivo": "lesão (já treina)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Yalcouye",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html"
-      ],
-      "valido_ate": "2026-12-31"
+    {
+     "jogador": "Morita",
+     "motivo": "muscular",
+     "importancia": "titular"
     },
-    "Brentford": {
-      "golos_marcados": -2,
-      "golos_sofridos": 3,
-      "motivo": "Hickey fora; Wilson e Jensen dúvidas; Kelleher já cumpriu castigo (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Kelleher",
-          "motivo": "castigo (vermelho)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Nathan Collins",
-          "motivo": "joelho",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Aaron Hickey",
-          "motivo": "isquiotibiais",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Rico Henry",
-          "motivo": "anca",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Callum Wilson",
-          "motivo": "isquiotibiais",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Jannik Schuster",
-          "motivo": "tornozelo",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026"
-      ],
-      "valido_ate": "2026-12-28"
+    {
+     "jogador": "Matazo",
+     "motivo": "joelho",
+     "importancia": "titular"
     },
-    "Ipswich": {
-      "golos_marcados": -3,
-      "golos_sofridos": 4,
-      "motivo": "Treinador interino Aluko (O'Neil despedido após 0-4), 10 jogos sem ganhar; Palacios e Furlong fora (29/12: Emersonn dúvida)",
-      "ausentes": [
-        {
-          "jogador": "Palacios",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Furlong",
-          "motivo": "lesão",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026",
-        "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026"
-      ],
-      "valido_ate": "2026-12-31"
+    {
+     "jogador": "Giles",
+     "motivo": "gémeo (dúvida)",
+     "importancia": "titular"
     },
-    "Newcastle": {
-      "golos_marcados": -1,
-      "golos_sofridos": 1,
-      "motivo": "Wissa regressa de castigo, Burn apto; Livramento fora (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Livramento",
-          "motivo": "isquiotibiais",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://premierleaguenewsnow.com/2026/12/29/newcastle-predicted-lineup-nottingham-forest-wissa/"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Man City": {
-      "golos_marcados": -4,
-      "golos_sofridos": 0,
-      "motivo": "Maresca admite rotação em Everton; Kovacic fora; Donnarumma pode descansar (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Kovacic",
-          "motivo": "calcanhar",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.tntsports.co.uk/betting/tips/everton-vs-manchester-city-prediction-tips-and-odds-29-12-26/",
-        "https://dave.sport/news/everton-vs-man-city-preview-29-dec-2026/"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Man United": {
-      "golos_marcados": -4,
-      "golos_sofridos": 2,
-      "motivo": "Sesko, Yoro, Baleba, Ugarte fora; Cunha 50/50; Lisandro Martínez, Dorgu, De Ligt dúvidas (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Sesko",
-          "motivo": "lesão (até janeiro)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Yoro",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Baleba",
-          "motivo": "isquiotibiais (até janeiro)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Ugarte",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Mbeumo",
-          "motivo": "dúvida (tornozelo)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Lisandro Martínez",
-          "motivo": "provável fora",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "De Ligt",
-          "motivo": "provável fora",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Cunha",
-          "motivo": "doença/mazela (50/50)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Nott'm Forest": {
-      "golos_marcados": -3,
-      "golos_sofridos": 1,
-      "motivo": "Wood fora (isquiotibiais); Schlager, Munoz e Jair Cunha com mazelas (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Chris Wood",
-          "motivo": "isquiotibiais",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Savona",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Schlager",
-          "motivo": "mazela (dúvida)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Munoz",
-          "motivo": "mazela (dúvida)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://sports.yahoo.com/soccer/articles/nottingham-forest-trio-doubts-face-142600328.html"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Chelsea": {
-      "golos_marcados": -2,
-      "golos_sofridos": 2,
-      "motivo": "Reece James, Hato, Anselmino, Emegha fora; João Pedro dúvida (joelho); Colwill regressa (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Reece James",
-          "motivo": "joelho",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Hato",
-          "motivo": "costas",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Emegha",
-          "motivo": "isquiotibiais",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "João Pedro",
-          "motivo": "joelho (dúvida)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://thefalse9.com/2026/12/ipswich-town-vs-chelsea-lineups-team-news-joao-pedro-colwill-30-december.html",
-        "https://www.thesportsbank.net/football/chelsea/joao-pedro-emegha/"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Coventry": {
-      "golos_marcados": -4,
-      "golos_sofridos": 0,
-      "motivo": "Awoniyi e Eccles fora; Haji Wright já treina; Yirenkyi castigado; Rudoni dúvida (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Haji Wright",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Awoniyi",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Eccles",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Yirenkyi",
-          "motivo": "castigo",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
-        "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Arsenal": {
-      "golos_marcados": -1,
-      "golos_sofridos": 0,
-      "motivo": "Saka dúvida/provável fora (coxa) (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Saka",
-          "motivo": "lesão na coxa",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://thefalse9.com/2026/12/fulham-vs-arsenal-lineups-team-news-saka-robinson-30-december.html"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Crystal Palace": {
-      "golos_marcados": -6,
-      "golos_sofridos": 5,
-      "motivo": "Mateta, Strand Larsen, Sarr, Chilwell, Riad, Ahanor, Doucouré, Timber fora; Mitchell dúvida (27/12)",
-      "ausentes": [
-        {
-          "jogador": "Mateta",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Strand Larsen",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Sarr",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Chilwell",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Riad",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Ahanor",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Doucouré",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Timber",
-          "motivo": "lesão",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.espn.com/soccer/story/_/id/50877726/crystal-palace-vs-arsenal-team-news-injury-updates"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Club Brugge": {
-      "golos_marcados": 0,
-      "golos_sofridos": 2,
-      "motivo": "Ordóñez fora; Diakhon afastado por Leko",
-      "ausentes": [
-        {
-          "jogador": "Ordóñez",
-          "motivo": "metatarso partido (janeiro)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Diakhon",
-          "motivo": "fora da convocatória (disciplina)",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.voetbalprimeur.be/nieuws/2174070/leko-maakt-club-brugge-selectie-bekend-zonder-diakhon.html"
-      ],
-      "valido_ate": "2026-12-28"
-    },
-    "Charleroi": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "",
-      "ausentes": [
-        {
-          "jogador": "Nzita",
-          "motivo": "lesão muscular",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://news.bet365.nl/nl-nl/article/club-brugge-charleroi-in-pro-league-blessures-opstellingen-vorm-h2h-voorspellingen-tv-gids-odds-en-meer/2026122411170215913"
-      ],
-      "valido_ate": "2026-12-28"
-    },
-    "Standard": {
-      "golos_marcados": -8,
-      "golos_sofridos": 3,
-      "motivo": "Ayensa e Zeqiri fora, 3 jogos sem ganhar",
-      "ausentes": [
-        {
-          "jogador": "Ayensa",
-          "motivo": "lesão (melhor marcador)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Zeqiri",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Karamoko",
-          "motivo": "dúvida (joelho)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.telecomasia.net/sports-betting/tips/football/belgium-first-division-a/standard-liege-vs-union-st-gilloise-match-prediction-26-december-2026/"
-      ],
-      "valido_ate": "2026-12-28"
-    },
-    "St. Gilloise": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "",
-      "ausentes": [
-        {
-          "jogador": "Mac Allister",
-          "motivo": "ligamento cruzado",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Biondić",
-          "motivo": "tornozelo",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.fotmob.com/matches/union-stgilloise-vs-standard-liege/2o2d9v"
-      ],
-      "valido_ate": "2026-12-28"
-    },
-    "Gent": {
-      "golos_marcados": -3,
-      "golos_sofridos": 3,
-      "motivo": "Burgess e Ngom (defesas) fora longo prazo; Goore provável fora, Delorge e Van der Heyden dúvidas (26-27/12)",
-      "ausentes": [
-        {
-          "jogador": "Burgess",
-          "motivo": "tíbia (após paragem de inverno)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Ngom",
-          "motivo": "lesão grave, resto da época",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Goore",
-          "motivo": "provável fora",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Delorge",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://voetbalfocus.be/kaa-gent-blessures-goore-delorge-antwerp/",
-        "https://news.bet365.nl/nl-nl/article/gent-antwerp-wedtips-mogelijke-opstellingen-en-waar-te-kijken/2026122609012515043"
-      ],
-      "valido_ate": "2026-12-29"
-    },
-    "Estrela": {
-      "golos_marcados": -2,
-      "golos_sofridos": 2,
-      "motivo": "Scholze, Arévalo e Vezo fora; Encada dúvida (27/12)",
-      "ausentes": [
-        {
-          "jogador": "Scholze",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Arévalo",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Vezo",
-          "motivo": "indisponível",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Encada",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://sapo.pt/artigo/santa-clara-x-est-amadora-antevisao-ausencias-e-onzes-provaveis-6b304e274ecad1b7e5922326"
-      ],
-      "valido_ate": "2026-12-29"
-    },
-    "Santa Clara": {
-      "golos_marcados": 0,
-      "golos_sofridos": 1,
-      "motivo": "Lucas Soares fora (27/12)",
-      "ausentes": [
-        {
-          "jogador": "Lucas Soares",
-          "motivo": "lesão",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://sapo.pt/artigo/santa-clara-x-est-amadora-antevisao-ausencias-e-onzes-provaveis-6b304e274ecad1b7e5922326"
-      ],
-      "valido_ate": "2026-12-29"
-    },
-    "Antwerp": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "Hamdaoui lesionado; Busi afastado do plantel (27/12)",
-      "ausentes": [
-        {
-          "jogador": "Hamdaoui",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Busi",
-          "motivo": "afastado da A-kern",
-          "importancia": "suplente"
-        }
-      ],
-      "fontes": [
-        "https://voetbalfocus.be/kaa-gent-blessures-goore-delorge-antwerp/"
-      ],
-      "valido_ate": "2026-12-29"
-    },
-    "Arouca": {
-      "golos_marcados": -4,
-      "golos_sofridos": 3,
-      "motivo": "Puche, Galović e Pedro Santos fora; T. Esgaio dúvida (27/12)",
-      "ausentes": [
-        {
-          "jogador": "Puche",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Galović",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Pedro Santos",
-          "motivo": "provável fora",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Tiago Esgaio",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.sportsmole.co.uk/football/gil-vicente/preview/gil-vicente-vs-arouca-prediction-team-news-lineups_611834.html"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Gil Vicente": {
-      "golos_marcados": -2,
-      "golos_sofridos": 2,
-      "motivo": "Elimbi e Tchaptchet fora; Espigares dúvida; R. Esgaio regressa (27/12)",
-      "ausentes": [
-        {
-          "jogador": "Elimbi",
-          "motivo": "lesão muscular",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Tchaptchet",
-          "motivo": "isquiotibiais",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Espigares",
-          "motivo": "dúvida (joelho)",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.sportsmole.co.uk/football/gil-vicente/preview/gil-vicente-vs-arouca-prediction-team-news-lineups_611834.html"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Sp Braga": {
-      "golos_marcados": -5,
-      "golos_sofridos": 5,
-      "motivo": "Barisic, Lagerbielke, Wind, Niakaté e Marqués fora (WhoScored, 27/12)",
-      "ausentes": [
-        {
-          "jogador": "Jonas Wind",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Barisic",
-          "motivo": "lesão (regresso meados jan)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Lagerbielke",
-          "motivo": "muscular",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Niakaté",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Tomás Marqués",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.whoscored.com/matches/1997756/preview/portugal-liga-portugal-2026-2027-maritimo-braga"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Maritimo": {
-      "golos_marcados": -2,
-      "golos_sofridos": 0,
-      "motivo": "Yellu Santiago e Alani fora; Guzzo a recuperar (27/12); Rodrigo Andrade castigado, 12 jogos sem ganhar (28/12)",
-      "ausentes": [
-        {
-          "jogador": "Yellu Santiago",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Alani",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Guzzo",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Rodrigo Andrade",
-          "motivo": "castigo",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.whoscored.com/matches/1997756/preview/portugal-liga-portugal-2026-2027-maritimo-braga",
-        "https://sapo.pt/artigo/maritimo-x-sc-braga-antevisao-ausencias-e-onzes-provaveis-6b319fcfa27590ca0e0b4f2a"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Benfica": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "Rafa Silva, Durán e Barreiro recuperados, sem lesionados (Marco Silva, 28/12)",
-      "ausentes": [],
-      "fontes": [
-        "https://diariodistrito.sapo.pt/marco-silva-confirma-tres-regressos-e-analisa-sporting-temos-de-estar-a-um-nivel-altissimo/"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Sp Lisbon": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "Plantel completo, sem lesionados nem castigados (27-28/12)",
-      "ausentes": [],
-      "fontes": [
-        "https://rr.pt/bola-branca/noticia/sporting/2026/12/27/sporting-com-todos-aptos/499009/"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Porto": {
-      "golos_marcados": -1,
-      "golos_sofridos": 0,
-      "motivo": "Giménez e Vasco Sousa fora; 1.º lugar, 43 pts (28/12)",
-      "ausentes": [
-        {
-          "jogador": "Santiago Giménez",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Vasco Sousa",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://sapo.pt/artigo/duas-novidades-nos-convocados-do-fc-porto-para-o-nacional-69909980ebe090df2e7b2d26"
-      ],
-      "valido_ate": "2026-12-30"
-    },
-    "Famalicao": {
-      "golos_marcados": 0,
-      "golos_sofridos": 2,
-      "motivo": "Van Breemen, Meyer e Paulo Moreira fora (já falharam o jogo com o Porto) (28/12)",
-      "ausentes": [
-        {
-          "jogador": "Van Breemen",
-          "motivo": "boletim clínico",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Leny Meyer",
-          "motivo": "boletim clínico",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Paulo Moreira",
-          "motivo": "boletim clínico",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://sapo.pt/artigo/fc-famalicao-x-casa-pia-ac-antevisao-ausencias-e-onzes-provaveis-699b91c54c6a06671893b00b"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Liverpool": {
-      "golos_marcados": -4,
-      "golos_sofridos": 5,
-      "motivo": "Kerkez castigado; Van Dijk dúvida (joelho); Ekitike, Bradley, Endo, Gravenberch fora; Gakpo e Barcola dúvidas (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Kerkez",
-          "motivo": "castigo (5 amarelos)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Van Dijk",
-          "motivo": "joelho (dúvida)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Ekitike",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Gravenberch",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Bradley",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Endo",
-          "motivo": "lesão",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Gakpo",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Barcola",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://sports.yahoo.com/soccer/articles/preview-aston-villa-vs-liverpool-191500122.html",
-        "https://britbrief.co.uk/sports/football/liverpool-xi-vs-aston-villa-team-news-lineup-injury-latest.html"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Bournemouth": {
-      "golos_marcados": -2,
-      "golos_sofridos": 2,
-      "motivo": "7 jogos sem ganhar; Truffert castigado; Evanilson dúvida (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Truffert",
-          "motivo": "castigo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Evanilson",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://thefalse9.com/2026/12/crystal-palace-vs-bournemouth-lineups-team-news-truffert-evanilson-30-december.html"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Estoril": {
-      "golos_marcados": -2,
-      "golos_sofridos": 2,
-      "motivo": "Ferro castigado; Fabricio Garcia e Israel Salazar fora; Xeka dúvida (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Ferro",
-          "motivo": "castigo (amarelos)",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Fabricio Garcia",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Israel Salazar",
-          "motivo": "lesão",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Xeka",
-          "motivo": "dúvida",
-          "importancia": "titular"
-        }
-      ],
-      "fontes": [
-        "https://www.whoscored.com/matches/1997748/preview/portugal-liga-portugal-2026-2027-estoril-alverca"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Alverca": {
-      "golos_marcados": -3,
-      "golos_sofridos": 2,
-      "motivo": "Davy Gui castigado; Meupiyou, Abdulai, Touaizi, Zé Rafael fora; Baseya dúvida (29/12)",
-      "ausentes": [
-        {
-          "jogador": "Davy Gui",
-          "motivo": "castigo",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Meupiyou",
-          "motivo": "indisponível",
-          "importancia": "titular"
-        },
-        {
-          "jogador": "Abdulai",
-          "motivo": "indisponível",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Touaizi",
-          "motivo": "indisponível",
-          "importancia": "rotação"
-        },
-        {
-          "jogador": "Zé Rafael",
-          "motivo": "indisponível",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://www.whoscored.com/matches/1997748/preview/portugal-liga-portugal-2026-2027-estoril-alverca"
-      ],
-      "valido_ate": "2026-12-31"
-    },
-    "Casa Pia": {
-      "golos_marcados": 0,
-      "golos_sofridos": 0,
-      "motivo": "André Gomes lesionado (29/12)",
-      "ausentes": [
-        {
-          "jogador": "André Gomes",
-          "motivo": "lesão muscular",
-          "importancia": "rotação"
-        }
-      ],
-      "fontes": [
-        "https://sapo.pt/artigo/casa-pia-ac-x-famalicao-antevisao-ausencias-e-onzes-provaveis-6b32f4834ecad1b7e5cd5ba6"
-      ],
-      "valido_ate": "2026-12-31"
+    {
+     "jogador": "Mendy",
+     "motivo": "isquiotibiais (dúvida)",
+     "importancia": "titular"
     }
+   ],
+   "fontes": [
+    "https://www.theleedspress.com/hull-city-vs-leeds-united-team-news-as-11-out-4-doubts-55097"
+   ],
+   "valido_ate": "2026-12-30"
   },
-  "jogos": {
-    "20261229-E0-everton-mancity": {
-      "golos_fora": -3,
-      "nota": "City com rotação anunciada por Maresca (29/12)"
+  "Tottenham": {
+   "golos_marcados": -2,
+   "golos_sofridos": 3,
+   "motivo": "Maddison fora/fora do onze (joelho), Dubravka, Savio, Adarabioyo, Mudryk, Odobert e Simons fora; Marmoush dúvida (28/12); Solanke titular, Maddison incerto",
+   "ausentes": [
+    {
+     "jogador": "Maddison",
+     "motivo": "joelho (fora do onze)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Dubravka",
+     "motivo": "joelho",
+     "importancia": "suplente"
+    },
+    {
+     "jogador": "Savio",
+     "motivo": "coxa",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Adarabioyo",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Mudryk",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Odobert",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Simons",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Marmoush",
+     "motivo": "dúvida",
+     "importancia": "titular"
     }
+   ],
+   "fontes": [
+    "https://www.thesportsbank.net/football/tottenham/marmoush-dubravka-savio/"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Aston Villa": {
+   "golos_marcados": -1,
+   "golos_sofridos": 2,
+   "motivo": "Goretzka e Onana fora; Lindelöf pode regressar; 3 vitórias seguidas (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Goretzka",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Onana",
+     "motivo": "ligamento cruzado",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Lindelöf",
+     "motivo": "isquiotibiais (pode regressar)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.thestatszone.com/aston-villa-vs-liverpool-preview-team-news-prediction-256673"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Sunderland": {
+   "golos_marcados": -6,
+   "golos_sofridos": 4,
+   "motivo": "Brobbey, Xhaka, Talbi, Meunier, Browne, Mundle fora; Alderete perto (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Brobbey",
+     "motivo": "recaída coxa",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Xhaka",
+     "motivo": "recaída",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Talbi",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Alderete",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Browne",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Meunier",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Mundle",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://britbrief.co.uk/sports/football/sunderland-injury-blow-brobbey-out-several-doubts-for-everton.html",
+    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Leeds": {
+   "golos_marcados": -2,
+   "golos_sofridos": 2,
+   "motivo": "Aaronson e Joseph fora; Stach e Gudmundsson dúvidas; Ampadu regressa de castigo (28/12) (30/12: Squawka mantém Gudmundsson e Stach 50%)",
+   "ausentes": [
+    {
+     "jogador": "Aaronson",
+     "motivo": "pé",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Mateo Joseph",
+     "motivo": "joelho",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Stach",
+     "motivo": "costelas (dúvida)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Gudmundsson",
+     "motivo": "adutor (dúvida)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.theleedspress.com/hull-city-vs-leeds-united-team-news-as-11-out-4-doubts-55097",
+    "https://www.squawka.com/us/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/"
+   ],
+   "valido_ate": "2027-01-02"
+  },
+  "Everton": {
+   "golos_marcados": -1,
+   "golos_sofridos": 1,
+   "motivo": "Norgaard fora (Aquiles); Garner regressa; 7 jogos sem ganhar, Moyes sob pressão; Grealish inelegível (emprestado pelo City) (28/12)",
+   "ausentes": [
+    {
+     "jogador": "Norgaard",
+     "motivo": "tendão de Aquiles",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Grealish",
+     "motivo": "inelegível contra o City (emprestado)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.livescore.com/en/news/football/premier-league/predictions/everton-vs-manchester-city-predictions-29-12-2026/",
+    "https://www.squawka.com/us/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/"
+   ],
+   "valido_ate": "2027-01-02"
+  },
+  "Fulham": {
+   "golos_marcados": -2,
+   "golos_sofridos": 3,
+   "motivo": "Arbeloa sob pressão, 8 jogos sem ganhar; Robinson e Charles regressam; Sessegnon, Bobb, King fora (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Sessegnon",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Bobb",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "King",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/fulham/predicted-lineups/charles-robinson-return-how-fulham-could-line-up-against-arsenal_611951.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Brighton": {
+   "golos_marcados": 0,
+   "golos_sofridos": 2,
+   "motivo": "Dunk, Ferguson, Mitoma, Yalcouye fora; Tzimas dúvida (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Lewis Dunk",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Evan Ferguson",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Mitoma",
+     "motivo": "lesão (já treina)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Yalcouye",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/tottenham-vs-brighton-injury-suspension-list-predicted-xis_611905.html"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Ipswich": {
+   "golos_marcados": -3,
+   "golos_sofridos": 4,
+   "motivo": "Treinador interino Aluko (O'Neil despedido após 0-4), 10 jogos sem ganhar; Palacios e Furlong fora (29/12: Emersonn dúvida)",
+   "ausentes": [
+    {
+     "jogador": "Palacios",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Furlong",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026",
+    "https://www.brentfordfc.com/en/news/match-previews-ipswich-town-v-brentford-premier-league-26-12-2026"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Newcastle": {
+   "golos_marcados": -1,
+   "golos_sofridos": 1,
+   "motivo": "Wissa regressa de castigo, Burn apto; Livramento fora (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Livramento",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://premierleaguenewsnow.com/2026/12/29/newcastle-predicted-lineup-nottingham-forest-wissa/"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Man City": {
+   "golos_marcados": -4,
+   "golos_sofridos": 0,
+   "motivo": "Maresca admite rotação em Everton; Kovacic fora; Donnarumma pode descansar (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Kovacic",
+     "motivo": "calcanhar",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.tntsports.co.uk/betting/tips/everton-vs-manchester-city-prediction-tips-and-odds-29-12-26/",
+    "https://dave.sport/news/everton-vs-man-city-preview-29-dec-2026/"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Man United": {
+   "golos_marcados": -4,
+   "golos_sofridos": 2,
+   "motivo": "Sesko, Yoro, Baleba, Ugarte fora; Cunha 50/50; Lisandro Martínez, Dorgu, De Ligt dúvidas (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Sesko",
+     "motivo": "lesão (até janeiro)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Yoro",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Baleba",
+     "motivo": "isquiotibiais (até janeiro)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Ugarte",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Mbeumo",
+     "motivo": "dúvida (tornozelo)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Lisandro Martínez",
+     "motivo": "provável fora",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "De Ligt",
+     "motivo": "provável fora",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Cunha",
+     "motivo": "doença/mazela (50/50)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Nott'm Forest": {
+   "golos_marcados": -3,
+   "golos_sofridos": 1,
+   "motivo": "Wood fora (isquiotibiais); Schlager, Munoz e Jair Cunha com mazelas (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Chris Wood",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Savona",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Schlager",
+     "motivo": "mazela (dúvida)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Munoz",
+     "motivo": "mazela (dúvida)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://sports.yahoo.com/soccer/articles/nottingham-forest-trio-doubts-face-142600328.html"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Chelsea": {
+   "golos_marcados": -2,
+   "golos_sofridos": 2,
+   "motivo": "Reece James, Hato, Anselmino, Emegha fora; João Pedro dúvida (joelho); Colwill regressa (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Reece James",
+     "motivo": "joelho",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Hato",
+     "motivo": "costas",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Emegha",
+     "motivo": "isquiotibiais",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "João Pedro",
+     "motivo": "joelho (dúvida)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://thefalse9.com/2026/12/ipswich-town-vs-chelsea-lineups-team-news-joao-pedro-colwill-30-december.html",
+    "https://www.thesportsbank.net/football/chelsea/joao-pedro-emegha/"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Coventry": {
+   "golos_marcados": -4,
+   "golos_sofridos": 0,
+   "motivo": "Awoniyi e Eccles fora; Haji Wright já treina; Yirenkyi castigado; Rudoni dúvida (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Haji Wright",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Awoniyi",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Eccles",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Yirenkyi",
+     "motivo": "castigo",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+    "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-brentford-30-12-26-premier-league/"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Arsenal": {
+   "golos_marcados": -1,
+   "golos_sofridos": 0,
+   "motivo": "Saka dúvida/provável fora (coxa) (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Saka",
+     "motivo": "lesão na coxa",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://thefalse9.com/2026/12/fulham-vs-arsenal-lineups-team-news-saka-robinson-30-december.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Crystal Palace": {
+   "golos_marcados": -6,
+   "golos_sofridos": 5,
+   "motivo": "Mateta, Strand Larsen, Sarr, Chilwell, Riad, Ahanor, Doucouré, Timber fora; Mitchell dúvida (27/12)",
+   "ausentes": [
+    {
+     "jogador": "Mateta",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Strand Larsen",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Sarr",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Chilwell",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Riad",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Ahanor",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Doucouré",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Timber",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.espn.com/soccer/story/_/id/50877726/crystal-palace-vs-arsenal-team-news-injury-updates"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Arouca": {
+   "golos_marcados": -4,
+   "golos_sofridos": 3,
+   "motivo": "Puche, Galović e Pedro Santos fora; T. Esgaio dúvida (27/12)",
+   "ausentes": [
+    {
+     "jogador": "Puche",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Galović",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Pedro Santos",
+     "motivo": "provável fora",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Tiago Esgaio",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/gil-vicente/preview/gil-vicente-vs-arouca-prediction-team-news-lineups_611834.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Gil Vicente": {
+   "golos_marcados": -2,
+   "golos_sofridos": 2,
+   "motivo": "Elimbi e Tchaptchet fora; Espigares dúvida; R. Esgaio regressa (27/12)",
+   "ausentes": [
+    {
+     "jogador": "Elimbi",
+     "motivo": "lesão muscular",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Tchaptchet",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Espigares",
+     "motivo": "dúvida (joelho)",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/gil-vicente/preview/gil-vicente-vs-arouca-prediction-team-news-lineups_611834.html"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Sp Braga": {
+   "golos_marcados": -5,
+   "golos_sofridos": 5,
+   "motivo": "Barisic, Lagerbielke, Wind, Niakaté e Marqués fora (WhoScored, 27/12)",
+   "ausentes": [
+    {
+     "jogador": "Jonas Wind",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Barisic",
+     "motivo": "lesão (regresso meados jan)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Lagerbielke",
+     "motivo": "muscular",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Niakaté",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Tomás Marqués",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.whoscored.com/matches/1997756/preview/portugal-liga-portugal-2026-2027-maritimo-braga"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Maritimo": {
+   "golos_marcados": -2,
+   "golos_sofridos": 0,
+   "motivo": "Yellu Santiago e Alani fora; Guzzo a recuperar (27/12); Rodrigo Andrade castigado, 12 jogos sem ganhar (28/12)",
+   "ausentes": [
+    {
+     "jogador": "Yellu Santiago",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Alani",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Guzzo",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Rodrigo Andrade",
+     "motivo": "castigo",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.whoscored.com/matches/1997756/preview/portugal-liga-portugal-2026-2027-maritimo-braga",
+    "https://sapo.pt/artigo/maritimo-x-sc-braga-antevisao-ausencias-e-onzes-provaveis-6b319fcfa27590ca0e0b4f2a"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Benfica": {
+   "golos_marcados": 0,
+   "golos_sofridos": 0,
+   "motivo": "Rafa Silva, Durán e Barreiro recuperados, sem lesionados (Marco Silva, 28/12)",
+   "ausentes": [],
+   "fontes": [
+    "https://diariodistrito.sapo.pt/marco-silva-confirma-tres-regressos-e-analisa-sporting-temos-de-estar-a-um-nivel-altissimo/"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Sp Lisbon": {
+   "golos_marcados": 0,
+   "golos_sofridos": 0,
+   "motivo": "Plantel completo, sem lesionados nem castigados (27-28/12)",
+   "ausentes": [],
+   "fontes": [
+    "https://rr.pt/bola-branca/noticia/sporting/2026/12/27/sporting-com-todos-aptos/499009/"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Porto": {
+   "golos_marcados": -1,
+   "golos_sofridos": 0,
+   "motivo": "Giménez e Vasco Sousa fora; 1.º lugar, 43 pts (28/12)",
+   "ausentes": [
+    {
+     "jogador": "Santiago Giménez",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Vasco Sousa",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://sapo.pt/artigo/duas-novidades-nos-convocados-do-fc-porto-para-o-nacional-69909980ebe090df2e7b2d26"
+   ],
+   "valido_ate": "2026-12-30"
+  },
+  "Famalicao": {
+   "golos_marcados": 0,
+   "golos_sofridos": 2,
+   "motivo": "Van Breemen, Meyer e Paulo Moreira fora (já falharam o jogo com o Porto) (28/12)",
+   "ausentes": [
+    {
+     "jogador": "Van Breemen",
+     "motivo": "boletim clínico",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Leny Meyer",
+     "motivo": "boletim clínico",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Paulo Moreira",
+     "motivo": "boletim clínico",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://sapo.pt/artigo/fc-famalicao-x-casa-pia-ac-antevisao-ausencias-e-onzes-provaveis-699b91c54c6a06671893b00b"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Liverpool": {
+   "golos_marcados": -4,
+   "golos_sofridos": 5,
+   "motivo": "Kerkez castigado; Van Dijk dúvida (joelho); Ekitike, Bradley, Endo, Gravenberch fora; Gakpo e Barcola dúvidas (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Kerkez",
+     "motivo": "castigo (5 amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Van Dijk",
+     "motivo": "joelho (dúvida)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Ekitike",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Gravenberch",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Bradley",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Endo",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Gakpo",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Barcola",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://sports.yahoo.com/soccer/articles/preview-aston-villa-vs-liverpool-191500122.html",
+    "https://britbrief.co.uk/sports/football/liverpool-xi-vs-aston-villa-team-news-lineup-injury-latest.html"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Bournemouth": {
+   "golos_marcados": -2,
+   "golos_sofridos": 2,
+   "motivo": "7 jogos sem ganhar; Truffert castigado; Evanilson dúvida (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Truffert",
+     "motivo": "castigo",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Evanilson",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://thefalse9.com/2026/12/crystal-palace-vs-bournemouth-lineups-team-news-truffert-evanilson-30-december.html"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Estoril": {
+   "golos_marcados": -2,
+   "golos_sofridos": 2,
+   "motivo": "Ferro castigado; Fabricio Garcia e Israel Salazar fora; Xeka dúvida (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Ferro",
+     "motivo": "castigo (amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Fabricio Garcia",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Israel Salazar",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Xeka",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.whoscored.com/matches/1997748/preview/portugal-liga-portugal-2026-2027-estoril-alverca"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Alverca": {
+   "golos_marcados": -3,
+   "golos_sofridos": 2,
+   "motivo": "Davy Gui castigado; Meupiyou, Abdulai, Touaizi, Zé Rafael fora; Baseya dúvida (29/12)",
+   "ausentes": [
+    {
+     "jogador": "Davy Gui",
+     "motivo": "castigo",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Meupiyou",
+     "motivo": "indisponível",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Abdulai",
+     "motivo": "indisponível",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Touaizi",
+     "motivo": "indisponível",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Zé Rafael",
+     "motivo": "indisponível",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.whoscored.com/matches/1997748/preview/portugal-liga-portugal-2026-2027-estoril-alverca"
+   ],
+   "valido_ate": "2026-12-31"
+  },
+  "Casa Pia": {
+   "golos_marcados": 0,
+   "golos_sofridos": 0,
+   "motivo": "André Gomes lesionado (29/12)",
+   "ausentes": [
+    {
+     "jogador": "André Gomes",
+     "motivo": "lesão muscular",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://sapo.pt/artigo/casa-pia-ac-x-famalicao-antevisao-ausencias-e-onzes-provaveis-6b32f4834ecad1b7e5cd5ba6"
+   ],
+   "valido_ate": "2026-12-31"
   }
+ },
+ "jogos": {
+  "20261229-E0-everton-mancity": {
+   "golos_fora": -3,
+   "nota": "City com rotação anunciada por Maresca (29/12)"
+  }
+ }
 }
