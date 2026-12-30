@@ -4755,7 +4755,7 @@
    },
    "texto": "📊 <b>RESUMO DE 29/12</b>\n\n🔥 <b>DIA DE 100% DE ACERTO!</b>\n🟢 1 Green\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-31T00:01:00.365957",
-   "estado": "pendente",
+   "estado": "publicada",
    "admin_msgs": {
     "5575304800": 4088,
     "5728356568": 4089
@@ -4763,7 +4763,7 @@
    "admin_msg": 4088
   }
  ],
- "ultimo_resumo": 549,
- "offset_admin": 820374109,
+ "ultimo_resumo": 556,
+ "offset_admin": 820374110,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAICJWsgg143lzOnQveTC4rG9Wm1dmMVAALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
