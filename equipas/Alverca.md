@@ -11,3 +11,6 @@
 - 2026-12-07 · Alverca 4-2 Moreirense (47%): 4 golos com 4 lesionados e 2 castigados, Moreirense marcou 2; jogo aberto (Menos 2.5 56% falhou). Tendência: 2 jogos seguidos em que as baixas defensivas não pioraram o Alverca; ataque acima do esperado em casa. Estreia de Matheus França (golo).
 
 - 19/12/2026 (S51): 0-1 em casa com o Gil Vicente (43%): 5 mercados falhados (1X2, BTTS, cantos, dupla). Casa sobrestimada em jogos de baixo da tabela da Liga Portugal.
+
+## Erros do modelo (30/12)
+- Estoril 1-1 Alverca (fora, 38%): empatou com 5 baixas; sofre menos do que o modelo previa (-5%).

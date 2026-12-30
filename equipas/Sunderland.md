@@ -23,3 +23,6 @@
 
 ## Erros do modelo (26/12)
 - Ganhou 2-0 em Everton (19%) mesmo com 5 baixas (Angulo 41', Sadiki 70'). Não aplicar crise a Sunderland (reforça a lição de 06/12).
+
+## Erros do modelo (30/12)
+- Man United 2-0 Sunderland: com 6 ausentes (Brobbey, Xhaka...) não marcou; BTTS 54% falhou. Descontar ataque quando o 9 e o criativo faltam.

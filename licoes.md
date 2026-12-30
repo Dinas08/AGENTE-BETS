@@ -144,3 +144,6 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 - 2026-12-22 · Cantos reforçada: S52 0/6 (Mais 9.5 a 54-59% e Menos 9.5 a 51-54% falharam, extremos 0-12 e 10-5). Não publicar cantos como dica principal; só como extra e ≤55%.
 
 - 2026-12-23 · Rotina 1: sem jogos nos próximos 2 dias (pausa de Natal); pesquisadas só as baixas do Boxing Day (Liverpool, Hull, Tottenham, Villa, Sunderland). Restantes jogos de 26/12 sem notícias fiáveis; repetir na rotina de 24/25.
+
+- 2026-12-30 · Equipas com 6+ ausentes (sobretudo ataque) não marcam: Palace 0-2 Bournemouth, Sunderland 0-2 United (BTTS 54-62% e Mais 2.5 falharam 2/2), na semana também Hull. 2 casos hoje: limitar BTTS ≤55% e descontar golos marcados da equipa desfalcada (−10 a −15). Passa a Ativa se repetir.
+- 2026-12-30 · Aston Villa 2-5 Liverpool, Newcastle 2-2 Forest, Coventry: 3 jogos mudados por vermelhos; variância, sem lição.

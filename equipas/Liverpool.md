@@ -16,3 +16,6 @@
 
 ## Erros do modelo (26/12)
 - Liverpool 1-1 em Hull com Isak a falhar golo feito; polémica de árbitro. Sem erro de leitura relevante.
+
+## Erros do modelo (30/12)
+- Aston Villa 2-5 Liverpool (fora): virou de 0-2 após vermelho a Mings; Wirtz decisivo. Ataque subestimado pelo modelo outra vez (+4% na aprendizagem), sem ajuste novo.

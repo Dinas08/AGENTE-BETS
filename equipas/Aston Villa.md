@@ -14,3 +14,6 @@
 - 0-2 em Stamford Bridge com 10 (João Gomes expulso aos 55'): Alysson 2 golos. Equipa resiliente fora mesmo com baixas (Lindelöf, Goretzka, Onana); não subestimar fora contra o Chelsea.
 
 - Aston Villa 2-0 Chelsea fora (21/12): ganhou com 10 desde os 55'; defesa sólida apesar das baixas (Lindelöf, Goretzka). Tendência: fechado fora, poucos golos sofridos.
+
+## Erros do modelo (30/12)
+- Aston Villa 2-5 Liverpool (casa 46%): 2-0 ao intervalo, vermelho a Mings aos 40' (VAR) e colapso. Azar/vermelho, sem erro de leitura; fim de 13 jogos sem perder.
