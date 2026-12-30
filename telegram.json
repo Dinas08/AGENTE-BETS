@@ -5027,7 +5027,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nCrystal Palace x Bournemouth | 19h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.51</b> (estimativa nas casas)\n\n📊 Golos esperados: Crystal Palace 1.4 – Bournemouth 1.6\n📊 Crystal Palace: 1 vitória nos últimos 6 jogos, xG 6.2 contra 10.4\n📊 Bournemouth: 1 vitória nos últimos 6 jogos, xG 9.3 contra 9.9\n🚑 Crystal Palace sem Mateta, Larsen, Sarr, Chilwell\n🚑 Bournemouth sem Truffert, Evanilson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-30T19:30:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-30T16:30:00",
    "extra": true,
    "admin_msgs": {
@@ -5055,7 +5055,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nMan United x Sunderland | 19h30\n\n✅ <b>Dica: Vitória Man United</b>\n💰 Odd: <b>1.55</b>\n\n📊 Golos esperados: Man United 1.9 – Sunderland 1.0\n📊 Man United: 2 vitórias nos últimos 6 jogos, xG 12.2 contra 9.7\n📊 Sunderland: 2 vitórias nos últimos 6 jogos, xG 7.0 contra 9.7\n🚑 Man United sem Sesko, Yoro, Baleba, Ugarte\n🚑 Sunderland sem Brobbey, Xhaka, Talbi, Alderete\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-30T19:30:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-30T16:30:00",
    "extra": true,
    "admin_msgs": {
@@ -5083,7 +5083,7 @@
    },
    "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nNewcastle x Nott&#x27;m Forest | 19h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.67</b> (estimativa nas casas)\n\n📊 Golos esperados: Newcastle 1.6 – Nott&#x27;m Forest 1.1\n📊 Newcastle: 4 vitórias nos últimos 6 jogos, xG 8.0 contra 8.6\n📊 Nott&#x27;m Forest: 2 vitórias nos últimos 6 jogos, xG 9.9 contra 8.4\n🚑 Newcastle sem Livramento\n🚑 Nott&#x27;m Forest sem Wood, Savona, Schlager, Munoz\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2026-12-30T19:30:00",
-   "estado": "pendente",
+   "estado": "substituida",
    "enviar_a": "2026-12-30T16:30:00",
    "extra": true,
    "admin_msgs": {
@@ -5091,6 +5091,89 @@
     "5728356568": 4121
    },
    "admin_msg": 4120
+  },
+  {
+   "pid": "3019005627",
+   "origem": "tardia",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-crystalpalace-bournemouth|btts_sim",
+    "match_id": "20261230-E0-crystalpalace-bournemouth",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Crystal Palace x Bournemouth",
+    "prob": 0.6191,
+    "odd_casa": null,
+    "data": "2026-12-30",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nCrystal Palace x Bournemouth | 19h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.51</b> (estimativa nas casas)\n\n📊 Golos esperados: Crystal Palace 1.4 – Bournemouth 1.6\n📊 Crystal Palace: 1 vitória nos últimos 6 jogos, xG 6.2 contra 10.4\n📊 Bournemouth: 1 vitória nos últimos 6 jogos, xG 9.3 contra 9.9\n🚑 Crystal Palace sem Mateta, Larsen, Sarr, Chilwell\n🚑 Bournemouth sem Truffert, Evanilson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4132,
+    "5728356568": 4133
+   },
+   "admin_msg": 4132
+  },
+  {
+   "pid": "3019005728",
+   "origem": "tardia",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-manunited-sunderland|1",
+    "match_id": "20261230-E0-manunited-sunderland",
+    "key": "1",
+    "texto": "Vitória Man United",
+    "jogo": "Man United x Sunderland",
+    "prob": 0.5927,
+    "odd_casa": 1.55,
+    "data": "2026-12-30",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nMan United x Sunderland | 19h30\n\n✅ <b>Dica: Vitória Man United</b>\n💰 Odd: <b>1.55</b>\n\n📊 Golos esperados: Man United 1.9 – Sunderland 1.0\n📊 Man United: 2 vitórias nos últimos 6 jogos, xG 12.2 contra 9.7\n📊 Sunderland: 2 vitórias nos últimos 6 jogos, xG 7.0 contra 9.7\n🚑 Man United sem Sesko, Yoro, Baleba, Ugarte\n🚑 Sunderland sem Brobbey, Xhaka, Talbi, Alderete\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "admin_msgs": {
+    "5575304800": 4134,
+    "5728356568": 4135
+   },
+   "admin_msg": 4134
+  },
+  {
+   "pid": "3019010029",
+   "origem": "tardia",
+   "data": "2026-12-30",
+   "lista": "dicas",
+   "registo": {
+    "id": "20261230-E0-newcastle-nottmforest|cantos_over_9.5",
+    "match_id": "20261230-E0-newcastle-nottmforest",
+    "key": "cantos_over_9.5",
+    "texto": "Mais de 9.5 cantos",
+    "jogo": "Newcastle x Nott'm Forest",
+    "prob": 0.5508,
+    "odd_casa": null,
+    "data": "2026-12-30",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – QUARTA 30/12</b>\nNewcastle x Nott&#x27;m Forest | 19h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.67</b> (estimativa nas casas)\n\n📊 Golos esperados: Newcastle 1.6 – Nott&#x27;m Forest 1.1\n📊 Newcastle: 4 vitórias nos últimos 6 jogos, xG 8.0 contra 8.6\n📊 Nott&#x27;m Forest: 2 vitórias nos últimos 6 jogos, xG 9.9 contra 8.4\n🚑 Newcastle sem Livramento\n🚑 Nott&#x27;m Forest sem Wood, Savona, Schlager, Munoz\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2026-12-30T19:30:00",
+   "estado": "pendente",
+   "enviar_a": "2026-12-30T16:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4136,
+    "5728356568": 4137
+   },
+   "admin_msg": 4136
   }
  ],
  "ultimo_resumo": 556,
