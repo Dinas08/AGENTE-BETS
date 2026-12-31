@@ -790,6 +790,17 @@
    "duracao": 64.5,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261231_newcastle_forest": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-31T10:23",
+   "tipo": "jogo",
+   "tema": "Newcastle 2-2 Forest: 2-0 ao intervalo, 22 remates sofridos e vermelho no fim",
+   "match_id": "20261230-E0-newcastle-nottmforest",
+   "hora": "12:30",
+   "duracao": 63.5,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
