@@ -1,9 +1,9 @@
 # Relatório das falhas (dicas do Telegram)
 
-_Atualizado automaticamente a 30/12/2026 21:30. Só dicas publicadas e já decididas (jogos adiados não contam)._
+_Atualizado automaticamente a 31/12/2026 00:01. Só dicas publicadas e já decididas (jogos adiados não contam)._
 
 - **Últimos 7 dias:** 1 Green · 0 Red → **100%** de acerto (o modelo esperava 67%).
-- **Últimos 30 dias:** 31 Green · 22 Red → **58%** de acerto (o modelo esperava 66%).
+- **Últimos 30 dias:** 30 Green · 22 Red → **58%** de acerto (o modelo esperava 66%).
 - **Desde o início:** 143 Green · 82 Red → **64%** de acerto (o modelo esperava 65%).
 - **Múltiplas:** 12 Green em 32.
 
@@ -65,7 +65,7 @@ _Atualizado automaticamente a 30/12/2026 21:30. Só dicas publicadas e já decid
 | 💎 Odd alta | 15 | 33% | 58% | ⬇️ confiança a mais |
 
 ## Extras não publicadas
-Das 8 apostas extra que ficaram por publicar, 4 teriam dado Green (**50%**), contra 64% das publicadas.
+Das 7 apostas extra que ficaram por publicar, 4 teriam dado Green (**57%**), contra 64% das publicadas.
 
 ## Últimos Reds
 - 13/12 · Inter x Torino **3-3** · xG 2.8-1.1 · Vitória Inter (80%, Resultado 1X2)
