@@ -147,3 +147,5 @@ deixaram de se confirmar. Cada lição: data, o padrão, a evidência (jogos), e
 
 - 2026-12-30 · Equipas com 6+ ausentes (sobretudo ataque) não marcam: Palace 0-2 Bournemouth, Sunderland 0-2 United (BTTS 54-62% e Mais 2.5 falharam 2/2), na semana também Hull. 2 casos hoje: limitar BTTS ≤55% e descontar golos marcados da equipa desfalcada (−10 a −15). Passa a Ativa se repetir.
 - 2026-12-30 · Aston Villa 2-5 Liverpool, Newcastle 2-2 Forest, Coventry: 3 jogos mudados por vermelhos; variância, sem lição.
+
+- 2026-12-31 · Taça de Portugal fora contra equipa de escalão inferior com dados limitados: Felgueiras 2-0 Estrela (42%, "Estrela ou empate" a 73% falhou). 1 caso, em observação; reforça o teto ≤65% para favoritos sem histórico.
