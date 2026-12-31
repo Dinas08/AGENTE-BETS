@@ -801,6 +801,17 @@
    "duracao": 63.5,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20261231_fulham_arsenal": {
+   "estado": "enviado",
+   "enviado_em": "2026-12-31T23:22",
+   "tipo": "jogo",
+   "tema": "Fulham 1-2 Arsenal: o golo da vitória nasceu nas mãos do guarda-redes",
+   "match_id": "20261230-E0-fulham-arsenal",
+   "hora": "12:30",
+   "duracao": 60.3,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
