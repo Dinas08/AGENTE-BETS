@@ -295,7 +295,7 @@ def construir():
     bola = [(0, 0.40, 0.70), (T(1.1), 0.40, 0.70), (T(2.0), 0.42, 0.78), (T(2.4), 0.42, 0.78), (T(3.2), 0.46, 1.0)]
     cena(5, "80' · O golo|de honra", jogadores(pos, mov, mostrar={"alcaraz"}, subs=True), vista="cheio_defesa",
          placar="3–0", minuto="80'", golo=(T(3.25), "3–1", "Alcaraz"), bola=bola,
-         formas=[{"tipo": "rotulo", "x": 0.5, "y": 0.44, "texto": "Moyes: «3 golos muito maus»", "estilo": "escuro",
+         formas=[{"tipo": "rotulo", "x": 0.5, "y": 0.63, "texto": "Moyes: «golos muito maus»", "estilo": "escuro",
                   "t0": T(3.9), "t1": D(5)},
                  {"tipo": "cone", "de": (0.42, 0.78), "t0": T(2.4), "t1": T(3.3)}],
          setas=[{"pts": [(0.42, 0.78), (0.46, 1.0)], "t0": T(2.4), "t1": T(3.2), "tipo": "remate"}],
