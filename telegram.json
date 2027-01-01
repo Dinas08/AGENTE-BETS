@@ -5036,6 +5036,32 @@
     "5728356568": 4137
    },
    "admin_msg": 4136
+  },
+  {
+   "pid": "0118235925",
+   "origem": "dicas",
+   "data": "2027-01-01",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270101-E0-leeds-everton|1",
+    "match_id": "20270101-E0-leeds-everton",
+    "key": "1",
+    "texto": "Vitória Leeds",
+    "jogo": "Leeds x Everton",
+    "prob": 0.6098,
+    "odd_casa": 1.79,
+    "data": "2027-01-01",
+    "resultado": null
+   },
+   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SEXTA 01/01</b>\nLeeds x Everton | 20h00\n\n✅ <b>Dica: Vitória Leeds</b>\n💰 Odd: <b>1.79</b>\n\n📊 Golos esperados: Leeds 1.8 – Everton 0.8\n📊 Leeds: 3 vitórias nos últimos 6 jogos, xG 9.8 contra 6.0\n📊 Everton: 0 vitórias nos últimos 6 jogos, xG 8.6 contra 9.7\n🚑 Leeds sem Aaronson, Joseph, Stach, Rodon\n🚑 Everton sem Norgaard\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-01T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-01T17:00:00",
+   "admin_msgs": {
+    "5575304800": 4212,
+    "5728356568": 4213
+   },
+   "admin_msg": 4212
   }
  ],
  "ultimo_resumo": 556,
