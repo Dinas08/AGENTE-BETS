@@ -823,6 +823,17 @@
    "duracao": 63.2,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20270101_leeds_everton": {
+   "estado": "enviado",
+   "enviado_em": "2027-01-01T23:22",
+   "tipo": "jogo",
+   "tema": "Leeds 3-1 Everton: 3-0 em 45 minutos e o Leeds entra no top 4",
+   "match_id": "20270101-E0-leeds-everton",
+   "hora": "12:30",
+   "duracao": 58.4,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
