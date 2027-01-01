@@ -812,6 +812,17 @@
    "duracao": 60.3,
    "voz": "ElevenLabs",
    "erro": ""
+  },
+  "20270101_sporting_santaclara_antevisao": {
+   "estado": "enviado",
+   "enviado_em": "2027-01-01T10:22",
+   "tipo": "antevisao",
+   "tema": "Sporting vs Santa Clara: sem Suárez contra a defesa menos batida da Liga (Sporting 71%)",
+   "match_id": "20270102-P1-splisbon-santaclara",
+   "hora": "20:00",
+   "duracao": 63.2,
+   "voz": "ElevenLabs",
+   "erro": ""
   }
  }
 }
