@@ -2922,7 +2922,7 @@
    "prob": 0.6098,
    "odd_casa": 1.79,
    "data": "2027-01-01",
-   "resultado": null,
+   "resultado": true,
    "message_id": 557
   }
  ],
@@ -5074,9 +5074,28 @@
     "5728356568": 4213
    },
    "admin_msg": 4212
+  },
+  {
+   "pid": "0122005826",
+   "origem": "resultado",
+   "data": "2027-01-01",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": 557,
+    "resumo": false,
+    "animacao": false
+   },
+   "texto": "✅ <b>GREEN</b>: Vitória Leeds\nLeeds 3-1 Everton",
+   "expira": "2027-01-02T22:00:58.808245",
+   "estado": "publicada",
+   "admin_msgs": {
+    "5575304800": 4216,
+    "5728356568": 4217
+   },
+   "admin_msg": 4216
   }
  ],
  "ultimo_resumo": 556,
- "offset_admin": 820374111,
+ "offset_admin": 820374112,
  "anim_green_id": "CgACAgQAAyEGAATdpcSZAAICJWsgg143lzOnQveTC4rG9Wm1dmMVAALAHgACmEOJU4kaHY1qYA1QPQQ"
 }
