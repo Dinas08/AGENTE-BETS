@@ -4864,6 +4864,35 @@
     "5728356568": 4264
    },
    "admin_msg": 4263
+  },
+  {
+   "pid": "0219104420",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-I1-monza-milan|cantos_under_9.5",
+    "match_id": "20270102-I1-monza-milan",
+    "key": "cantos_under_9.5",
+    "texto": "Menos de 9.5 cantos",
+    "jogo": "Monza x Milan",
+    "prob": 0.6238,
+    "odd_casa": null,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SÁBADO 02/01</b>\nMonza x Milan | 19h45\n\n✅ <b>Dica: Menos de 9.5 cantos</b>\n💰 Odd: <b>1.47</b> (estimativa nas casas)\n\n📊 Golos esperados: Monza 1.1 – Milan 1.7\n📊 Monza: 4 vitórias nos últimos 6 jogos, xG 7.1 contra 10.1\n📊 Milan: 4 vitórias nos últimos 6 jogos, xG 8.5 contra 6.6\n🚑 Monza sem Birindelli, Ngonge\n🚑 Milan sem Gabbia, Gila, Saelemaekers, Rabiot\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T19:45:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T16:45:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4267,
+    "5728356568": 4268
+   },
+   "admin_msg": 4267
   }
  ],
  "ultimo_resumo": 559,
