@@ -4801,13 +4801,69 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SÁBADO 02/01</b>\nRoma x Frosinone | 17h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.20</b>\n\n📊 Golos esperados: Roma 3.1 – Frosinone 1.7\n📊 Roma: 3 vitórias nos últimos 6 jogos, xG 15.3 contra 8.8\n📊 Frosinone: 2 vitórias nos últimos 6 jogos, xG 12.3 contra 10.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2027-01-02T17:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2027-01-02T14:00:00",
    "admin_msgs": {
     "5575304800": 4256,
     "5728356568": 4257
    },
    "admin_msg": 4256
+  },
+  {
+   "pid": "0217014218",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-E0-bournemouth-astonvilla|btts_sim",
+    "match_id": "20270102-E0-bournemouth-astonvilla",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Bournemouth x Aston Villa",
+    "prob": 0.6283,
+    "odd_casa": null,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – SÁBADO 02/01</b>\nBournemouth x Aston Villa | 17h30\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.49</b> (estimativa nas casas)\n\n📊 Golos esperados: Bournemouth 1.5 – Aston Villa 1.7\n📊 Bournemouth: 1 vitória nos últimos 6 jogos, xG 10.5 contra 9.0\n📊 Aston Villa: 4 vitórias nos últimos 6 jogos, xG 12.5 contra 8.9\n🚑 Bournemouth sem Christie, Sanchez, Hill\n🚑 Aston Villa sem Mings, Goretzka, Onana, Lindelöf\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T17:30:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T14:30:00",
+   "admin_msgs": {
+    "5575304800": 4261,
+    "5728356568": 4262
+   },
+   "admin_msg": 4261
+  },
+  {
+   "pid": "0217014219",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-SP1-sociedad-osasuna|over_2.5",
+    "match_id": "20270102-SP1-sociedad-osasuna",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Sociedad x Osasuna",
+    "prob": 0.5945,
+    "odd_casa": 1.59,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – SÁBADO 02/01</b>\nSociedad x Osasuna | 17h30\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.59</b>\n\n📊 Golos esperados: Sociedad 1.8 – Osasuna 1.2\n📊 Sociedad: 1 vitória nos últimos 6 jogos, xG 9.0 contra 12.4\n📊 Osasuna: 2 vitórias nos últimos 6 jogos, xG 7.4 contra 11.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T17:30:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T14:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4263,
+    "5728356568": 4264
+   },
+   "admin_msg": 4263
   }
  ],
  "ultimo_resumo": 559,
