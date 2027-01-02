@@ -4781,6 +4781,33 @@
     "5728356568": 4237
    },
    "admin_msg": 4236
+  },
+  {
+   "pid": "0216304717",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-I1-roma-frosinone|over_2.5",
+    "match_id": "20270102-I1-roma-frosinone",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Roma x Frosinone",
+    "prob": 0.8323,
+    "odd_casa": 1.2,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia"
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇮🇹 <b>SERIE A – SÁBADO 02/01</b>\nRoma x Frosinone | 17h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.20</b>\n\n📊 Golos esperados: Roma 3.1 – Frosinone 1.7\n📊 Roma: 3 vitórias nos últimos 6 jogos, xG 15.3 contra 8.8\n📊 Frosinone: 2 vitórias nos últimos 6 jogos, xG 12.3 contra 10.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T17:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T14:00:00",
+   "admin_msgs": {
+    "5575304800": 4256,
+    "5728356568": 4257
+   },
+   "admin_msg": 4256
   }
  ],
  "ultimo_resumo": 559,
