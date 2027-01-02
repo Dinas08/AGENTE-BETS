@@ -4893,6 +4893,151 @@
     "5728356568": 4268
    },
    "admin_msg": 4267
+  },
+  {
+   "pid": "0219305721",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-SP1-espanol-barcelona|over_2.5",
+    "match_id": "20270102-SP1-espanol-barcelona",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Espanol x Barcelona",
+    "prob": 0.6697,
+    "odd_casa": 1.26,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – SÁBADO 02/01</b>\nEspanol x Barcelona | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.26</b>\n\n📊 Golos esperados: Espanol 0.8 – Barcelona 2.6\n📊 Espanol: 2 vitórias nos últimos 6 jogos, xG 7.5 contra 6.9\n📊 Barcelona: 6 vitórias nos últimos 6 jogos, xG 19.6 contra 5.4\n🚑 Espanol sem Expósito, Moscardo, Calatrava\n🚑 Barcelona sem Martín\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4269,
+    "5728356568": 4270
+   },
+   "admin_msg": 4269
+  },
+  {
+   "pid": "0219305722",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-F1-troyes-rennes|btts_sim",
+    "match_id": "20270102-F1-troyes-rennes",
+    "key": "btts_sim",
+    "texto": "Ambas marcam",
+    "jogo": "Troyes x Rennes",
+    "prob": 0.6688,
+    "odd_casa": null,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nTroyes x Rennes | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.40</b> (estimativa nas casas)\n\n📊 Golos esperados: Troyes 1.5 – Rennes 1.9\n📊 Troyes: 3 vitórias nos últimos 6 jogos, xG 9.5 contra 8.8\n📊 Rennes: 2 vitórias nos últimos 6 jogos, xG 11.8 contra 10.6\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4271,
+    "5728356568": 4272
+   },
+   "admin_msg": 4271
+  },
+  {
+   "pid": "0219305723",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-F1-toulouse-angers|1",
+    "match_id": "20270102-F1-toulouse-angers",
+    "key": "1",
+    "texto": "Vitória Toulouse",
+    "jogo": "Toulouse x Angers",
+    "prob": 0.6646,
+    "odd_casa": 1.46,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nToulouse x Angers | 20h00\n\n✅ <b>Dica: Vitória Toulouse</b>\n💰 Odd: <b>1.46</b>\n\n📊 Golos esperados: Toulouse 2.0 – Angers 0.8\n📊 Toulouse: 2 vitórias nos últimos 6 jogos, xG 9.0 contra 8.9\n📊 Angers: 1 vitória nos últimos 6 jogos, xG 4.3 contra 10.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4273,
+    "5728356568": 4274
+   },
+   "admin_msg": 4273
+  },
+  {
+   "pid": "0219305724",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-F1-lorient-auxerre|1",
+    "match_id": "20270102-F1-lorient-auxerre",
+    "key": "1",
+    "texto": "Vitória Lorient",
+    "jogo": "Lorient x Auxerre",
+    "prob": 0.6524,
+    "odd_casa": 1.69,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nLorient x Auxerre | 20h00\n\n✅ <b>Dica: Vitória Lorient</b>\n💰 Odd: <b>1.69</b>\n\n📊 Golos esperados: Lorient 1.9 – Auxerre 0.8\n📊 Lorient: 3 vitórias nos últimos 6 jogos, xG 11.4 contra 8.5\n📊 Auxerre: 0 vitórias nos últimos 6 jogos, xG 5.0 contra 14.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4275,
+    "5728356568": 4276
+   },
+   "admin_msg": 4275
+  },
+  {
+   "pid": "0219305725",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-F1-monaco-nice|over_2.5",
+    "match_id": "20270102-F1-monaco-nice",
+    "key": "over_2.5",
+    "texto": "Mais de 2.5 golos",
+    "jogo": "Monaco x Nice",
+    "prob": 0.624,
+    "odd_casa": 1.62,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nMonaco x Nice | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.62</b>\n\n📊 Golos esperados: Monaco 1.9 – Nice 1.3\n📊 Monaco: 2 vitórias nos últimos 6 jogos, xG 8.2 contra 8.6\n📊 Nice: 3 vitórias nos últimos 6 jogos, xG 11.2 contra 10.3\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T20:00:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T17:00:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4277,
+    "5728356568": 4278
+   },
+   "admin_msg": 4277
   }
  ],
  "ultimo_resumo": 559,
