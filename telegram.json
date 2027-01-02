@@ -4914,7 +4914,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇪🇸 <b>LALIGA – SÁBADO 02/01</b>\nEspanol x Barcelona | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.26</b>\n\n📊 Golos esperados: Espanol 0.8 – Barcelona 2.6\n📊 Espanol: 2 vitórias nos últimos 6 jogos, xG 7.5 contra 6.9\n📊 Barcelona: 6 vitórias nos últimos 6 jogos, xG 19.6 contra 5.4\n🚑 Espanol sem Expósito, Moscardo, Calatrava\n🚑 Barcelona sem Martín\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2027-01-02T20:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2027-01-02T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -4943,7 +4943,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nTroyes x Rennes | 20h00\n\n✅ <b>Dica: Ambas marcam</b>\n💰 Odd: <b>1.40</b> (estimativa nas casas)\n\n📊 Golos esperados: Troyes 1.5 – Rennes 1.9\n📊 Troyes: 3 vitórias nos últimos 6 jogos, xG 9.5 contra 8.8\n📊 Rennes: 2 vitórias nos últimos 6 jogos, xG 11.8 contra 10.6\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2027-01-02T20:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2027-01-02T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -4972,7 +4972,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nToulouse x Angers | 20h00\n\n✅ <b>Dica: Vitória Toulouse</b>\n💰 Odd: <b>1.46</b>\n\n📊 Golos esperados: Toulouse 2.0 – Angers 0.8\n📊 Toulouse: 2 vitórias nos últimos 6 jogos, xG 9.0 contra 8.9\n📊 Angers: 1 vitória nos últimos 6 jogos, xG 4.3 contra 10.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2027-01-02T20:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2027-01-02T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -5001,7 +5001,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nLorient x Auxerre | 20h00\n\n✅ <b>Dica: Vitória Lorient</b>\n💰 Odd: <b>1.69</b>\n\n📊 Golos esperados: Lorient 1.9 – Auxerre 0.8\n📊 Lorient: 3 vitórias nos últimos 6 jogos, xG 11.4 contra 8.5\n📊 Auxerre: 0 vitórias nos últimos 6 jogos, xG 5.0 contra 14.9\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2027-01-02T20:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2027-01-02T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -5030,7 +5030,7 @@
    },
    "texto": "🌙 <b>DICA TARDIA</b>\n\n🇫🇷 <b>LIGUE 1 – SÁBADO 02/01</b>\nMonaco x Nice | 20h00\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.62</b>\n\n📊 Golos esperados: Monaco 1.9 – Nice 1.3\n📊 Monaco: 2 vitórias nos últimos 6 jogos, xG 8.2 contra 8.6\n📊 Nice: 3 vitórias nos últimos 6 jogos, xG 11.2 contra 10.3\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
    "expira": "2027-01-02T20:00:00",
-   "estado": "pendente",
+   "estado": "expirada",
    "enviar_a": "2027-01-02T17:00:00",
    "extra": true,
    "admin_msgs": {
@@ -5038,6 +5038,35 @@
     "5728356568": 4278
    },
    "admin_msg": 4277
+  },
+  {
+   "pid": "0220005426",
+   "origem": "tardia",
+   "data": "2027-01-02",
+   "lista": "dicas",
+   "registo": {
+    "id": "20270102-P1-splisbon-santaclara|1",
+    "match_id": "20270102-P1-splisbon-santaclara",
+    "key": "1",
+    "texto": "Vitória Sp Lisbon",
+    "jogo": "Sp Lisbon x Santa Clara",
+    "prob": 0.7065,
+    "odd_casa": 1.32,
+    "data": "2027-01-02",
+    "resultado": null,
+    "tipo": "tardia",
+    "extra": true
+   },
+   "texto": "🌙 <b>DICA TARDIA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – SÁBADO 02/01</b>\nSp Lisbon x Santa Clara | 20h30\n\n✅ <b>Dica: Vitória Sp Lisbon</b>\n💰 Odd: <b>1.32</b>\n\n📊 Golos esperados: Sp Lisbon 2.2 – Santa Clara 0.8\n📊 Sp Lisbon: 4 vitórias nos últimos 6 jogos, xG 10.3 contra 9.2\n📊 Santa Clara: 2 vitórias nos últimos 6 jogos, xG 6.5 contra 7.0\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-02T20:30:00",
+   "estado": "pendente",
+   "enviar_a": "2027-01-02T17:30:00",
+   "extra": true,
+   "admin_msgs": {
+    "5575304800": 4281,
+    "5728356568": 4282
+   },
+   "admin_msg": 4281
   }
  ],
  "ultimo_resumo": 559,
