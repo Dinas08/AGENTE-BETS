@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
  "equipas": {
   "Leeds": {
    "golos_marcados": -2,
@@ -514,6 +514,410 @@
     "https://www.soccernews.com/soccer-stats/la-liga/injuries-suspensions/"
    ],
    "valido_ate": "2027-01-04"
+  },
+  "Tottenham": {
+   "golos_marcados": -8,
+   "golos_sofridos": 0,
+   "motivo": "Marmoush inelegível vs City (02/01); 9 ausentes; Tonali/Kudus dúvidas",
+   "ausentes": [
+    {
+     "jogador": "Marmoush",
+     "motivo": "inelegível (empréstimo do City)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Tonali",
+     "motivo": "doença (dúvida)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Kudus",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://thefalse9.com/2027/01/man-city-vs-tottenham-lineups-team-news-rulli-marmoush-3-january.html"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Man City": {
+   "golos_marcados": 0,
+   "golos_sofridos": 2,
+   "motivo": "Kovacic fora; dúvida na baliza (Rulli/Donnarumma)",
+   "ausentes": [
+    {
+     "jogador": "Kovacic",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://thefalse9.com/2027/01/man-city-vs-tottenham-lineups-team-news-rulli-marmoush-3-january.html"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Chelsea": {
+   "golos_marcados": -3,
+   "golos_sofridos": 0,
+   "motivo": "Palestra, Emegha, Anselmino fora; Welbeck dúvida; João Pedro regressa",
+   "ausentes": [
+    {
+     "jogador": "Palestra",
+     "motivo": "lesão (semanas)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Emegha",
+     "motivo": "isquiotibiais",
+     "importancia": "suplente"
+    },
+    {
+     "jogador": "Anselmino",
+     "motivo": "coxa",
+     "importancia": "suplente"
+    },
+    {
+     "jogador": "Welbeck",
+     "motivo": "dúvida (treino)",
+     "importancia": "suplente"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-newcastle-prediction-team-news-lineups_612326.html"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Newcastle": {
+   "golos_marcados": 0,
+   "golos_sofridos": 6,
+   "motivo": "Burn suspenso (vermelho), Livramento fora",
+   "ausentes": [
+    {
+     "jogador": "Burn",
+     "motivo": "castigo (vermelho)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Livramento",
+     "motivo": "isquiotibiais",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Jaouen",
+     "motivo": "coxa",
+     "importancia": "suplente"
+    }
+   ],
+   "fontes": [
+    "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-newcastle-prediction-team-news-lineups_612326.html"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Real Madrid": {
+   "golos_marcados": -3,
+   "golos_sofridos": 5,
+   "motivo": "Huijsen, Asencio, Alexander-Arnold, Rodrygo fora; Endrick lesionado 3-5 meses",
+   "ausentes": [
+    {
+     "jogador": "Huijsen",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Asencio",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Alexander-Arnold",
+     "motivo": "sobrecarga muscular",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Rodrygo",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Endrick",
+     "motivo": "lesão (3-5 meses)",
+     "importancia": "suplente"
+    }
+   ],
+   "fontes": [
+    "https://www.futbolfantasy.com/laliga/noticias/159209-el-real-madrid-comienza-el-ano-con-cinco-bajas-y-pendiente-del-alta-de-rodrygo"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Getafe": {
+   "golos_marcados": -4,
+   "golos_sofridos": 0,
+   "motivo": "Terrats castigado; Uche, Juanmi, Mario Martín fora",
+   "ausentes": [
+    {
+     "jogador": "Terrats",
+     "motivo": "castigo (amarelos)",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Uche",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Juanmi",
+     "motivo": "lesão",
+     "importancia": "suplente"
+    },
+    {
+     "jogador": "Mario Martín",
+     "motivo": "lesão",
+     "importancia": "suplente"
+    }
+   ],
+   "fontes": [
+    "https://www.futbolfantasy.com/partidos/22765-getafe-real-madrid"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Sassuolo": {
+   "golos_marcados": -8,
+   "golos_sofridos": 0,
+   "motivo": "Berardi castigado; Adzic, Boloca, Leysen, Koné fora",
+   "ausentes": [
+    {
+     "jogador": "Berardi",
+     "motivo": "castigo",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Adzic",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Boloca",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Leysen",
+     "motivo": "lesão",
+     "importancia": "suplente"
+    },
+    {
+     "jogador": "Koné",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.eurosport.it/calcio/serie-a/2026-2027/inter-sassuolo-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23368502/story.shtml"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Inter": {
+   "golos_marcados": 0,
+   "golos_sofridos": 2,
+   "motivo": "Dimarco fora; Carlos Augusto a regressar",
+   "ausentes": [
+    {
+     "jogador": "Dimarco",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Carlos Augusto",
+     "motivo": "recuperação",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.eurosport.it/calcio/serie-a/2026-2027/inter-sassuolo-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23368502/story.shtml"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Napoli": {
+   "golos_marcados": -6,
+   "golos_sofridos": 4,
+   "motivo": "Buongiorno, De Bruyne, Beukema, Meret, Lucca fora; Di Lorenzo dúvida",
+   "ausentes": [
+    {
+     "jogador": "Buongiorno",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "De Bruyne",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Beukema",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Meret",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Di Lorenzo",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.gianlucadimarzio.com/news-calcio/napoli-probabile-formazione-parma-dove-vedere-serie-a-news-501352"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Parma": {
+   "golos_marcados": -3,
+   "golos_sofridos": 3,
+   "motivo": "Almqvist, Diego Carlos, Britschgi fora",
+   "ausentes": [
+    {
+     "jogador": "Almqvist",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Diego Carlos",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Britschgi",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://www.calcionews.eu/formazioni/probabili-formazioni-parma-napoli/"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Juventus": {
+   "golos_marcados": -6,
+   "golos_sofridos": 0,
+   "motivo": "Locatelli, Thuram, Cabal, Grabara, Milik fora; Yildiz dúvida (fontes divergem)",
+   "ausentes": [
+    {
+     "jogador": "Locatelli",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Thuram",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Cabal",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Grabara",
+     "motivo": "lesão",
+     "importancia": "suplente"
+    },
+    {
+     "jogador": "Milik",
+     "motivo": "lesão",
+     "importancia": "suplente"
+    }
+   ],
+   "fontes": [
+    "https://www.calcionews.eu/formazioni/probabili-formazioni-bologna-juventus/"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Bologna": {
+   "golos_marcados": -8,
+   "golos_sofridos": 0,
+   "motivo": "Holm, Enem, Ferguson, Dovbyk fora; Orsolini dúvida",
+   "ausentes": [
+    {
+     "jogador": "Dovbyk",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Ferguson",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Holm",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Enem",
+     "motivo": "lesão",
+     "importancia": "rotação"
+    },
+    {
+     "jogador": "Orsolini",
+     "motivo": "dúvida",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://www.calcionews.eu/formazioni/probabili-formazioni-bologna-juventus/"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Lens": {
+   "golos_marcados": -4,
+   "golos_sofridos": 5,
+   "motivo": "Nawrocki (cruzado) e Édouard fora; Thauvin regressa",
+   "ausentes": [
+    {
+     "jogador": "Nawrocki",
+     "motivo": "ligamento cruzado",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Édouard",
+     "motivo": "lesão",
+     "importancia": "titular"
+    }
+   ],
+   "fontes": [
+    "https://paris-supporters.fr/2027/01/02/match-psg/lens-psg-les-compositions-probables-118654.html"
+   ],
+   "valido_ate": "2027-01-05"
+  },
+  "Paris SG": {
+   "golos_marcados": -6,
+   "golos_sofridos": 0,
+   "motivo": "Kvaratskhelia e Doué fora; Mayulu dúvida (fontes divergem)",
+   "ausentes": [
+    {
+     "jogador": "Kvaratskhelia",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Doué",
+     "motivo": "lesão",
+     "importancia": "titular"
+    },
+    {
+     "jogador": "Mayulu",
+     "motivo": "castigo (fontes divergem)",
+     "importancia": "rotação"
+    }
+   ],
+   "fontes": [
+    "https://paris-supporters.fr/2027/01/02/match-psg/lens-psg-les-compositions-probables-118654.html"
+   ],
+   "valido_ate": "2027-01-05"
   }
  },
  "jogos": {}
