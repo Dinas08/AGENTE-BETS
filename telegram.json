@@ -4280,343 +4280,12 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-29"
+  "2026-12-29",
+  "2027-01-01"
  ],
  "offset": 892007170,
  "ignorados": [],
  "pendentes": [
-  {
-   "pid": "290111599",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-E0-everton-mancity|2",
-    "match_id": "20261229-E0-everton-mancity",
-    "key": "2",
-    "texto": "Vitória Man City",
-    "jogo": "Everton x Man City",
-    "prob": 0.6674,
-    "odd_casa": 1.62,
-    "data": "2026-12-29",
-    "resultado": null
-   },
-   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – TERÇA 29/12</b>\nEverton x Man City | 20h15\n\n✅ <b>Dica: Vitória Man City</b>\n💰 Odd: <b>1.62</b>\n\n📊 Golos esperados: Everton 1.0 – Man City 2.3\n📊 Everton: 0 vitórias nos últimos 6 jogos, xG 7.2 contra 12.5\n📊 Man City: 2 vitórias nos últimos 6 jogos, xG 11.7 contra 7.3\n🚑 Everton sem Norgaard, Grealish\n🚑 Man City sem Kovacic\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T20:15:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-29T17:15:00",
-   "admin_msgs": {
-    "5575304800": 4052,
-    "5728356568": 4053
-   },
-   "admin_msg": 4052
-  },
-  {
-   "pid": "2901115910",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-P1-benfica-splisbon|over_2.5",
-    "match_id": "20261229-P1-benfica-splisbon",
-    "key": "over_2.5",
-    "texto": "Mais de 2.5 golos",
-    "jogo": "Benfica x Sp Lisbon",
-    "prob": 0.6666,
-    "odd_casa": null,
-    "data": "2026-12-29",
-    "resultado": null
-   },
-   "texto": "🇵🇹 <b>LIGA PORTUGAL – TERÇA 29/12</b>\nBenfica x Sp Lisbon | 20h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>1.42</b> (estimativa nas casas)\n\n📊 Golos esperados: Benfica 2.0 – Sp Lisbon 1.4\n📊 Benfica: 6 vitórias nos últimos 6 jogos, xG 16.0 contra 4.0\n📊 Sp Lisbon: 5 vitórias nos últimos 6 jogos, xG 11.6 contra 6.7\n🚑 Benfica sem Silva, Durán\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T20:45:00",
-   "estado": "publicada",
-   "enviar_a": "2026-12-29T17:45:00",
-   "admin_msgs": {
-    "5575304800": 4058,
-    "5728356568": 4059
-   },
-   "admin_msg": 4058
-  },
-  {
-   "pid": "2901115911",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-P1-casapia-famalicao|over_2.5",
-    "match_id": "20261229-P1-casapia-famalicao",
-    "key": "over_2.5",
-    "texto": "Mais de 2.5 golos",
-    "jogo": "Casa Pia x Famalicao",
-    "prob": 0.5173,
-    "odd_casa": 2.05,
-    "data": "2026-12-29",
-    "resultado": null,
-    "tipo": "odd_alta"
-   },
-   "texto": "💎 <b>DICA DE ODD ALTA</b>\n\n🇵🇹 <b>LIGA PORTUGAL – TERÇA 29/12</b>\nCasa Pia x Famalicao | 18h45\n\n✅ <b>Dica: Mais de 2.5 golos</b>\n💰 Odd: <b>2.05</b>\n💡 A odd paga mais do que o risco real deste jogo\n\n📊 Golos esperados: Casa Pia 1.2 – Famalicao 1.4\n📊 Casa Pia: 0 vitórias nos últimos 6 jogos, xG 7.3 contra 8.8\n📊 Famalicao: 2 vitórias nos últimos 6 jogos, xG 6.2 contra 10.1\n🚑 Famalicao sem Breemen, Meyer\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T18:45:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-29T15:45:00",
-   "admin_msgs": {
-    "5575304800": 4042,
-    "5728356568": 4043
-   },
-   "admin_msg": 4042
-  },
-  {
-   "pid": "2901115912",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "multiplas",
-   "registo": {
-    "data": "2026-12-29",
-    "tipo": "segura",
-    "titulo": "🎯 <b>MÚLTIPLA DO DIA</b>",
-    "partes": [
-     "20261229-E0-everton-mancity|2",
-     "20261229-P1-benfica-splisbon|over_2.5"
-    ],
-    "pernas": [
-     {
-      "id": "20261229-E0-everton-mancity|2",
-      "match_id": "20261229-E0-everton-mancity",
-      "key": "2",
-      "prob": 0.6674,
-      "odd_casa": 1.62,
-      "jogo": "Everton x Man City",
-      "texto": "Vitória Man City"
-     },
-     {
-      "id": "20261229-P1-benfica-splisbon|over_2.5",
-      "match_id": "20261229-P1-benfica-splisbon",
-      "key": "over_2.5",
-      "prob": 0.6666,
-      "odd_casa": null,
-      "jogo": "Benfica x Sp Lisbon",
-      "texto": "Mais de 2.5 golos"
-     }
-    ],
-    "prob": 0.4449,
-    "resultado": null
-   },
-   "texto": "🎯 <b>MÚLTIPLA DO DIA</b>\n\n• Everton x Man City: Vitória Man City (@1.62)\n• Benfica x Sp Lisbon: Mais de 2.5 golos (@1.42)\n\n💰 Odd total: <b>2.30</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T20:15:00",
-   "estado": "publicada",
-   "enviar_a": "2026-12-29T17:15:00",
-   "admin_msgs": {
-    "5575304800": 4054,
-    "5728356568": 4055
-   },
-   "admin_msg": 4054
-  },
-  {
-   "pid": "2901115913",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "multiplas",
-   "registo": {
-    "data": "2026-12-29",
-    "tipo": "turbo",
-    "titulo": "🚀 <b>MÚLTIPLA TURBO</b>",
-    "partes": [
-     "20261229-E0-hull-leeds|under_2.5",
-     "20261229-P1-benfica-splisbon|btts_sim",
-     "20261229-E0-everton-mancity|over_2.5"
-    ],
-    "pernas": [
-     {
-      "id": "20261229-E0-hull-leeds|under_2.5",
-      "match_id": "20261229-E0-hull-leeds",
-      "key": "under_2.5",
-      "prob": 0.5665,
-      "odd_casa": 1.77,
-      "jogo": "Hull x Leeds",
-      "texto": "Menos de 2.5 golos",
-      "porque": "golos esperados 1.0 – 1.2"
-     },
-     {
-      "id": "20261229-P1-benfica-splisbon|btts_sim",
-      "match_id": "20261229-P1-benfica-splisbon",
-      "key": "btts_sim",
-      "prob": 0.6581,
-      "odd_casa": null,
-      "jogo": "Benfica x Sp Lisbon",
-      "texto": "Ambas marcam",
-      "porque": "golos esperados 2.0 – 1.4"
-     },
-     {
-      "id": "20261229-E0-everton-mancity|over_2.5",
-      "match_id": "20261229-E0-everton-mancity",
-      "key": "over_2.5",
-      "prob": 0.6434,
-      "odd_casa": 1.59,
-      "jogo": "Everton x Man City",
-      "texto": "Mais de 2.5 golos",
-      "porque": "golos esperados 1.0 – 2.3"
-     }
-    ],
-    "prob": 0.2399,
-    "resultado": null
-   },
-   "texto": "🚀 <b>MÚLTIPLA TURBO</b>\n\n• Hull x Leeds: Menos de 2.5 golos (@1.77)\n   <i>↳ golos esperados 1.0 – 1.2</i>\n• Benfica x Sp Lisbon: Ambas marcam (@1.42)\n   <i>↳ golos esperados 2.0 – 1.4</i>\n• Everton x Man City: Mais de 2.5 golos (@1.59)\n   <i>↳ golos esperados 1.0 – 2.3</i>\n\n💰 Odd total: <b>4.00</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T19:30:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-29T16:30:00",
-   "admin_msgs": {
-    "5575304800": 4044,
-    "5728356568": 4045
-   },
-   "admin_msg": 4044
-  },
-  {
-   "pid": "2901115914",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-E0-hull-leeds|under_2.5",
-    "match_id": "20261229-E0-hull-leeds",
-    "key": "under_2.5",
-    "texto": "Menos de 2.5 golos",
-    "jogo": "Hull x Leeds",
-    "prob": 0.5665,
-    "odd_casa": 1.77,
-    "data": "2026-12-29",
-    "resultado": null,
-    "extra": true
-   },
-   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – TERÇA 29/12</b>\nHull x Leeds | 19h30\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.77</b>\n\n📊 Golos esperados: Hull 1.0 – Leeds 1.2\n📊 Hull: 4 vitórias nos últimos 6 jogos, xG 7.6 contra 9.8\n📊 Leeds: 4 vitórias nos últimos 6 jogos, xG 12.3 contra 5.4\n🚑 Hull sem Norton-Cuffy, Gourna-Douath, Coyle, Targett\n🚑 Leeds sem Aaronson, Joseph, Stach, Gudmundsson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T19:30:00",
-   "estado": "substituida",
-   "enviar_a": "2026-12-29T16:30:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 4046,
-    "5728356568": 4047
-   },
-   "admin_msg": 4046
-  },
-  {
-   "pid": "2901115915",
-   "origem": "dicas",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-E0-tottenham-brighton|cantos_over_9.5",
-    "match_id": "20261229-E0-tottenham-brighton",
-    "key": "cantos_over_9.5",
-    "texto": "Mais de 9.5 cantos",
-    "jogo": "Tottenham x Brighton",
-    "prob": 0.5532,
-    "odd_casa": null,
-    "data": "2026-12-29",
-    "resultado": null,
-    "extra": true
-   },
-   "texto": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – TERÇA 29/12</b>\nTottenham x Brighton | 19h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.66</b> (estimativa nas casas)\n\n📊 Golos esperados: Tottenham 1.1 – Brighton 1.4\n📊 Tottenham: 2 vitórias nos últimos 6 jogos, xG 9.1 contra 5.9\n📊 Brighton: 2 vitórias nos últimos 6 jogos, xG 12.0 contra 7.8\n🚑 Tottenham sem Maddison, Savio, Adarabioyo, Simons\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T19:30:00",
-   "estado": "substituida",
-   "enviar_a": "2026-12-29T16:30:00",
-   "extra": true,
-   "admin_msgs": {
-    "5575304800": 4048,
-    "5728356568": 4049
-   },
-   "admin_msg": 4048
-  },
-  {
-   "pid": "2919012016",
-   "origem": "tardia",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-E0-tottenham-brighton|cantos_over_9.5",
-    "match_id": "20261229-E0-tottenham-brighton",
-    "key": "cantos_over_9.5",
-    "texto": "Mais de 9.5 cantos",
-    "jogo": "Tottenham x Brighton",
-    "prob": 0.5553,
-    "odd_casa": null,
-    "data": "2026-12-29",
-    "resultado": null,
-    "tipo": "tardia"
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – TERÇA 29/12</b>\nTottenham x Brighton | 19h30\n\n✅ <b>Dica: Mais de 9.5 cantos</b>\n💰 Odd: <b>1.65</b> (estimativa nas casas)\n\n📊 Golos esperados: Tottenham 1.1 – Brighton 1.5\n📊 Tottenham: 2 vitórias nos últimos 6 jogos, xG 7.8 contra 6.4\n📊 Brighton: 3 vitórias nos últimos 6 jogos, xG 13.3 contra 6.3\n🚑 Tottenham sem Maddison, Savio, Adarabioyo, Simons\n🚑 Brighton sem Dunk, Mitoma\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T19:30:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-29T16:30:00",
-   "admin_msgs": {
-    "5575304800": 4060,
-    "5728356568": 4061
-   },
-   "admin_msg": 4060
-  },
-  {
-   "pid": "2919012217",
-   "origem": "tardia",
-   "data": "2026-12-29",
-   "lista": "dicas",
-   "registo": {
-    "id": "20261229-E0-hull-leeds|under_2.5",
-    "match_id": "20261229-E0-hull-leeds",
-    "key": "under_2.5",
-    "texto": "Menos de 2.5 golos",
-    "jogo": "Hull x Leeds",
-    "prob": 0.5539,
-    "odd_casa": 1.75,
-    "data": "2026-12-29",
-    "resultado": null,
-    "tipo": "tardia"
-   },
-   "texto": "🌙 <b>DICA TARDIA</b>\n\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 <b>PREMIER LEAGUE – TERÇA 29/12</b>\nHull x Leeds | 19h30\n\n✅ <b>Dica: Menos de 2.5 golos</b>\n💰 Odd: <b>1.75</b>\n\n📊 Golos esperados: Hull 1.0 – Leeds 1.3\n📊 Hull: 3 vitórias nos últimos 6 jogos, xG 7.4 contra 10.5\n📊 Leeds: 3 vitórias nos últimos 6 jogos, xG 10.3 contra 6.4\n🚑 Hull sem Norton-Cuffy, Gourna-Douath, Coyle, Targett\n🚑 Leeds sem Aaronson, Joseph, Stach, Gudmundsson\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
-   "expira": "2026-12-29T19:30:00",
-   "estado": "expirada",
-   "enviar_a": "2026-12-29T16:30:00",
-   "admin_msgs": {
-    "5575304800": 4062,
-    "5728356568": 4063
-   },
-   "admin_msg": 4062
-  },
-  {
-   "pid": "2922104518",
-   "origem": "resultado",
-   "data": "2026-12-29",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": 552,
-    "resumo": false,
-    "animacao": false
-   },
-   "texto": "❌ RED na múltipla (0/2 pernas certas até agora)",
-   "expira": "2026-12-30T22:10:45.107948",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 4066,
-    "5728356568": 4067
-   },
-   "admin_msg": 4066
-  },
-  {
-   "pid": "2923101319",
-   "origem": "resultado",
-   "data": "2026-12-29",
-   "lista": "avisos",
-   "registo": {
-    "reply_to": 553,
-    "resumo": false,
-    "animacao": false
-   },
-   "texto": "✅ <b>GREEN</b>: Mais de 2.5 golos\nBenfica 3-1 Sp Lisbon",
-   "expira": "2026-12-30T23:10:13.852690",
-   "estado": "publicada",
-   "admin_msgs": {
-    "5575304800": 4068,
-    "5728356568": 4069
-   },
-   "admin_msg": 4068
-  },
   {
    "pid": "3000010020",
    "origem": "resumo",
@@ -5093,6 +4762,25 @@
     "5728356568": 4217
    },
    "admin_msg": 4216
+  },
+  {
+   "pid": "0200005627",
+   "origem": "resumo",
+   "data": "2027-01-02",
+   "lista": "avisos",
+   "registo": {
+    "reply_to": null,
+    "resumo": true,
+    "animacao": true
+   },
+   "texto": "📊 <b>RESUMO DE 01/01</b>\n\n🔥 <b>DIA DE 100% DE ACERTO!</b>\n🟢 1 Green\n💶 Lucro: <b>+79 €</b>\n\n🔞 +18 | Joga com responsabilidade | Análise estatística, não são garantias",
+   "expira": "2027-01-03T00:00:56.286569",
+   "estado": "pendente",
+   "admin_msgs": {
+    "5575304800": 4236,
+    "5728356568": 4237
+   },
+   "admin_msg": 4236
   }
  ],
  "ultimo_resumo": 556,
